@@ -1,0 +1,758 @@
+{
+  "seo": {
+    "nav": {
+      "label": "Secciones de SEO",
+      "overview": "Resumen",
+      "entities": "Catálogo",
+      "redirects": "Redirecciones",
+      "notFound": "Monitor de 404",
+      "templates": "Plantillas",
+      "settings": "Ajustes"
+    },
+    "breadcrumbs": {
+      "home": "Inicio"
+    },
+    "gone": {
+      "title410": "Esta página ya no existe",
+      "text410": "La retiramos de forma permanente. Te invitamos a conocer a nuestros chefs, mixólogos y sommeliers.",
+      "title451": "Contenido no disponible",
+      "text451": "Esta página no está disponible por motivos legales.",
+      "home": "Ir al inicio"
+    },
+    "llms": {
+      "description": "Marketplace para reservar y pagar en línea a chefs privados, mixólogos y sommeliers verificados en Bahía de Banderas y Puerto Vallarta, México.",
+      "mainPages": "Páginas principales",
+      "allies": "Chefs, mixólogos y sommeliers",
+      "alliesNote": "catálogo con filtros por oficio, zona, cocina, invitados, fecha y precio",
+      "howItWorks": "Cómo funciona",
+      "guarantee": "Garantía ChefConnect",
+      "verification": "Qué verificamos",
+      "faq": "Preguntas frecuentes",
+      "becomeAlly": "Quiero ser aliado",
+      "zones": "Zonas",
+      "occasions": "Ocasiones",
+      "english": "English",
+      "englishSite": "ChefConnectMX in English"
+    },
+    "entityTypes": {
+      "page": "Página",
+      "ally": "Aliado",
+      "zone": "Zona",
+      "occasion": "Ocasión",
+      "listing": "Listado",
+      "pagePlural": "Páginas",
+      "allyPlural": "Aliados",
+      "zonePlural": "Zonas",
+      "occasionPlural": "Ocasiones",
+      "listingPlural": "Listado de aliados"
+    },
+    "schemaTypes": {
+      "WebPage": "Página web (WebPage)",
+      "AboutPage": "Acerca de (AboutPage)",
+      "ContactPage": "Contacto (ContactPage)",
+      "FAQPage": "Preguntas frecuentes (FAQPage)",
+      "CollectionPage": "Colección (CollectionPage)",
+      "ItemList": "Lista (ItemList)",
+      "Service": "Servicio (Service)",
+      "Person": "Perfil de persona (Person)",
+      "Article": "Artículo (Article)",
+      "Organization": "Organización (Organization)"
+    },
+    "variables": {
+      "title": { "label": "Título", "hint": "Título de la página o nombre de la entidad" },
+      "sitename": { "label": "Sitio", "hint": "Nombre del sitio (ajustes SEO)" },
+      "sep": { "label": "Separador", "hint": "Separador de títulos (ajustes SEO)" },
+      "excerpt": { "label": "Extracto", "hint": "Primer párrafo del contenido o lema del aliado" },
+      "zone": { "label": "Zona", "hint": "Nombre de la zona (o la primera zona del aliado)" },
+      "ally_name": { "label": "Aliado", "hint": "Nombre público del aliado" },
+      "ally_type": { "label": "Oficio", "hint": "chef, mixólogo o sommelier" },
+      "cuisine": { "label": "Cocina", "hint": "Primera cocina del aliado" },
+      "price_from": { "label": "Precio desde", "hint": "Precio más bajo por persona" },
+      "occasion": { "label": "Ocasión", "hint": "Nombre de la ocasión" },
+      "page": { "label": "Página n.º", "hint": "Número de página en listados" },
+      "currentyear": { "label": "Año", "hint": "Año en curso" }
+    },
+    "errors": {
+      "api_unavailable": "La API no respondió. Inténtalo de nuevo en un momento.",
+      "too_long": "Uno de los textos es demasiado largo.",
+      "too_large": "El contenido es demasiado grande.",
+      "invalid_schema_overrides": "Los ajustes del schema deben ser un objeto JSON válido.",
+      "invalid_canonical": "El canonical debe ser una URL absoluta de este sitio.",
+      "invalid_schema_type": "Ese tipo de schema no está permitido.",
+      "invalid_robots": "Las opciones de robots no son válidas.",
+      "invalid_twitter_card": "El tipo de tarjeta de X no es válido.",
+      "too_many_keyphrases": "Puedes agregar hasta 4 frases clave relacionadas.",
+      "invalid_score": "El puntaje del análisis no es válido.",
+      "invalid_setting": "Uno de los ajustes no es válido. Revisa los campos marcados.",
+      "unknown_setting": "Ese ajuste no existe.",
+      "invalid_template": "La plantilla no es válida: el título es obligatorio.",
+      "invalid_source": "El origen no es válido: escribe una ruta del sitio, como /ruta-antigua.",
+      "invalid_regex": "La expresión regular no es válida.",
+      "invalid_target": "El destino debe ser una ruta del sitio (/…) o una URL https.",
+      "invalid_status": "Ese código no está permitido.",
+      "duplicate_source": "Ya existe una redirección con ese origen.",
+      "redirect_loop": "Esa redirección crearía un bucle: el destino termina regresando al origen.",
+      "empty_csv": "Elige un archivo CSV con al menos una fila.",
+      "too_many_rows": "El archivo tiene más de 5 000 filas.",
+      "file_too_large": "El archivo pesa más de 2 MB.",
+      "invalid_entity_type": "Ese tipo de entidad no tiene SEO propio.",
+      "unknown_media": "La imagen elegida ya no existe en la biblioteca."
+    },
+    "panel": {
+      "loading": "Cargando el SEO de la página…",
+      "loadFailed": "No pudimos cargar el SEO",
+      "retry": "Reintentar",
+      "status": {
+        "draft": "Borrador",
+        "published": "Publicada",
+        "scheduled": "Programada"
+      },
+      "translations": "Traducciones: {locales}",
+      "noTranslation": "Sin traducción todavía"
+    },
+    "editor": {
+      "insertVariable": "Insertar variable",
+      "sections": {
+        "analysis": "Análisis",
+        "keyphrase": "Frase clave",
+        "keyphraseHint": "El tema principal por el que quieres aparecer en Google",
+        "search": "Apariencia en buscadores",
+        "searchHint": "Título SEO, meta descripción y vista previa de Google",
+        "social": "Redes sociales",
+        "socialHint": "Cómo se ve al compartir en WhatsApp, Facebook o X",
+        "advanced": "Indexación y avanzado",
+        "advancedHint": "Robots, canonical, sitemap, migas de pan y schema",
+        "links": "Enlaces internos",
+        "linksHint": "Páginas y perfiles que conviene enlazar desde aquí"
+      },
+      "focusKeyphrase": "Frase clave principal",
+      "focusKeyphrasePlaceholder": "Ej.: chef privado en Sayulita",
+      "focusKeyphraseHint": "De 1 a 4 palabras de contenido. Escríbela entre comillas para exigir la frase exacta.",
+      "usedBy": "{count, plural, one {También la usa otra página} other {También la usan # páginas}}: {labels}",
+      "relatedKeyphrases": "Frases clave relacionadas",
+      "relatedKeyphrase": "Frase relacionada {number}",
+      "removeRelated": "Quitar la frase relacionada {number}",
+      "addRelated": "Agregar frase relacionada",
+      "relatedHint": "Sinónimos o variantes (hasta 4) que también deberían aparecer en el texto.",
+      "seoTitle": "Título SEO",
+      "pixels": "{width} de {max} px",
+      "result": "Saldrá así: {text}",
+      "usingTemplate": "Vacío: se usa la plantilla del tipo (el texto gris).",
+      "metaDescription": "Meta descripción",
+      "metaDescriptionPlaceholder": "Resume la página en una o dos frases con la frase clave",
+      "characters": "{length} caracteres (ideal {min}–{max})",
+      "ogTitle": "Título para compartir",
+      "ogTitleHint": "Vacío: el título SEO.",
+      "ogDescription": "Descripción para compartir",
+      "twitterCard": "Tarjeta de X",
+      "twitterLarge": "Imagen grande",
+      "twitterSummary": "Resumen con miniatura",
+      "ogImage": "Imagen para compartir",
+      "ogImageNone": "Sin imagen propia",
+      "chooseImage": "Elegir de la biblioteca",
+      "removeImage": "Quitar imagen",
+      "imageSize": "{width} × {height} px",
+      "imageWarnings": {
+        "small": "La imagen es menor de 1200 × 630 px: puede verse borrosa o pequeña.",
+        "ratio": "Conviene una proporción horizontal de 1.91:1 (1200 × 630).",
+        "heavy": "La imagen pesa más de 300 KB: puede tardar en aparecer."
+      },
+      "ogImageFallback": "Sin imagen propia se usa la primera imagen del contenido o la imagen del sitio.",
+      "robotsIndex": "¿Mostrar en buscadores?",
+      "indexYes": "Sí (index)",
+      "indexNo": "No (noindex)",
+      "robotsFollow": "¿Seguir sus enlaces?",
+      "followYes": "Sí (follow)",
+      "followNo": "No (nofollow)",
+      "noindexWarning": "Con «noindex» la página no aparecerá en Google y sale del sitemap.",
+      "sitemapInclude": "Incluir en el sitemap",
+      "sitemapIncludeHint": "Las páginas con «noindex» nunca van al sitemap.",
+      "cornerstone": "Contenido piedra angular",
+      "cornerstoneHint": "Tus páginas más importantes: el análisis les exige más texto y más enlaces internos.",
+      "canonical": "URL canónica",
+      "canonicalHint": "Déjala vacía salvo que el mismo contenido viva en otra URL de este sitio.",
+      "breadcrumbTitle": "Título en las migas de pan",
+      "breadcrumbTitleHint": "Versión corta del nombre para «Inicio › …». Vacío: el título de la página.",
+      "schemaType": "Tipo de schema",
+      "schemaDefault": "Por omisión: {type}",
+      "schemaTypeHint": "Datos estructurados para que Google entienda la página. Las preguntas frecuentes ya generan su propio schema.",
+      "advancedRobots": "Opciones avanzadas de robots",
+      "noarchive": "No guardar copia en caché (noarchive)",
+      "nosnippet": "No mostrar fragmento de texto (nosnippet)",
+      "noimageindex": "No indexar las imágenes (noimageindex)",
+      "maxSnippet": "Máx. fragmento",
+      "maxImagePreview": "Vista de imagen",
+      "maxVideoPreview": "Máx. video (s)",
+      "notSet": "Sin definir",
+      "maxHint": "Vacío = sin límite; −1 = sin límite explícito; 0 = nada.",
+      "schemaOverrides": "Ajustes manuales del schema (JSON)",
+      "schemaOverridesHint": "Se combinan con el schema generado, por ejemplo «areaServed». Solo si sabes lo que haces.",
+      "schemaOverridesInvalid": "No es un objeto JSON válido: revisa comillas y llaves.",
+      "linkCopied": "Ruta copiada. Pégala como enlace en el texto.",
+      "linkCopyFailed": "No se pudo copiar la ruta.",
+      "linkSearch": "Buscar páginas para enlazar",
+      "linkSearchPlaceholder": "Tema, zona, aliado…",
+      "linkSearchButton": "Buscar",
+      "linkNone": "Sin resultados. Prueba con otra palabra.",
+      "linkTypes": {
+        "page": "Página",
+        "ally": "Aliado",
+        "zone": "Zona",
+        "occasion": "Ocasión"
+      },
+      "copyLink": "Copiar la ruta de «{title}»",
+      "linkHint": "Los enlaces internos ayudan a Google a descubrir tus páginas y a repartir su relevancia.",
+      "saving": "Guardando…",
+      "unsaved": "Hay cambios sin guardar",
+      "upToDate": "Todo guardado",
+      "save": "Guardar SEO",
+      "saved": "SEO guardado. Se publica en minutos."
+    },
+    "preview": {
+      "noTitle": "Sin título",
+      "noDescription": "Google mostrará un fragmento del texto de la página.",
+      "google": "Vista previa en Google",
+      "device": "Dispositivo",
+      "desktop": "Escritorio",
+      "mobile": "Móvil",
+      "truncated": "Google recortará este texto: lo importante, al principio.",
+      "disclaimer": "Aproximación: Google puede reescribir títulos y descripciones y su corte exacto no es público.",
+      "social": "Al compartir",
+      "network": "Red social",
+      "facebook": "Facebook / WhatsApp",
+      "x": "X",
+      "fromHost": "De {host}",
+      "noImage": "Sin imagen"
+    },
+    "analysis": {
+      "seo": "SEO",
+      "readability": "Legibilidad",
+      "seoResults": "Resultados de SEO",
+      "readabilityResults": "Resultados de legibilidad",
+      "analyzing": "Analizando…",
+      "disclaimer": "Los umbrales son convenciones de la industria, no reglas de Google: úsalos como guía, no como meta.",
+      "notAvailable": "Sin datos aún",
+      "scoreOf": "{score} de 100",
+      "ratings": {
+        "good": "Bien",
+        "improvable": "Mejorable",
+        "problem": "Necesita atención"
+      },
+      "groups": {
+        "problem": "Problemas",
+        "improvable": "Mejorables",
+        "good": "Bien hecho"
+      },
+      "levels": {
+        "veryHard": "muy difícil",
+        "hard": "difícil",
+        "fairlyHard": "algo difícil",
+        "normal": "normal",
+        "fairlyEasy": "bastante fácil",
+        "easy": "fácil",
+        "veryEasy": "muy fácil"
+      },
+      "formulas": {
+        "inflesz": "INFLESZ",
+        "flesch": "Flesch"
+      },
+      "titles": {
+        "keyphraseLength": "Longitud de la frase clave",
+        "keyphraseInTitle": "Frase clave en el título",
+        "keyphraseInMetaDescription": "Frase clave en la meta descripción",
+        "keyphraseInSlug": "Frase clave en la ruta",
+        "keyphraseInIntroduction": "Frase clave en la introducción",
+        "keyphraseInH1": "Frase clave en el H1",
+        "keyphraseInSubheadings": "Frase clave en subtítulos",
+        "keyphraseDensity": "Densidad de la frase clave",
+        "keyphraseInImageAlt": "Frase clave en las imágenes",
+        "keyphraseUsedBefore": "Frase clave ya usada",
+        "relatedKeyphrases": "Frases relacionadas",
+        "textLength": "Longitud del texto",
+        "singleH1": "Un solo H1",
+        "imagesPresent": "Imágenes",
+        "imageAltAttributes": "Texto alternativo",
+        "internalLinks": "Enlaces internos",
+        "outboundLinks": "Enlaces salientes",
+        "titleWidth": "Ancho del título",
+        "metaDescriptionLength": "Longitud de la meta descripción",
+        "slugQuality": "Ruta",
+        "titleUnique": "Título único",
+        "indexability": "Indexación",
+        "readingEase": "Facilidad de lectura",
+        "sentenceLength": "Oraciones largas",
+        "paragraphLength": "Párrafos largos",
+        "subheadingDistribution": "Distribución de subtítulos",
+        "transitionWords": "Palabras de transición",
+        "passiveVoice": "Voz pasiva",
+        "consecutiveSentences": "Inicios repetidos",
+        "sentenceVariety": "Variedad de oraciones"
+      },
+      "checks": {
+        "keyphraseLength": {
+          "good": "buena longitud ({count} palabras de contenido).",
+          "long": "{count} palabras de contenido es largo; intenta con 4 o menos.",
+          "tooLong": "{count} palabras de contenido es demasiado; elige un tema más concreto.",
+          "missing": "todavía no hay frase clave. Escribe el tema principal de la página para analizarla."
+        },
+        "keyphraseInTitle": {
+          "atStart": "la frase clave aparece al principio del título. ¡Bien!",
+          "notAtStart": "la frase aparece, pero no al principio. Muévela hacia el inicio.",
+          "partial": "están las palabras de la frase, pero no juntas. Usa la frase tal cual.",
+          "missing": "el título no menciona la frase clave.",
+          "noTitle": "falta el título SEO."
+        },
+        "keyphraseInMetaDescription": {
+          "good": "la frase clave aparece en la descripción.",
+          "tooMany": "aparece {count} veces; con una o dos basta.",
+          "missing": "la descripción no menciona la frase clave.",
+          "noDescription": "falta la meta descripción."
+        },
+        "keyphraseInSlug": {
+          "good": "la ruta incluye la frase clave.",
+          "partial": "la ruta tiene {found} de {total} palabras de la frase.",
+          "missing": "la ruta no incluye la frase clave."
+        },
+        "keyphraseInIntroduction": {
+          "good": "la frase clave aparece en el primer párrafo.",
+          "notInOneSentence": "las palabras están en el primer párrafo, pero no en la misma oración.",
+          "missing": "el primer párrafo no menciona la frase clave; preséntala desde el inicio."
+        },
+        "keyphraseInH1": {
+          "good": "el título principal (H1) incluye la frase clave.",
+          "partial": "el H1 tiene solo parte de la frase clave.",
+          "missing": "el H1 no menciona la frase clave."
+        },
+        "keyphraseInSubheadings": {
+          "good": "{reflecting} de {total} subtítulos tratan el tema. ¡Bien!",
+          "none": "ningún subtítulo H2 o H3 menciona el tema.",
+          "tooFew": "solo {reflecting} de {total} subtítulos tratan el tema; agrégalo en alguno más.",
+          "tooMany": "{reflecting} de {total} subtítulos repiten la frase; varía un poco."
+        },
+        "keyphraseDensity": {
+          "good": "aparece {count} veces ({density} %). ¡Bien!",
+          "none": "la frase clave no aparece en el texto.",
+          "tooLow": "aparece {count} veces ({density} %); menciónala un poco más.",
+          "tooHigh": "aparece {count} veces ({density} %); es más de lo recomendable.",
+          "wayTooHigh": "aparece {count} veces ({density} %); suena forzado, reduce las repeticiones."
+        },
+        "keyphraseInImageAlt": {
+          "good": "{count} de {total} imágenes describen el tema en su texto alternativo.",
+          "missing": "ninguna imagen describe el tema en su texto alternativo.",
+          "stuffed": "un texto alternativo repite la frase clave demasiadas veces."
+        },
+        "keyphraseUsedBefore": {
+          "good": "no usaste esta frase clave en otra página. ¡Bien!",
+          "once": "ya la usa otra página; compiten entre sí en Google.",
+          "many": "ya la usan {count} páginas; elige otra o une el contenido."
+        },
+        "relatedKeyphrases": {
+          "good": "las {total} frases relacionadas aparecen en el texto.",
+          "some": "aparecen {found} de {total} frases relacionadas.",
+          "none": "ninguna frase relacionada aparece en el texto."
+        },
+        "textLength": {
+          "good": "{count} palabras. ¡Bien!",
+          "goodCornerstone": "{count} palabras: suficiente para una piedra angular.",
+          "short": "{count} palabras; lo recomendable es al menos {min}.",
+          "shortCornerstone": "{count} palabras; una piedra angular debería tener al menos {min}.",
+          "tooShort": "{count} palabras es muy poco texto; escribe al menos {min}.",
+          "tooShortCornerstone": "{count} palabras es muy poco para una piedra angular (al menos {min})."
+        },
+        "singleH1": {
+          "good": "la página tiene un solo título principal.",
+          "none": "falta el título principal (H1).",
+          "many": "hay {count} títulos H1; deja solo uno."
+        },
+        "imagesPresent": {
+          "good": "la página tiene {count} imágenes.",
+          "none": "no hay imágenes; una buena foto ayuda a leer y a compartir."
+        },
+        "imageAltAttributes": {
+          "good": "todas las imágenes tienen texto alternativo.",
+          "missing": "{count} de {total} imágenes no tienen texto alternativo (deja vacías solo las decorativas).",
+          "fileName": "{count} imágenes usan un nombre de archivo como texto alternativo; describe la imagen.",
+          "generic": "{count} textos alternativos son genéricos («imagen de…»); describe lo que se ve.",
+          "tooLong": "{count} textos alternativos pasan de 200 caracteres; acórtalos."
+        },
+        "internalLinks": {
+          "good": "hay {count} enlaces internos.",
+          "none": "no hay enlaces a otras páginas del sitio.",
+          "nofollow": "los enlaces internos tienen «nofollow»; quítalo.",
+          "fewCornerstone": "una piedra angular debería tener al menos {min} enlaces internos (tiene {count})."
+        },
+        "outboundLinks": {
+          "good": "hay {count} enlaces a otros sitios.",
+          "none": "no hay enlaces a otros sitios; citar fuentes ayuda a la confianza.",
+          "nofollow": "todos los enlaces salientes tienen «nofollow»."
+        },
+        "titleWidth": {
+          "good": "el título mide unos {width} px y cabe en Google.",
+          "short": "el título mide unos {width} px; aprovecha el espacio (hasta {max} px).",
+          "tooWide": "el título mide unos {width} px y Google lo cortará (máx. {max} px).",
+          "empty": "falta el título SEO."
+        },
+        "metaDescriptionLength": {
+          "good": "{length} caracteres. ¡Bien!",
+          "short": "{length} caracteres; lo ideal es entre {min} y {max}.",
+          "long": "{length} caracteres; Google cortará después de unos {max}.",
+          "empty": "falta la meta descripción: Google tomará un fragmento al azar."
+        },
+        "slugQuality": {
+          "good": "la ruta es corta y clara.",
+          "tooLong": "la ruta tiene {length} caracteres; acórtala (máx. {max}).",
+          "tooManyWords": "el último tramo tiene {count} palabras; deja {max} o menos.",
+          "stopwords": "la ruta tiene palabras vacías ({words}); quítalas si no cambian el sentido."
+        },
+        "titleUnique": {
+          "good": "ninguna otra página tiene este título.",
+          "duplicate": "{count, plural, one {otra página tiene} other {otras # páginas tienen}} el mismo título."
+        },
+        "indexability": {
+          "good": "la página es indexable y su canonical es ella misma.",
+          "canonicalElsewhere": "el canonical apunta a otra URL ({url}); Google mostrará esa.",
+          "noindex": "la página tiene «noindex»: no aparecerá en Google."
+        },
+        "readingEase": {
+          "good": "índice {formula} de {score}: lectura {level}.",
+          "fair": "índice {formula} de {score}: lectura {level}. Usa oraciones y palabras más cortas.",
+          "hard": "índice {formula} de {score}: lectura {level}. Simplifica el texto.",
+          "notEnoughText": "hay {count} palabras; hacen falta al menos {min} para medir la legibilidad."
+        },
+        "sentenceLength": {
+          "good": "{percent} % de las oraciones pasan de {limit} palabras. ¡Bien!",
+          "tooMany": "{percent} % de las oraciones pasan de {limit} palabras; acorta algunas.",
+          "wayTooMany": "{percent} % de las oraciones pasan de {limit} palabras; divide las más largas."
+        },
+        "paragraphLength": {
+          "good": "los párrafos tienen buena longitud.",
+          "long": "hay párrafos de hasta {longest} palabras; procura quedarte en 150.",
+          "tooLong": "hay párrafos de hasta {longest} palabras; divídelos."
+        },
+        "subheadingDistribution": {
+          "good": "los subtítulos reparten bien el texto.",
+          "shortText": "el texto es corto y no necesita subtítulos.",
+          "none": "{count} palabras sin subtítulos; agrega H2 o H3 para dividir el texto.",
+          "long": "una sección tiene {longest} palabras; agrega un subtítulo.",
+          "tooLong": "hay secciones de hasta {longest} palabras sin subtítulo; divídelas."
+        },
+        "transitionWords": {
+          "good": "{percent} % de las oraciones usan conectores. ¡Bien!",
+          "few": "solo {percent} % de las oraciones usan conectores («además», «por eso»…).",
+          "tooFew": "{percent} % de las oraciones usan conectores; agrega algunos para guiar la lectura."
+        },
+        "passiveVoice": {
+          "good": "{percent} % de las oraciones en voz pasiva. ¡Bien!",
+          "some": "{percent} % de las oraciones en voz pasiva; prefiere la voz activa.",
+          "tooMuch": "{percent} % de las oraciones en voz pasiva; reescribe algunas en activa."
+        },
+        "consecutiveSentences": {
+          "good": "las oraciones no empiezan siempre igual.",
+          "repeated": "{count, plural, one {hay un grupo} other {hay # grupos}} de 3 o más oraciones seguidas que empiezan con «{word}»."
+        },
+        "sentenceVariety": {
+          "good": "buena mezcla de oraciones cortas y largas (variación {variation} %).",
+          "low": "las oraciones tienen longitudes parecidas (variación {variation} %); combina cortas y largas.",
+          "monotonous": "todas las oraciones miden casi lo mismo (variación {variation} %); suena monótono."
+        }
+      }
+    },
+    "admin": {
+      "audit": {
+        "none": "Nada pendiente aquí.",
+        "fix": "Corregir",
+        "more": "y {count} más…"
+      },
+      "overview": {
+        "eyebrow": "SEO",
+        "title": "Resumen y auditoría",
+        "description": "Lo que conviene corregir para que cada página tenga título, descripción, indexación y enlaces en orden.",
+        "auditFailed": "No pudimos generar la auditoría",
+        "auditFailedHint": "La API no respondió. Inténtalo de nuevo en un momento.",
+        "kpis": {
+          "pages": "Páginas publicadas",
+          "issues": "Pendientes",
+          "issuesHint": "Faltantes, repetidos, puntaje bajo y cadenas",
+          "redirects": "Redirecciones activas",
+          "notFound": "404 abiertos"
+        },
+        "auditTitle": "Auditoría",
+        "generatedAt": "Generada el {date}",
+        "missingTitle": "Sin título propio",
+        "missingTitleHint": "Usan solo la plantilla; un título escrito a mano suele funcionar mejor.",
+        "missingDescription": "Sin meta descripción propia",
+        "missingDescriptionHint": "Google toma un fragmento al azar si no la hay.",
+        "duplicateTitles": "Títulos repetidos",
+        "duplicateTitlesHint": "Varias páginas compiten con el mismo título.",
+        "duplicateDescriptions": "Descripciones repetidas",
+        "duplicateDescriptionsHint": "Cada página debería describirse distinto.",
+        "lowScores": "Puntaje SEO bajo",
+        "lowScoresHint": "Menos de 50 en el último análisis.",
+        "noindex": "Fuera de Google (noindex)",
+        "noindexHint": "Revisa que sea a propósito.",
+        "missingTranslation": "Sin traducción",
+        "missingTranslationHint": "Les falta su versión en el otro idioma.",
+        "orphans": "Páginas huérfanas",
+        "orphansHint": "Ninguna otra página las enlaza.",
+        "redirectChains": "Cadenas y bucles de redirecciones",
+        "redirectChainsHint": "Cada salto extra hace más lenta la visita; un bucle la rompe.",
+        "noChains": "Sin cadenas ni bucles.",
+        "loop": "Bucle",
+        "fixChain": "Ver redirecciones"
+      },
+      "entities": {
+        "eyebrow": "SEO",
+        "title": "SEO del catálogo",
+        "description": "Título, descripción, indexación y vista al compartir de aliados, zonas, ocasiones y el listado.",
+        "typesLabel": "Tipo de entidad",
+        "empty": "No hay entidades publicadas de este tipo",
+        "emptyHint": "Cuando haya aliados aprobados y publicados aparecerán aquí.",
+        "caption": "{type} y el estado de su SEO por idioma",
+        "columns": {
+          "entity": "Entidad",
+          "locale": "SEO en {locale}"
+        },
+        "opensNewTab": "(se abre en otra pestaña)",
+        "status": {
+          "unknown": "Sin datos",
+          "custom": "Propio",
+          "template": "Plantilla",
+          "score": "Puntaje {score}"
+        },
+        "edit": "Editar {locale}",
+        "pagination": "Paginación",
+        "pageOf": "Página {page} de {pages} · {total} en total",
+        "previous": "Anterior",
+        "next": "Siguiente"
+      },
+      "entity": {
+        "title": "SEO de la entidad",
+        "description": "Lo que escribas aquí reemplaza a la plantilla; deja un campo vacío para usarla.",
+        "back": "Volver",
+        "view": "Ver la página",
+        "localeLabel": "Idioma",
+        "locales": {
+          "es": "Español",
+          "en": "Inglés"
+        }
+      },
+      "templates": {
+        "eyebrow": "SEO",
+        "title": "Plantillas",
+        "description": "Títulos y descripciones automáticos por tipo de página e idioma. Cada página puede escribir los suyos.",
+        "loadFailed": "No pudimos cargar las plantillas",
+        "typesLabel": "Tipo de página",
+        "saved": "Plantillas guardadas. Se aplican en minutos.",
+        "saveHint": "Se guardan las dos versiones de «{type}».",
+        "save": "Guardar plantillas",
+        "locales": {
+          "es": "Español",
+          "en": "Inglés"
+        },
+        "factory": "De fábrica",
+        "titleTpl": "Título",
+        "descriptionTpl": "Descripción",
+        "preview": "Vista previa con datos reales",
+        "width": "Título: unos {width} de {max} px",
+        "ogTitleTpl": "Título para compartir",
+        "ogHint": "Vacío: el título SEO.",
+        "ogDescriptionTpl": "Descripción para compartir",
+        "robotsIndex": "Mostrar en buscadores (index)",
+        "robotsFollow": "Seguir enlaces (follow)",
+        "schemaType": "Tipo de schema",
+        "sample": {
+          "pageTitle": "Nosotros",
+          "pageExcerpt": "Conectamos a quienes visitan Bahía de Banderas con chefs privados, mixólogos y sommeliers verificados."
+        }
+      },
+      "settings": {
+        "eyebrow": "SEO",
+        "title": "Ajustes SEO",
+        "description": "Datos del sitio que usan todas las páginas: nombre, separador, organización, robots y verificaciones.",
+        "loadFailed": "No pudimos cargar los ajustes",
+        "saved": "Ajustes guardados. Se aplican en minutos.",
+        "save": "Guardar ajustes",
+        "site": "Sitio",
+        "siteHint": "Aparecen en títulos (%%sitename%% y %%sep%%) y al compartir.",
+        "siteName": "Nombre del sitio",
+        "siteNameHint": "Se escribe ChefConnectMX.",
+        "separator": "Separador de títulos",
+        "separatorHint": "Separa el título de la página del nombre del sitio.",
+        "separatorCustom": "Separador propio",
+        "defaultOgImage": "Imagen para compartir por omisión",
+        "defaultOgImageHint": "Se usa cuando una página no tiene imagen propia. Recomendado: 1200 × 630 px.",
+        "organization": "Organización",
+        "organizationHint": "Datos estructurados de la empresa (Organization) para Google.",
+        "orgName": "Nombre",
+        "orgLegalName": "Razón social",
+        "orgUrl": "URL",
+        "orgEmail": "Correo de contacto",
+        "orgPhone": "Teléfono",
+        "orgLogo": "Logotipo",
+        "orgLogoHint": "Cuadrado o rectangular, mínimo 112 × 112 px.",
+        "sameAs": "Perfiles oficiales (sameAs)",
+        "sameAsItem": "Perfil {number}",
+        "removeSameAs": "Quitar el perfil {number}",
+        "addSameAs": "Agregar perfil",
+        "sameAsHint": "Instagram, Facebook, LinkedIn… (https, hasta 10).",
+        "robots": "robots.txt",
+        "robotsHint": "Qué pueden rastrear los buscadores. El sitemap se agrega solo.",
+        "robotsTxt": "Reglas propias",
+        "robotsTxtHint": "Sin «User-agent» se suman a las reglas de siempre; con «User-agent» reemplazan el archivo completo.",
+        "robotsPreview": "Así quedará",
+        "llms": "llms.txt",
+        "llmsHint": "Guía del sitio para asistentes de IA (formato Markdown).",
+        "llmsTxt": "Contenido",
+        "llmsTxtHint": "Vacío: se genera con las páginas principales, zonas y ocasiones.",
+        "llmsOpen": "Ver /llms.txt",
+        "verification": "Verificación de buscadores",
+        "verificationHint": "Códigos de Search Console y Bing Webmaster Tools; van en el encabezado de todas las páginas.",
+        "engines": {
+          "google": "Google Search Console",
+          "bing": "Bing Webmaster Tools"
+        },
+        "engineHints": {
+          "google": "Solo el valor de «content» de la etiqueta google-site-verification.",
+          "bing": "Solo el valor de «content» de la etiqueta msvalidate.01."
+        },
+        "noImage": "Sin imagen",
+        "chooseImage": "Elegir de la biblioteca",
+        "removeImage": "Quitar"
+      },
+      "redirects": {
+        "eyebrow": "SEO",
+        "title": "Redirecciones",
+        "description": "Envía las URL antiguas a las nuevas sin perder visitas ni posicionamiento. Se aplican sin publicar de nuevo el sitio (en menos de un minuto).",
+        "export": "Exportar CSV",
+        "create": "Nueva redirección",
+        "createTitle": "Nueva redirección",
+        "createDescription": "Las rutas llevan el idioma si lo tienen: /es/nosotros.",
+        "editTitle": "Editar redirección",
+        "edit": "Editar",
+        "saved": "Redirección guardada.",
+        "save": "Guardar",
+        "fields": {
+          "source": "Origen",
+          "matchType": "Tipo",
+          "target": "Destino",
+          "statusCode": "Código",
+          "preserveQuery": "Conservar los parámetros (?utm=…)",
+          "isActive": "Activa",
+          "note": "Nota interna"
+        },
+        "hints": {
+          "source": {
+            "exact": "Ruta exacta del sitio, por ejemplo /es/nosotros-viejo.",
+            "prefix": "/blog cubre /blog y /blog/lo-que-sea (no /blogger) y pasa el resto al destino.",
+            "regex": "Expresión sobre la ruta en minúsculas; usa $1…$9 en el destino."
+          },
+          "gone": "410 y 451 no redirigen: responden que la página ya no está.",
+          "target": "Ruta del sitio (/es/how-it-works) o URL https.",
+          "targetRegex": "Puedes usar $1…$9 con los grupos de la expresión."
+        },
+        "noTarget": "Sin destino",
+        "matchTypes": {
+          "exact": "Exacta",
+          "prefix": "Prefijo",
+          "regex": "Expresión regular"
+        },
+        "codes": {
+          "301": "301 · permanente",
+          "302": "302 · temporal",
+          "307": "307 · temporal (método)",
+          "308": "308 · permanente (método)",
+          "410": "410 · ya no existe",
+          "451": "451 · motivos legales"
+        },
+        "columns": {
+          "source": "Origen",
+          "target": "Destino",
+          "status": "Código",
+          "origin": "Creada por",
+          "hits": "Visitas",
+          "updatedAt": "Actualizada",
+          "actions": "Acciones"
+        },
+        "inactive": "Inactiva",
+        "origins": {
+          "manual": "A mano",
+          "auto_slug_change": "Cambio de ruta",
+          "import": "Importación"
+        },
+        "deactivate": "Desactivar",
+        "activate": "Activar",
+        "delete": "Borrar",
+        "deleteTitle": "¿Borrar la redirección?",
+        "deleteDescription": "Quien visite {source} verá la página de «no encontrada». Si solo quieres pausarla, mejor desactívala.",
+        "emptyFiltered": "Ninguna redirección coincide con los filtros",
+        "empty": "Aún no hay redirecciones",
+        "emptyHint": "Crea una a mano, importa las URL antiguas en CSV o créalas desde el monitor de 404.",
+        "search": "Buscar por origen, destino o nota",
+        "filterActive": "Estado",
+        "activeOnly": "Activas",
+        "inactiveOnly": "Inactivas",
+        "import": {
+          "trigger": "Importar CSV",
+          "title": "Importar redirecciones",
+          "description": "Columnas source, target y code (opcionales: type, preserve_query, note). Con o sin encabezado; separador «,» o «;».",
+          "file": "Archivo CSV",
+          "fileHint": "Hasta 2 MB y 5 000 filas. Los orígenes que ya existen se omiten.",
+          "problems": {
+            "empty": "El archivo está vacío.",
+            "tooManyRows": "El archivo tiene más de 5 000 filas."
+          },
+          "previewSummary": "{rows} filas listas para importar · {errors} con errores",
+          "previewFormat": "Separador «{delimiter}» · {header, select, yes {con encabezado} other {sin encabezado}}",
+          "rowProblems": {
+            "invalidCode": "Línea {line}: código no válido ({value}).",
+            "invalidType": "Línea {line}: tipo no válido ({value}); usa exact, prefix o regex.",
+            "missingSource": "Línea {line}: falta el origen.",
+            "missingTarget": "Línea {line}: falta el destino."
+          },
+          "report": "Importadas: {created} · omitidas: {skipped} · con error: {errors}.",
+          "reportError": "Línea {line}: {message}",
+          "submit": "Importar"
+        },
+        "tester": {
+          "title": "Probador de URL",
+          "description": "Escribe una ruta para ver a dónde llevaría y si hay cadenas o bucles.",
+          "path": "Ruta",
+          "locale": "Idioma",
+          "noLocale": "Tal cual",
+          "submit": "Probar",
+          "noMatch": "{path} no tiene redirecciones: se mostrará la página que exista (o un 404).",
+          "loop": "¡Bucle! La cadena vuelve a una ruta anterior.",
+          "longChain": "Cadena de {hops} saltos: apunta la primera directo al destino final."
+        }
+      },
+      "notFound": {
+        "eyebrow": "SEO",
+        "title": "Monitor de 404",
+        "description": "Rutas que la gente visitó y no existen, ordenadas por visitas. Redirige las importantes; ignora las que no.",
+        "columns": {
+          "path": "Ruta",
+          "hits": "Visitas",
+          "referrer": "Llegan desde",
+          "status": "Estado",
+          "lastSeenAt": "Última visita",
+          "actions": "Acciones"
+        },
+        "emptyFiltered": "Ningún 404 coincide con los filtros",
+        "empty": "Ningún 404 registrado",
+        "emptyHint": "Cuando alguien visite una ruta que no existe, aparecerá aquí.",
+        "direct": "Directo",
+        "statuses": {
+          "open": "Abierto",
+          "ignored": "Ignorado",
+          "redirected": "Redirigido"
+        },
+        "redirectTitle": "Redirigir esta ruta",
+        "redirectDescription": "Se crea una redirección exacta desde la ruta del 404.",
+        "redirect": "Redirigir",
+        "ignore": "Ignorar",
+        "reopen": "Reabrir",
+        "search": "Buscar por ruta"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 6
+    paths:
+        - app
+        - routes
+        - database
+    # Los puertos y el modelo de lectura se tipan con docblocks (`list<…>`, `array<string, …>`, `callable(…): T`).
+    treatPhpDocTypesAsCertain: false
+    reportUnmatchedIgnoredErrors: false

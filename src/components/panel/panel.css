@@ -1,0 +1,417 @@
+/*
+ * Estilos propios del sistema de panel (administración y aliado). Complementan los tokens de `src/app/globals.css`
+ * (que es del frente público y no se modifica). Reglas de color de la marca (02 §6.4):
+ *  - Dorado como texto o filete SOLO sobre noche/carbón/grafito; sobre claro, `brand-700` (#82652E).
+ *  - El relleno dorado (#B28D42) siempre con texto negro.
+ * Toda animación se apaga con `prefers-reduced-motion`.
+ */
+
+/* El panel es una herramienta a pantalla completa: se oculta el encabezado, el aviso dorado y el pie del sitio. */
+body:has([data-panel-shell]) > :is(header, footer),
+body:has([data-panel-shell]) > p:has(+ header) {
+  display: none;
+}
+
+.panel-shell {
+  --panel-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --panel-gold: #b28d42;
+  --panel-gold-text-dark: #d9bc7b;
+  --panel-night: #0a0a0a;
+}
+
+/* Saltar al contenido del panel (primer elemento enfocable). */
+.panel-skip {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  z-index: 60;
+  transform: translateY(-200%);
+  border-radius: 0.5rem;
+  background: #ffffff;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #212529;
+  box-shadow: 0 6px 24px rgb(10 10 10 / 0.18);
+}
+.panel-skip:focus-visible {
+  transform: none;
+}
+
+/* ---- Barra lateral --------------------------------------------------------------------------- */
+.panel-sidebar {
+  transition: width 220ms var(--panel-ease);
+  background-image:
+    radial-gradient(120% 60% at 0% 0%, rgb(178 141 66 / 0.08), transparent 60%),
+    linear-gradient(180deg, #0a0a0a 0%, #111214 100%);
+}
+
+.panel-side-link {
+  position: relative;
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 0.625rem;
+  padding: 0 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgb(246 244 239 / 0.74);
+  transition:
+    background-color 160ms var(--panel-ease),
+    color 160ms var(--panel-ease);
+}
+.panel-side-link svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+  color: rgb(246 244 239 / 0.6);
+  transition: color 160ms var(--panel-ease);
+}
+.panel-side-link:hover {
+  background: rgb(246 244 239 / 0.06);
+  color: #f6f4ef;
+}
+.panel-side-link:hover svg {
+  color: #f6f4ef;
+}
+.panel-side-link[aria-current='page'] {
+  background: linear-gradient(90deg, rgb(178 141 66 / 0.16), rgb(178 141 66 / 0.04));
+  color: #f6f4ef;
+  font-weight: 600;
+}
+.panel-side-link[aria-current='page'] svg {
+  color: var(--panel-gold-text-dark);
+}
+.panel-side-link[aria-current='page']::before {
+  content: '';
+  position: absolute;
+  left: -0.75rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--panel-gold);
+}
+.panel-side-link:focus-visible {
+  outline: 2px solid #c6a15a;
+  outline-offset: 1px;
+}
+.panel-side-badge {
+  min-width: 1.375rem;
+  border-radius: 999px;
+  background: var(--panel-gold);
+  padding: 0.0625rem 0.4rem;
+  text-align: center;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--panel-night);
+  font-variant-numeric: tabular-nums;
+}
+.panel-side-dot {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.85rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--panel-gold);
+  box-shadow: 0 0 0 2px var(--panel-night);
+}
+
+.panel-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(246 244 239 / 0.18) transparent;
+}
+
+/* ---- Barra superior --------------------------------------------------------------------------- */
+.panel-icon-button {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.625rem;
+  color: #212529;
+}
+.panel-icon-button:hover {
+  background: rgb(10 10 10 / 0.05);
+}
+.panel-icon-button svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.panel-search-button {
+  display: inline-flex;
+  min-height: 2.5rem;
+  min-width: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.625rem;
+  border: 1px solid #e6e0d2;
+  background: #ffffff;
+  padding: 0 0.625rem;
+  font-size: 0.8125rem;
+  color: #5c564c;
+  transition: border-color 160ms var(--panel-ease);
+}
+.panel-search-button:hover {
+  border-color: #d9bc7b;
+  color: #212529;
+}
+@media (min-width: 48rem) {
+  .panel-search-button {
+    min-width: 15rem;
+    justify-content: flex-start;
+  }
+  .panel-search-button kbd {
+    margin-left: auto;
+  }
+}
+
+/* ---- Barra inferior (móvil) ------------------------------------------------------------------- */
+.panel-tab {
+  display: flex;
+  min-height: 3.75rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: rgb(246 244 239 / 0.72);
+}
+.panel-tab svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.panel-tab[aria-current='page'] {
+  color: var(--panel-gold-text-dark);
+}
+.panel-tab-dot {
+  position: absolute;
+  top: -0.125rem;
+  right: -0.25rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--panel-gold);
+}
+.panel-tab:focus-visible {
+  outline: 2px solid #c6a15a;
+  outline-offset: -4px;
+}
+
+/* ---- Pestañas de sección ---------------------------------------------------------------------- */
+.panel-tabs {
+  scrollbar-width: none;
+}
+
+/* ---- Superposiciones (diálogos, menús, cajón) ------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  .panel-overlay[data-state='open'] {
+    animation: panel-fade-in 180ms var(--panel-ease, ease);
+  }
+  .panel-dialog[data-state='open'] {
+    animation: panel-dialog-in 220ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .panel-pop[data-state='open'] {
+    animation: panel-pop-in 160ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .panel-drawer[data-state='open'] {
+    animation: panel-drawer-in 260ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .panel-kpi {
+    will-change: transform;
+  }
+}
+@keyframes panel-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes panel-dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, calc(-50% + 8px)) scale(0.98);
+  }
+}
+@keyframes panel-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+@keyframes panel-drawer-in {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+/* ---- Esqueletos ------------------------------------------------------------------------------- */
+.panel-skeleton {
+  background-image: linear-gradient(
+    90deg,
+    rgb(237 230 216 / 0) 0%,
+    rgb(255 255 255 / 0.7) 50%,
+    rgb(237 230 216 / 0) 100%
+  );
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .panel-skeleton {
+    animation: panel-shimmer 1.4s ease-in-out infinite;
+  }
+}
+@keyframes panel-shimmer {
+  from {
+    background-position: 150% 0;
+  }
+  to {
+    background-position: -50% 0;
+  }
+}
+
+/* ---- Paleta de comandos (cmdk) ---------------------------------------------------------------- */
+.panel-command [cmdk-group-heading] {
+  padding: 0.75rem 0.625rem 0.375rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5c564c;
+}
+.panel-command-item {
+  display: flex;
+  min-height: 2.75rem;
+  cursor: default;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 0.625rem;
+  padding: 0 0.75rem;
+  font-size: 0.875rem;
+  color: #212529;
+}
+.panel-command-item svg {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  color: #5c564c;
+}
+.panel-command-item[data-selected='true'] {
+  background: #0a0a0a;
+  color: #f6f4ef;
+}
+.panel-command-item[data-selected='true'] svg {
+  color: #d9bc7b;
+}
+
+/* ---- Avisos (sonner) -------------------------------------------------------------------------- */
+.panel-toast {
+  font-family: var(--font-sans, inherit) !important;
+  border-radius: 0.875rem !important;
+  border: 1px solid #e6e0d2 !important;
+  box-shadow: 0 12px 32px rgb(10 10 10 / 0.12) !important;
+}
+.panel-toast[data-type='success'] {
+  border-left: 3px solid #2f6b4f !important;
+}
+.panel-toast[data-type='error'] {
+  border-left: 3px solid #a63a2b !important;
+}
+.panel-toast[data-type='warning'] {
+  border-left: 3px solid #9a5b14 !important;
+}
+.panel-toast-title {
+  font-weight: 600 !important;
+  color: #212529 !important;
+}
+
+/* ---- Calendario (FullCalendar 7, tema clásico) con la paleta de la marca --------------------- */
+.panel-calendar {
+  --fc-classic-button: #ffffff;
+  --fc-classic-button-border: #e6e0d2;
+  /* «Strong» es el fondo al pasar el puntero, al pulsar y de la vista elegida; el texto de los botones es oscuro, así que
+     va en arena (en negro, el texto desaparecía). La vista elegida lleva su propia píldora oscura, abajo. */
+  --fc-classic-button-strong: #ede6d8;
+  --fc-classic-button-strong-border: #d9cfb8;
+  --fc-classic-button-outline: #82652e66;
+  --fc-classic-button-foreground: #212529;
+  --fc-classic-primary: #0a0a0a;
+  --fc-classic-primary-foreground: #f6f4ef;
+  --fc-classic-event: #0a0a0a;
+  --fc-classic-event-contrast: #f6f4ef;
+  --fc-classic-background-event: #2f6b4f;
+  --fc-classic-background-event-opacity: 9%;
+  --fc-classic-highlight: #f3ead380;
+  --fc-classic-today: #faf6ec;
+  --fc-classic-now: #a63a2b;
+  --fc-classic-background: #ffffff;
+  --fc-classic-faint: #0a0a0a06;
+  --fc-classic-muted: #ede6d880;
+  --fc-classic-strong: #ede6d8;
+  --fc-classic-foreground: #212529;
+  /* Días de otro mes: más tenues que el texto, pero con 4.5:1 sobre blanco y sobre «hoy» (#8a847a daba 3.7:1). */
+  --fc-classic-faint-foreground: #736d63;
+  --fc-classic-muted-foreground: #5c564c;
+  --fc-classic-border: #ede6d8;
+  --fc-classic-strong-border: #e6e0d2;
+  font-family: var(--font-sans, inherit);
+}
+.panel-calendar [class*='fc-classic'] {
+  font-family: inherit;
+}
+/* Vista elegida (Mes · Semana · Agenda): píldora oscura con texto claro, como los demás selectores del panel. */
+.panel-calendar button[aria-selected='true'] {
+  background-color: #0a0a0a;
+  border-color: #0a0a0a;
+  color: #f6f4ef;
+}
+.panel-calendar .cc-event {
+  border-radius: 0.375rem;
+  border: 0;
+  padding: 1px 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+/* El texto interior de los eventos «de lista» (horas en la vista de mes) trae el color de texto del tema (#212529): sobre
+   el fondo de su estado (negro en «confirmada») no se leía (1.28:1, axe). Hereda el color del evento. */
+.panel-calendar .cc-event * {
+  color: inherit;
+}
+.panel-calendar .cc-event-requested {
+  background: #9a5b14;
+  color: #ffffff;
+}
+.panel-calendar .cc-event-accepted {
+  background: #34566f;
+  color: #ffffff;
+}
+.panel-calendar .cc-event-confirmed {
+  background: #0a0a0a;
+  color: #d9bc7b;
+}
+.panel-calendar .cc-event-completed,
+.panel-calendar .cc-event-settled {
+  background: #2f6b4f;
+  color: #ffffff;
+}
+.panel-calendar .cc-blocked {
+  background: repeating-linear-gradient(
+    135deg,
+    rgb(166 58 43 / 0.08) 0 6px,
+    rgb(166 58 43 / 0.02) 6px 12px
+  ) !important;
+}
+
+/* ---- Impresión: solo el contenido ------------------------------------------------------------- */
+@media print {
+  .panel-sidebar,
+  .panel-topbar,
+  .panel-tabbar {
+    display: none !important;
+  }
+}

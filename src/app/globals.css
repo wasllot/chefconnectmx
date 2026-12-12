@@ -1,0 +1,857 @@
+@import 'tailwindcss';
+
+/*
+ * Sistema de diseño «la campana y la brasa» (docs/research/02-design-references.md §6).
+ *
+ * Identidad de marca tomada del sitio actual (chefconnectmx.com): negro y carbón con dorado #B28D42 y tipografía
+ * Montserrat. La escala `brand` gira en torno al dorado (500).
+ *
+ * Reglas del dorado (contrastes WCAG calculados en 02 §6.4):
+ *  - Relleno dorado (`brand-500`) siempre con texto negro (`night`, 6.39:1). El blanco no alcanza (3.10:1).
+ *  - Texto o filete dorado SOLO sobre `night`, `charcoal` o `graphite` (brand-300/400/500).
+ *  - Sobre fondo claro, el texto dorado es `brand-700` (#82652E, 4.96:1 sobre crema); el `brand-500` no pasa ni 3:1.
+ *  - Crema y hueso casi no se distinguen (1.13:1): sepáralos con un filete, no solo con el color.
+ *
+ * Tipografía: Montserrat ligera para los titulares (opción A). La opción B (Bodoni Moda para titulares) queda lista
+ * como interruptor: carga la fuente con next/font en `src/app/[locale]/layout.tsx` con `variable: '--font-bodoni'`,
+ * añade `bodoni.variable` y la clase `display-bodoni` al <html>. Solo cambia `--font-display`; UI, precios y
+ * formularios siguen en Montserrat. No se carga por defecto (0 KB extra).
+ */
+@theme {
+  /* — Color: marca (sin cambios) — */
+  --color-brand-50: #faf6ec;
+  --color-brand-100: #f3ead3;
+  --color-brand-200: #e8d5a9;
+  --color-brand-300: #d9bc7b;
+  --color-brand-400: #c6a15a;
+  --color-brand-500: #b28d42;
+  --color-brand-600: #9c7a38;
+  --color-brand-700: #82652e;
+  --color-brand-800: #6a5126;
+  --color-brand-900: #4f3c1c;
+  --color-ink: #212529;
+  --color-night: #0a0a0a;
+  --color-charcoal: #212529;
+  --color-muted: #666b70;
+  --color-cream: #f6f4ef;
+  --color-line: #e6e0d2;
+
+  /* — Color: ampliación de 02 §6.4 — */
+  --color-graphite: #2e3338; /* tarjetas y paneles sobre carbón */
+  --color-bone: #ede6d8; /* superficie alterna clara */
+  --color-stone: #5c564c; /* texto secundario sobre crema/hueso (6.61 / 5.85 : 1) */
+  --color-success: #2f6b4f;
+  /* #93560f: con #9a5b14 la insignia de aviso sobre crema quedaba en 4.44:1 (axe); así da 4.78 y 5.34 sobre crema. */
+  --color-warning: #93560f;
+  --color-danger: #a63a2b;
+  --color-info: #34566f;
+  /* Estados sobre fondo oscuro */
+  --color-success-on-dark: #8fd0ae;
+  --color-warning-on-dark: #e8b26a;
+  --color-danger-on-dark: #f0907f;
+
+  /* — Tipografía — */
+  --font-display:
+    var(--font-display-family, var(--font-montserrat)), ui-sans-serif, system-ui, sans-serif;
+  --font-sans:
+    var(--font-montserrat), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+
+  /* Escala `clamp()` de 02 §6.3 (rem + vw: respeta el tamaño de letra del usuario). */
+  --text-display-xl: clamp(2.5rem, 0.9rem + 8.4vw, 8.75rem);
+  --text-display-xl--line-height: 1;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-xl--font-weight: 300;
+  /* Titular del héroe: misma familia, un paso menor para que 50–60 caracteres quepan en 3–4 líneas. */
+  --text-display-hero: clamp(2.5rem, 1rem + 4.8vw, 6rem);
+  --text-display-hero--line-height: 1;
+  --text-display-hero--letter-spacing: -0.02em;
+  --text-display-hero--font-weight: 300;
+  --text-display-l: clamp(2rem, 0.8rem + 5.2vw, 5.75rem);
+  --text-display-l--line-height: 1.02;
+  --text-display-l--letter-spacing: -0.02em;
+  --text-display-l--font-weight: 300;
+  --text-display-m: clamp(1.625rem, 0.9rem + 2.6vw, 3.25rem);
+  --text-display-m--line-height: 1.1;
+  --text-display-m--letter-spacing: -0.015em;
+  --text-display-m--font-weight: 400;
+  --text-title: clamp(1.25rem, 1rem + 0.9vw, 1.75rem);
+  --text-title--line-height: 1.25;
+  --text-title--letter-spacing: -0.01em;
+  --text-title--font-weight: 600;
+  --text-lead: clamp(1.0625rem, 0.98rem + 0.4vw, 1.3125rem);
+  --text-lead--line-height: 1.55;
+  --text-label: 0.75rem;
+  --text-label--line-height: 1.3;
+  --text-label--letter-spacing: 0.16em;
+  --text-label--font-weight: 600;
+
+  /* — Movimiento (02 §6.7) — */
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1); /* Marquet / Webflow */
+  --ease-reveal: cubic-bezier(0.21, 0.54, 0.3, 0.78); /* Rossini, títulos */
+  --ease-ui: cubic-bezier(0.4, 0, 0.2, 1); /* interfaz */
+  --ease-quart: cubic-bezier(0.165, 0.84, 0.44, 1); /* botones */
+  --ease-in-out-quint: cubic-bezier(0.83, 0, 0.17, 1); /* cortinas y clip-path de ida y vuelta */
+}
+
+/* Tokens que no generan utilidades: duraciones, rejilla, ritmo de sección y alto del encabezado. */
+:root {
+  --dur-fast: 200ms;
+  --dur-ui: 350ms;
+  --dur-reveal: 1000ms;
+  --dur-slow: 1400ms;
+  --stagger: 80ms;
+
+  /* Rejilla a sangre: 96 vw de ancho útil, sin tope hasta 1920 px. */
+  --page-margin: clamp(1rem, 3vw, 3rem);
+  --grid-gap: clamp(0.75rem, 1.5vw, 1.5rem);
+  --page-max: 1936px; /* 1840 px de contenido + márgenes */
+
+  /* Ritmo entre secciones: S (módulos densos) · M (por defecto) · L. Más compacto que Marquet y Rossini. */
+  --section-y-s: clamp(2.5rem, 4.5vw, 4rem);
+  --section-y: clamp(3.5rem, 7vw, 6.5rem);
+  --section-y-l: clamp(4.5rem, 9vw, 8rem);
+
+  /* Encabezado: 64 px en móvil, 72 px en escritorio (más 12 px de aire visual arriba del todo). */
+  --header-h: 4rem;
+  --announce-h: 2rem;
+}
+
+@media (width >= 64rem) {
+  :root {
+    --header-h: 4.5rem;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* El encabezado fijo no tapa el destino de un ancla. */
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+  }
+  html.display-bodoni {
+    --font-display-family: var(--font-bodoni);
+  }
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+  /* Titulares largos en español ("gastronómicas", "experiencias") en pantallas angostas. */
+  @media (width < 40rem) {
+    h1,
+    h2 {
+      hyphens: auto;
+      overflow-wrap: break-word;
+    }
+  }
+  ::selection {
+    background: var(--color-brand-200);
+    color: var(--color-night);
+  }
+  /* Anillo de foco: brand-700 sobre claro, brand-400 sobre oscuro (ver `tone-dark`). */
+  :focus-visible {
+    outline: 2px solid var(--tone-focus, var(--color-brand-700));
+    outline-offset: 3px;
+  }
+  /* Los hijos de la rejilla van a todo el ancho salvo que una utilidad (`lg:col-span-7`…) diga otra cosa: está en la
+   * capa base para que cualquier utilidad de columna gane. */
+  .page-grid > *,
+  .grid-cols-subgrid > * {
+    grid-column: 1 / -1;
+  }
+  /* Cifras de precio alineadas. */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ——— Tonos: cada sección declara si es oscura o clara y los componentes leen estas variables ——— */
+@utility tone-dark {
+  --tone-fg: var(--color-cream);
+  --tone-muted: rgb(246 244 239 / 0.72); /* 7.94:1 sobre carbón */
+  --tone-subtle: rgb(246 244 239 / 0.62); /* ≥ 5.97:1 sobre carbón */
+  --tone-accent: var(--color-brand-400); /* 6.35:1 sobre carbón */
+  --tone-accent-strong: var(--color-brand-300);
+  --tone-line: rgb(246 244 239 / 0.16);
+  --tone-line-strong: rgb(246 244 239 / 0.32);
+  --tone-focus: var(--color-brand-400);
+  --tone-surface: rgb(246 244 239 / 0.04);
+  color: var(--tone-fg);
+}
+@utility tone-light {
+  --tone-fg: var(--color-ink);
+  --tone-muted: var(--color-stone);
+  --tone-subtle: var(--color-stone);
+  --tone-accent: var(--color-brand-700); /* 4.96:1 sobre crema */
+  --tone-accent-strong: var(--color-brand-800);
+  --tone-line: rgb(33 37 41 / 0.14);
+  --tone-line-strong: rgb(33 37 41 / 0.32);
+  --tone-focus: var(--color-brand-700);
+  --tone-surface: rgb(255 255 255 / 0.6);
+  color: var(--tone-fg);
+}
+
+/* ——— Rejilla de 12 columnas a sangre (02 §6.2) ———
+ * 4 columnas < 640 px · 8 columnas de 640 a 1023 · 12 desde 1024, con la columna 1 más ancha como margen de índice.
+ * Los hijos van a todo el ancho por defecto; colócalos con `lg:col-start-2 lg:col-span-8`, etc. */
+@utility page-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  width: 100%;
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding-inline: var(--page-margin);
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  @media (width >= 64rem) {
+    grid-template-columns: minmax(3.25rem, 1.25fr) repeat(11, minmax(0, 1fr));
+  }
+}
+/* Contenedor de página sin rejilla (mismo ancho y márgenes). */
+@utility page-wrap {
+  width: 100%;
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding-inline: var(--page-margin);
+}
+/* Medida de lectura. */
+@utility measure {
+  max-width: 64ch;
+}
+
+/* ——— Ritmo de sección ——— */
+@utility section-s {
+  padding-block: var(--section-y-s);
+}
+@utility section-m {
+  padding-block: var(--section-y);
+}
+@utility section-l {
+  padding-block: var(--section-y-l);
+}
+
+/* ——— Tipografía de apoyo ——— */
+@utility label {
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  letter-spacing: var(--text-label--letter-spacing);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+/* Numerales de índice y cifras grandes: proporcionales (el "1" tabular de Montserrat lleva remates y desentona). */
+@utility numeral {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-variant-numeric: proportional-nums lining-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+/* ——— Formas ——— */
+/* El arco de la campana: héroe, retrato del perfil y cierre (y solo ahí). */
+@utility arch {
+  border-radius: 999px 999px 0 0;
+}
+/* Grano de 4–6 % sobre fondos oscuros (decorativo). */
+@utility grain {
+  position: relative;
+  isolation: isolate;
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.06;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+/* Marco de marca donde aún no hay fotografía: penumbra cálida con brillo dorado. */
+@utility brand-texture {
+  background-color: var(--color-night);
+  background-image:
+    radial-gradient(120% 80% at 80% 10%, rgb(178 141 66 / 0.34), transparent 60%),
+    radial-gradient(90% 70% at 10% 100%, rgb(198 161 90 / 0.18), transparent 65%),
+    linear-gradient(160deg, #1a1714 0%, #0a0a0a 70%);
+}
+
+/* ——— Botones ——— */
+/* Píldora dorada: el relleno más claro barre de izquierda a derecha (350 ms) y el texto negro conserva el contraste. */
+@utility btn-sweep {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition: transform 120ms var(--ease-ui);
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: var(--sweep, var(--color-brand-300));
+    transform: scaleX(0);
+    transform-origin: right center;
+    transition: transform var(--dur-ui) var(--ease-quart);
+  }
+  &:hover::before,
+  &:focus-visible::before {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+/* Enlace con subrayado que se dibuja (entra por la izquierda, sale por la derecha). */
+@utility link-draw {
+  position: relative;
+  text-decoration: none;
+  &::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -0.25em;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right center;
+    transition: transform 400ms var(--ease-out-expo);
+  }
+  &:hover::after,
+  &:focus-visible::after,
+  &[aria-current='page']::after,
+  &[aria-current='true']::after {
+    transform: scaleX(1);
+    transform-origin: left center;
+    transition-duration: 600ms;
+  }
+}
+
+/* Campos "de línea" (pie, formularios de marketing): solo borde inferior, etiqueta visible. */
+@utility field-line {
+  width: 100%;
+  min-height: 2.75rem;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--tone-line-strong, rgb(33 37 41 / 0.32));
+  border-radius: 0;
+  padding: 0.5rem 0;
+  color: inherit;
+  font: inherit;
+  &:focus-visible {
+    outline-offset: 2px;
+    border-bottom-color: var(--tone-accent, var(--color-brand-700));
+  }
+  & option {
+    color: var(--color-ink);
+  }
+}
+
+/* Barra de desplazamiento oculta (rieles con scroll-snap; siguen siendo operables con teclado y flechas). */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ——— Encabezado ——— */
+@layer components {
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: var(--header-h);
+    color: var(--color-cream);
+    view-transition-name: site-header;
+    transition: transform 400ms var(--ease-ui);
+  }
+  /*
+   * Transparente sobre un héroe oscuro mientras no se baje (`data-scrolled`, lo pone el script del encabezado). Lo decide la
+   * página del builder si se declara (`data-hero` en su raíz: puede reemplazar una página en código) y, si no, la ruta
+   * (`data-overlay`, páginas en código). Con CSS y no con JavaScript, para que el primer pintado ya sea el correcto.
+   */
+  body:has([data-hero='dark']) .site-header,
+  body:not(:has([data-hero])) .site-header[data-overlay='true'] {
+    margin-bottom: calc(-1 * var(--header-h));
+
+    &[data-scrolled='false'] .header-solid {
+      opacity: 0;
+    }
+    &[data-scrolled='false'] .header-fade {
+      opacity: 1;
+    }
+    @media (width >= 64rem) {
+      /* Arriba del todo el encabezado "respira" 12 px más y el logotipo es mayor; al bajar se contrae (solo transform). */
+      &[data-scrolled='false'] .header-row {
+        transform: translateY(0.75rem);
+      }
+      &[data-scrolled='false'] .header-logo {
+        transform: scale(1.14);
+      }
+    }
+  }
+  .site-header[data-hidden='true'] {
+    transform: translateY(-100%);
+  }
+  .site-header .header-solid,
+  .site-header .header-fade {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    transition: opacity 400ms var(--ease-ui);
+  }
+  .site-header .header-solid {
+    background: var(--color-night);
+    border-bottom: 1px solid rgb(246 244 239 / 0.08);
+  }
+  .site-header .header-fade {
+    opacity: 0;
+    background: linear-gradient(to bottom, rgb(10 10 10 / 0.6), rgb(10 10 10 / 0));
+  }
+  .site-header .header-row,
+  .site-header .header-logo {
+    transition: transform 300ms var(--ease-ui);
+  }
+
+  /* ——— Menú superpuesto (dialog modal: foco atrapado y Esc nativos) ——— */
+  .menu-dialog {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-cream);
+    overflow: hidden;
+  }
+  .menu-dialog::backdrop {
+    background: transparent;
+  }
+  .menu-dialog .menu-panel {
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 500ms var(--ease-in-out-quint);
+  }
+  .menu-dialog[data-open='true'] .menu-panel {
+    clip-path: inset(0 0 0 0);
+    transition: clip-path 800ms var(--ease-out-expo);
+  }
+  .menu-dialog .menu-link > span {
+    display: inline-block;
+    transform: translateY(110%);
+    transition: transform 400ms var(--ease-in-out-quint);
+  }
+  .menu-dialog[data-open='true'] .menu-link > span {
+    transform: none;
+    transition: transform 900ms var(--ease-out-expo);
+    transition-delay: calc(250ms + var(--i, 0) * 70ms);
+  }
+  .menu-dialog .menu-foot {
+    opacity: 0;
+    transition: opacity 300ms var(--ease-ui);
+  }
+  .menu-dialog[data-open='true'] .menu-foot {
+    opacity: 1;
+    transition: opacity 500ms var(--ease-ui) 700ms;
+  }
+  .menu-dialog .menu-photo {
+    opacity: 0;
+    transition: opacity 700ms var(--ease-ui);
+  }
+  .menu-dialog .menu-photo[data-active='true'] {
+    opacity: 1;
+  }
+  html:has(.menu-dialog[open]) {
+    overflow: hidden;
+  }
+
+  /* ——— Revelados (capa de movimiento) ———
+   * El estado inicial oculto SOLO existe si <html> tiene `js-motion` (lo pone un script en línea cuando hay JS,
+   * IntersectionObserver y no se pide movimiento reducido). Sin JS, todo se ve. */
+  .js-motion [data-reveal='fade'] {
+    opacity: 0;
+    transition: opacity 700ms var(--ease-reveal);
+    transition-delay: calc(var(--i, 0) * var(--stagger));
+  }
+  .js-motion [data-reveal='slide'] {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+    transition:
+      opacity 700ms var(--ease-reveal),
+      transform 900ms var(--ease-reveal);
+    transition-delay: calc(var(--i, 0) * var(--stagger));
+  }
+  .js-motion [data-reveal='fade'].is-in,
+  .js-motion [data-reveal='slide'].is-in {
+    opacity: 1;
+    transform: none;
+  }
+  /* Titulares: cada palabra sube dentro de su máscara. */
+  .reveal-mask {
+    display: inline-block;
+    overflow: clip;
+    vertical-align: top;
+    padding-block: 0.12em;
+    margin-block: -0.12em;
+  }
+  .reveal-mask > span {
+    display: inline-block;
+  }
+  .js-motion [data-reveal='text'] .reveal-mask > span {
+    transform: translate3d(0, 125%, 0);
+    transition: transform 1100ms var(--ease-out-expo);
+    transition-delay: calc(var(--d, 0ms) + min(var(--w, 0), 14) * 45ms);
+  }
+  .js-motion [data-reveal='text'].is-in .reveal-mask > span {
+    transform: none;
+  }
+  /* Declaraciones: las palabras se encienden de 20 % a 100 % (sin máscara). */
+  .js-motion [data-reveal='words'] .reveal-word {
+    opacity: 0.18;
+    transition: opacity 600ms var(--ease-ui);
+    transition-delay: calc(min(var(--w, 0), 60) * 28ms);
+  }
+  .js-motion [data-reveal='words'].is-in .reveal-word {
+    opacity: 1;
+  }
+  /* Filete que se dibuja. */
+  .js-motion [data-reveal='rule'] {
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform var(--dur-slow) var(--ease-out-expo);
+    transition-delay: calc(var(--i, 0) * var(--stagger));
+  }
+  .js-motion [data-reveal='rule'].is-in {
+    transform: none;
+  }
+  /* Imagen: máscara de abajo hacia arriba + la foto se asienta de 1.18 a 1. */
+  .js-motion [data-reveal='image'] {
+    clip-path: inset(100% 0 0 0);
+    transition: clip-path 1200ms var(--ease-out-expo);
+    transition-delay: calc(var(--i, 0) * var(--stagger));
+  }
+  .js-motion [data-reveal='image'] .reveal-scale {
+    transform: scale(1.18);
+    transition: transform 1600ms var(--ease-out-expo);
+    transition-delay: calc(var(--i, 0) * var(--stagger));
+  }
+  .js-motion [data-reveal='image'].is-in {
+    clip-path: inset(0 0 0 0);
+  }
+  .js-motion [data-reveal='image'].is-in .reveal-scale {
+    transform: none;
+  }
+  /* Intro del héroe (02 §6.7, fila 1): animaciones CSS que corren al pintar, sin esperar a la hidratación (no
+   * retrasan el LCP). Solo en la primera visita de la sesión (`cc-intro-seen` la pone el script en línea). */
+  .js-motion [data-intro='text'] .reveal-mask > span {
+    animation: intro-rise 1100ms var(--ease-out-expo) both;
+    animation-delay: calc(var(--d, 120ms) + min(var(--w, 0), 14) * 60ms);
+  }
+  .js-motion [data-intro='fade'] {
+    animation: intro-fade 900ms var(--ease-reveal) both;
+    animation-delay: calc(600ms + var(--i, 0) * var(--stagger));
+  }
+  .js-motion [data-intro='image'] {
+    animation: intro-clip 1400ms var(--ease-out-expo) both;
+  }
+  .js-motion [data-intro='image'] .reveal-scale {
+    animation: intro-scale 1600ms var(--ease-out-expo) both;
+  }
+  /* Entrada de página (héroes editoriales): igual que la intro, pero en cada navegación. */
+  .js-motion [data-enter='text'] .reveal-mask > span {
+    animation: intro-rise 1100ms var(--ease-out-expo) both;
+    animation-delay: calc(var(--d, 60ms) + min(var(--w, 0), 14) * 45ms);
+  }
+  .js-motion [data-enter='fade'] {
+    animation: intro-fade 900ms var(--ease-reveal) both;
+    animation-delay: calc(250ms + var(--i, 0) * var(--stagger));
+  }
+  .js-motion [data-enter='image'] {
+    animation: intro-clip 1200ms var(--ease-out-expo) 120ms both;
+  }
+  .js-motion [data-enter='image'] .reveal-scale {
+    animation: intro-scale 1600ms var(--ease-out-expo) 120ms both;
+  }
+  .cc-intro-seen [data-intro],
+  .cc-intro-seen [data-intro] .reveal-mask > span,
+  .cc-intro-seen [data-intro] .reveal-scale {
+    animation: none !important;
+  }
+  @keyframes intro-rise {
+    from {
+      transform: translate3d(0, 125%, 0);
+    }
+  }
+  @keyframes intro-fade {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 24px, 0);
+    }
+  }
+  @keyframes intro-clip {
+    from {
+      clip-path: inset(100% 0 0 0);
+    }
+    to {
+      clip-path: inset(0 0 0 0);
+    }
+  }
+  @keyframes intro-scale {
+    from {
+      transform: scale(1.12);
+    }
+  }
+
+  /* ——— Imagen con zoom al pasar el cursor o con foco (1 → 1.06) ——— */
+  .zoom-media {
+    transition: transform 600ms var(--ease-out-expo);
+  }
+  .group:hover .zoom-media,
+  .group:focus-visible .zoom-media,
+  .group:focus-within .zoom-media {
+    transform: scale(1.06);
+    transition-duration: 900ms;
+  }
+  /* Segunda foto de la tarjeta (fundido 600 ms). */
+  .swap-media {
+    opacity: 0;
+    transition: opacity 600ms var(--ease-ui);
+  }
+  .group:hover .swap-media,
+  .group:focus-visible .swap-media {
+    opacity: 1;
+  }
+
+  /* ——— Palabra gigante a la deriva (pie): CSS con línea de tiempo de scroll donde exista ——— */
+  @supports (animation-timeline: view()) {
+    @media (width >= 64rem) and (prefers-reduced-motion: no-preference) {
+      .drift {
+        animation: drift linear both;
+        animation-timeline: view();
+        animation-range: entry 0% exit 100%;
+      }
+    }
+  }
+  @keyframes drift {
+    from {
+      transform: translate3d(6%, 0, 0);
+    }
+    to {
+      transform: translate3d(-18%, 0, 0);
+    }
+  }
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--tone-line-strong);
+  }
+
+  /* ——— Pasos con imagen pegajosa (StepsSync) ——— */
+  [data-step-image] {
+    opacity: 0;
+    transition: opacity 700ms var(--ease-ui);
+  }
+  [data-step-image][data-active='true'] {
+    opacity: 1;
+  }
+  @media (width >= 64rem) {
+    .js-motion [data-step] {
+      opacity: 0.4;
+      transition: opacity 500ms var(--ease-ui);
+    }
+    .js-motion [data-step][data-active='true'] {
+      opacity: 1;
+    }
+  }
+  .steps-progress {
+    transform: scaleY(var(--step-progress, 0.34));
+    transform-origin: top center;
+    transition: transform 700ms var(--ease-ui);
+  }
+
+  /* ——— Lista que mueve una imagen al pasar el cursor o con foco (ocasiones) ——— */
+  [data-follow-image] {
+    opacity: 0;
+    transition: opacity 600ms var(--ease-ui);
+  }
+  [data-follow-image][data-active='true'] {
+    opacity: 1;
+  }
+
+  /* ——— Acordeón (details/summary): el contenido aparece con un fundido ——— */
+  .accordion > summary {
+    list-style: none;
+    cursor: pointer;
+  }
+  .accordion > summary::-webkit-details-marker {
+    display: none;
+  }
+  .accordion .accordion-icon {
+    transition: transform var(--dur-ui) var(--ease-ui);
+  }
+  .accordion[open] .accordion-icon {
+    transform: rotate(45deg);
+  }
+  .accordion[open] > .accordion-body {
+    animation: accordion-in 450ms var(--ease-ui);
+  }
+  @keyframes accordion-in {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+  }
+
+  /* ——— Aviso Flash (?ok= / ?error=) ——— */
+  .flash-in {
+    animation: flash-in 250ms var(--ease-ui);
+  }
+  @keyframes flash-in {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
+}
+
+/* ——— Héroe «campana»: el arco se abre con el scroll (fuera de capas: debe ganar a las utilidades del marco) ———
+ * Una sola foto (`.hero-media`). Por defecto es un arco 3:4 dentro de la rejilla (móvil, táctil, movimiento reducido,
+ * sin JS). En ≥ 1024 px con puntero fino, sin movimiento reducido y con JS (clase `js-motion`, puesta antes del primer
+ * pintado: sin salto de diseño), el escenario se fija 65 svh y la foto ocupa la pantalla recortada en arco; `--p`
+ * (0 → 1, lo escribe HeroScrub) abre el recorte hasta la pantalla completa y `--t` retira el titular. */
+.hero-campana {
+  --p: 0;
+  --t: 0;
+}
+@media (width >= 64rem) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .js-motion .hero-campana[data-scrub] {
+    height: 165svh;
+  }
+  .js-motion .hero-campana[data-scrub] .hero-stage {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    min-height: 40rem;
+    overflow: hidden;
+  }
+  .js-motion .hero-campana[data-scrub] .hero-media {
+    position: absolute;
+    inset: 0;
+    width: auto;
+    aspect-ratio: auto;
+    border-radius: 0;
+    margin: 0;
+    /* `self-center` de la rejilla haría que el recuadro absoluto se encogiera: se fuerza a estirarse. */
+    align-self: stretch;
+    justify-self: stretch;
+  }
+  .js-motion .hero-campana[data-scrub] .hero-arch-clip {
+    clip-path: inset(
+      calc(13svh * (1 - var(--p))) calc(var(--page-margin) * (1 - var(--p)))
+        calc(9svh * (1 - var(--p))) calc(60vw * (1 - var(--p))) round calc(18vw * (1 - var(--p)))
+        calc(18vw * (1 - var(--p))) 0 0
+    );
+  }
+  /* Mientras el arco está cerrado, la foto se corre a la derecha para que el punto focal caiga dentro del arco. */
+  .js-motion .hero-campana[data-scrub] .hero-arch-shift {
+    transform: translate3d(calc(26vw * (1 - var(--p))), 0, 0);
+  }
+  .js-motion .hero-campana[data-scrub] .hero-veil {
+    opacity: calc(0.35 + 0.65 * var(--p));
+  }
+  .js-motion .hero-campana[data-scrub] .hero-copy {
+    opacity: calc(1 - var(--t));
+    transform: translate3d(0, calc(-8svh * var(--t)), 0);
+  }
+}
+
+/* Sobre hueso el brand-700 baja a ≈ 4.4:1: ahí el dorado de texto es brand-800 (≈ 6:1). Fuera de capas para ganar a
+ * `tone-light`. */
+.bg-bone.tone-light {
+  --tone-accent: var(--color-brand-800);
+  --tone-focus: var(--color-brand-800);
+}
+
+/* ——— View Transitions (React <ViewTransition>) ——— */
+/* Morfismo de la foto de la tarjeta al héroe del perfil. */
+::view-transition-group(.ally-photo) {
+  animation-duration: 700ms;
+  animation-timing-function: var(--ease-in-out-quint);
+}
+/* Entrada y salida de página: fundido + 24 px. */
+::view-transition-old(.page) {
+  animation: 200ms var(--ease-ui) both vt-fade-out;
+}
+::view-transition-new(.page) {
+  animation: 450ms var(--ease-ui) 120ms both vt-fade-in;
+}
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+/* El encabezado no se mueve durante la transición. */
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header) {
+  display: none;
+}
+::view-transition-new(site-header) {
+  animation: none;
+}
+::view-transition {
+  pointer-events: none;
+}
+
+/* ——— Movimiento reducido: patrón único (02 §6.7) ——— */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,1292 @@
+{
+  "panel": {
+    "nav": {
+      "overview": "Resumen",
+      "queue": "Cola de trabajo",
+      "bookings": "Reservas",
+      "allies": "Aliados",
+      "money": "Dinero",
+      "claims": "Reclamaciones",
+      "disputes": "Contracargos",
+      "emails": "Correos",
+      "reviews": "Reseñas",
+      "content": "Contenido",
+      "media": "Medios",
+      "seo": "SEO",
+      "users": "Usuarios y roles",
+      "audit": "Bitácora",
+      "settings": "Ajustes",
+      "today": "Hoy",
+      "requests": "Solicitudes",
+      "calendar": "Calendario",
+      "menu": "Menú",
+      "earnings": "Ganancias",
+      "profile": "Perfil",
+      "help": "Ayuda"
+    },
+    "navGroups": {
+      "operate": "Operación",
+      "finance": "Dinero y calidad",
+      "site": "Sitio",
+      "system": "Sistema",
+      "work": "Mi día",
+      "business": "Mi negocio",
+      "account": "Mi cuenta"
+    },
+    "roles": {
+      "diner": "Comensal",
+      "ally": "Aliado",
+      "admin": "Administración",
+      "editor": "Editor de contenido"
+    },
+    "shell": {
+      "skip": "Saltar al contenido del panel",
+      "sidebar": "Navegación del panel",
+      "mainNav": "Secciones",
+      "mobileNav": "Secciones principales",
+      "collapse": "Contraer menú",
+      "expand": "Expandir menú",
+      "openMenu": "Abrir menú",
+      "more": "Más",
+      "search": "Buscar o ir a…",
+      "viewSite": "Ver el sitio",
+      "publicProfile": "Mi perfil público",
+      "logout": "Cerrar sesión",
+      "account": "Mi cuenta",
+      "breadcrumb": "Ruta",
+      "pending": "pendientes",
+      "area": {
+        "admin": "Administración",
+        "ally": "Panel del aliado"
+      },
+      "areaShort": {
+        "admin": "Admin",
+        "ally": "Aliado"
+      },
+      "loading": "Cargando…"
+    },
+    "crumbs": {
+      "dishes": "Platillos",
+      "newPackage": "Nuevo paquete",
+      "editPackage": "Editar paquete",
+      "availability": "Disponibilidad",
+      "photos": "Fotos",
+      "payouts": "Liquidaciones",
+      "exports": "Exportaciones",
+      "applications": "Solicitudes de alta",
+      "blocklist": "Lista de bloqueo",
+      "templates": "Plantillas",
+      "allyPanel": "Panel del aliado"
+    },
+    "command": {
+      "title": "Paleta de comandos",
+      "placeholder": {
+        "admin": "Busca un folio, aliado o usuario, o escribe una sección…",
+        "ally": "Escribe una sección o una acción…"
+      },
+      "empty": "Sin resultados.",
+      "searchGroup": "Buscar",
+      "searchIn": "Buscar «{query}» en {target}",
+      "targets": {
+        "bookings": "reservas",
+        "allies": "aliados",
+        "users": "usuarios",
+        "audit": "la bitácora"
+      },
+      "actions": "Acciones rápidas",
+      "hint": "↑ ↓ para moverte · Enter para abrir · Esc para cerrar",
+      "quick": {
+        "applications": "Revisar solicitudes de alta",
+        "payouts": "Registrar liquidaciones",
+        "refunds": "Ejecutar reembolsos",
+        "exports": "Exportar datos (CSV)",
+        "newPackage": "Crear un paquete",
+        "newDish": "Agregar un platillo",
+        "blockDates": "Bloquear fechas",
+        "photos": "Subir fotos",
+        "exportEarnings": "Descargar mi estado de cuenta"
+      }
+    },
+    "flash": {
+      "done": "Acción realizada.",
+      "saved": "Cambios guardados.",
+      "archived": "Archivado.",
+      "unpublished": "Hiciste un cambio que deja tu perfil incompleto, así que se despublicó. Revisa la lista de verificación en Perfil.",
+      "payout": "Cuenta para pagos guardada.",
+      "published": "Perfil publicado: ya apareces en el catálogo.",
+      "unpublishedOk": "Perfil despublicado.",
+      "uploaded": "Foto guardada.",
+      "removed": "Foto eliminada.",
+      "accepted": "Solicitud aceptada. El comensal recibió el enlace de pago.",
+      "rejected": "Solicitud rechazada. Le sugerimos otros aliados al comensal.",
+      "role": "Rol actualizado y registrado en la bitácora.",
+      "registered": "Liquidación registrada: {amount}."
+    },
+    "countdown": {
+      "expired": "Plazo vencido",
+      "days": "{days} d {hours} h",
+      "hours": "{hours} h {minutes} min",
+      "minutes": "{minutes} min"
+    },
+    "table": {
+      "columns": "Columnas",
+      "visibleColumns": "Columnas visibles",
+      "range": "{from}–{to} de {total}",
+      "sortBy": "Ordenar por {column}",
+      "perPage": "Filas",
+      "pagination": "Paginación",
+      "first": "Primera página",
+      "previous": "Página anterior",
+      "next": "Página siguiente",
+      "last": "Última página",
+      "pageOf": "{page} / {pages}",
+      "empty": "No hay resultados con estos filtros.",
+      "clearSearch": "Borrar búsqueda",
+      "filterAll": "{filter}: todos",
+      "from": "Desde",
+      "to": "Hasta",
+      "reset": "Limpiar",
+      "export": "Exportar CSV",
+      "actions": "Acciones",
+      "open": "Abrir"
+    },
+    "range": {
+      "preset": {
+        "7": "7 días",
+        "30": "30 días",
+        "90": "90 días",
+        "365": "12 meses"
+      },
+      "custom": "Personalizado",
+      "from": "Desde",
+      "to": "Hasta",
+      "apply": "Aplicar"
+    },
+    "bookingStatus": {
+      "requested": "Solicitada",
+      "accepted": "Aceptada · por pagar",
+      "confirmed": "Confirmada",
+      "completed": "Realizada",
+      "settled": "Liquidada",
+      "rejected": "Rechazada",
+      "expired": "Vencida",
+      "cancelled": "Cancelada",
+      "refunded": "Reembolsada"
+    },
+    "allyStatus": {
+      "pending": "En revisión",
+      "approved": "Aprobado",
+      "rejected": "Rechazado",
+      "hidden": "Oculto",
+      "removed": "Dado de baja"
+    },
+    "overview": {
+      "eyebrow": "Hoy · {date}",
+      "title": "Resumen",
+      "description": "Cómo va la operación: pendientes que esperan al equipo, indicadores del periodo y su variación contra el periodo anterior.",
+      "period": "Periodo",
+      "attention": "Pendientes del equipo",
+      "counts": {
+        "pendingApplications": "Solicitudes de aliados por revisar",
+        "openClaims": "Reclamaciones abiertas",
+        "anomalies": "Pagos con anomalías",
+        "pendingRefunds": "Reembolsos por ejecutar",
+        "duePayouts": "Reservas por liquidar"
+      },
+      "kpis": "Indicadores del periodo",
+      "vsPrevious": "{change} vs. periodo anterior",
+      "kpi": {
+        "gmv": "Ventas (GMV)",
+        "gmvHint": "Total cobrado en el periodo",
+        "commission": "Comisión",
+        "commissionHint": "{rate} de cada reserva pagada",
+        "requests": "Solicitudes",
+        "paidOf": "{paid} pagadas",
+        "acceptance": "Tasa de aceptación",
+        "expired": "{count, plural, =0 {Sin vencidas} one {# vencida} other {# vencidas}}",
+        "response": "Respuesta media del aliado",
+        "responseHint": "De la solicitud a la respuesta",
+        "cancellations": "Cancelaciones",
+        "refunds": "{count, plural, =0 {Sin reembolsos} one {# reembolso} other {# reembolsos}} · {amount}",
+        "claims": "Reclamaciones por cada 100",
+        "claimsHint": "{count, plural, =0 {Ninguna en el periodo} one {# en el periodo} other {# en el periodo}}",
+        "rating": "Calificación media",
+        "reviews": "{count, plural, =0 {Sin reseñas} one {# reseña} other {# reseñas}}"
+      },
+      "metricLabel": "Medida",
+      "granularityLabel": "Agrupar por",
+      "metrics": {
+        "requests": "Solicitudes",
+        "paid": "Reservas pagadas",
+        "gmv": "Ventas (GMV)",
+        "commission": "Comisión",
+        "completed": "Servicios realizados",
+        "cancelled": "Cancelaciones",
+        "claims": "Reclamaciones"
+      },
+      "granularity": {
+        "day": "Día",
+        "week": "Semana",
+        "month": "Mes"
+      },
+      "trendDescription": "Del {from} al {to}, hora de México",
+      "funnel": {
+        "title": "Embudo de reservas",
+        "description": "Solicitudes creadas en el periodo y hasta dónde llegaron",
+        "requests": "Solicitadas",
+        "accepted": "Aceptadas",
+        "paid": "Pagadas",
+        "completed": "Realizadas",
+        "conversion": "{rate} de la etapa anterior"
+      },
+      "byZone": "Por zona",
+      "byType": "Por tipo de aliado",
+      "byDescription": "Solicitudes del periodo",
+      "paidGmv": "{paid, plural, =0 {Sin pagadas} one {# pagada} other {# pagadas}} · {gmv}",
+      "noData": "Sin datos en el periodo.",
+      "supply": {
+        "title": "Oferta",
+        "description": "Aliados en este momento",
+        "approved": "Aprobados",
+        "published": "Publicados",
+        "pending": "En revisión",
+        "publishedShare": "Aprobados que ya publicaron",
+        "link": "Ver aliados"
+      }
+    },
+    "dialog": {
+      "close": "Cerrar",
+      "cancel": "Cancelar"
+    },
+    "queue": {
+      "title": "Cola de trabajo",
+      "description": "Todo lo que espera al equipo, lo más urgente primero. Cada pendiente tiene un plazo de atención; al vencerse se marca en rojo.",
+      "total": "Pendientes",
+      "overdue": "Fuera de plazo",
+      "sla": "Plazos de atención",
+      "slaDetail": "Reclamaciones y anomalías: 24 h · Reembolsos: 48 h · Altas de aliados: 72 h · Liquidaciones: 24 h desde que proceden · Asistencia sin confirmar: antes de que empiece el evento.",
+      "filter": "Filtrar por tipo",
+      "all": "Todo",
+      "kinds": {
+        "ally_application": "Alta de aliado",
+        "claim": "Reclamación",
+        "payment_anomaly": "Pago con anomalía",
+        "refund": "Reembolso",
+        "payout": "Liquidación",
+        "attendance_unconfirmed": "Asistencia sin confirmar"
+      },
+      "attendanceTitle": "{name} no ha confirmado su asistencia · evento: {date}",
+      "viewBooking": "Ver reserva",
+      "emptyTitle": "Nada pendiente",
+      "emptyDescription": "El equipo está al día. Los pendientes nuevos aparecerán aquí con su plazo.",
+      "backToOverview": "Volver al resumen",
+      "late": "Vencido hace {time}",
+      "left": "Quedan {time}",
+      "waiting": "Espera desde hace {time}",
+      "resolve": "Atender"
+    },
+    "refundReason": {
+      "format": "Cancelada por {party} · {tier}",
+      "party": {
+        "diner": "el comensal",
+        "ally": "el aliado"
+      },
+      "tier": {
+        "full": "reembolso total",
+        "partial": "reembolso parcial",
+        "none": "sin reembolso",
+        "ally_fault": "responsabilidad del aliado"
+      }
+    },
+    "rejection": {
+      "reasons": {
+        "unavailable": "No tengo disponibilidad ese día",
+        "location": "La ubicación está fuera de mi zona",
+        "guests": "El número de invitados no me es posible",
+        "menu": "No puedo adaptar el menú o las restricciones",
+        "lead_time": "El aviso es muy corto para preparar",
+        "other": "Otro motivo"
+      },
+      "trigger": "Rechazar",
+      "title": "Rechazar la solicitud",
+      "description": "{summary}. El comensal no paga nada y le sugerimos otros aliados disponibles.",
+      "reason": "Motivo",
+      "chooseReason": "Elige un motivo.",
+      "tooLong": "Máximo 500 caracteres.",
+      "noteRequired": "Cuéntanos el motivo (al menos 3 caracteres).",
+      "noteRequiredLabel": "Explica el motivo (obligatorio)",
+      "noteLabel": "Mensaje (opcional)",
+      "noteHint": "Se incluye en el aviso al comensal y nos ayuda a mejorar las recomendaciones; no se publica.",
+      "submit": "Rechazar solicitud",
+      "template": "Usar una plantilla",
+      "noTemplate": "Sin plantilla",
+      "templateHint": "Se rellena en el idioma del comensal ({language}) y puedes editarla antes de enviar.",
+      "saveAsTemplate": "Guardar este mensaje como plantilla",
+      "templateName": "Nombre de la plantilla",
+      "templateNameRequired": "Ponle un nombre a la plantilla.",
+      "manageTemplates": "Administrar plantillas",
+      "languages": {
+        "es": "español",
+        "en": "inglés"
+      }
+    },
+    "bookings": {
+      "title": "Reservas",
+      "description": "Todas las reservas con búsqueda, filtros y orden. Abre un folio para ver su historial completo y actuar.",
+      "search": "Folio, comensal o aliado",
+      "openClaim": "Reclamación abierta",
+      "reviewed": "Con reseña",
+      "columns": {
+        "folio": "Folio",
+        "startsAt": "Servicio",
+        "diner": "Comensal",
+        "ally": "Aliado",
+        "package": "Paquete",
+        "zone": "Zona",
+        "guests": "Invitados",
+        "total": "Total",
+        "status": "Estado",
+        "createdAt": "Solicitada"
+      },
+      "filters": {
+        "status": "Estado",
+        "allyType": "Tipo de aliado",
+        "zone": "Zona"
+      }
+    },
+    "bookingDetail": {
+      "eyebrow": "Reserva",
+      "openBooking": "Ver como comensal",
+      "timeline": "Historial",
+      "timelineDescription": "Todo lo que pasó con esta reserva, en orden: fechas, pagos, reembolsos, reclamación, reseña, liquidación y bitácora.",
+      "noEvents": "Sin eventos registrados.",
+      "summary": "Resumen",
+      "money": {
+        "total": "Total",
+        "commission": "Comisión",
+        "allyPayout": "Al aliado"
+      },
+      "facts": {
+        "startsAt": "Inicio",
+        "endsAt": "Fin",
+        "guests": "Invitados",
+        "zone": "Zona",
+        "address": "Dirección",
+        "createdAt": "Solicitada",
+        "acceptBy": "Aceptar antes de",
+        "payBy": "Pagar antes de"
+      },
+      "restrictions": "Restricciones alimentarias",
+      "notes": "Notas",
+      "people": "Personas",
+      "diner": "Comensal",
+      "ally": "Aliado",
+      "actions": "Acciones del equipo",
+      "actionsDescription": "Cancelar en nombre de una de las partes aplica su política de cancelación; la fuerza mayor permite reprogramar sin costo.",
+      "by": "{name} · {role}",
+      "party": {
+        "diner": "el comensal",
+        "ally": "el aliado"
+      },
+      "details": {
+        "requested": "{guests} invitados · {total}",
+        "cancelledBy": "Canceló {party}",
+        "anomaly": "anomalía: {anomaly}",
+        "hidden": "oculta"
+      },
+      "events": {
+        "requested": "Solicitud enviada",
+        "accepted": "Aceptada por el aliado",
+        "rejected": "Rechazada por el aliado",
+        "expired": "Venció el plazo",
+        "paid": "Pago recibido",
+        "completed": "Servicio realizado",
+        "settled": "Liquidada al aliado",
+        "cancelled": "Cancelada",
+        "payment": "Movimiento de la pasarela",
+        "refundCreated": "Reembolso creado",
+        "refundExecuted": "Reembolso ejecutado",
+        "claimOpened": "Reclamación abierta",
+        "claimResolved": "Reclamación resuelta",
+        "review": "Reseña del comensal",
+        "payout": "Incluida en una liquidación",
+        "audit": "Acción registrada en la bitácora"
+      }
+    },
+    "allies": {
+      "title": "Aliados",
+      "description": "Directorio con desempeño y avisos; ocultar o mostrar un perfil y registrar avisos por contratación fuera de la plataforma.",
+      "applicationsDescription": "Solicitudes de alta por revisar, la más antigua primero. Aprueba o rechaza con un motivo que se le comunica al aliado.",
+      "tabs": "Secciones de aliados",
+      "directory": "Directorio",
+      "applications": "Solicitudes de alta",
+      "search": "Nombre, correo o slug",
+      "columns": {
+        "name": "Aliado",
+        "type": "Tipo",
+        "status": "Estado",
+        "zones": "Zonas",
+        "rating": "Calificación",
+        "completed": "Realizadas",
+        "acceptance": "Aceptación",
+        "warnings": "Avisos",
+        "actions": "Acciones"
+      },
+      "filters": {
+        "status": "Estado",
+        "type": "Tipo",
+        "published": "Publicación",
+        "zone": "Zona"
+      },
+      "viewProfile": "Ver el perfil público de {name}",
+      "warn": "Aviso",
+      "warnDescription": "{name} recibirá un aviso por contratar fuera de la plataforma. Con {limit} avisos se da de baja.",
+      "noApplicationsHint": "Cuando alguien solicite ser aliado aparecerá aquí con sus documentos.",
+      "waiting": "Espera {time}",
+      "received": "Recibida",
+      "opensNewTab": "(se abre en otra pestaña)",
+      "rejectTitle": "Rechazar a {name}",
+      "rejectDescription": "El motivo se le comunica al aliado por correo y puede volver a solicitar.",
+      "viewPanel": "Ver panel",
+      "viewPanelLabel": "Ver panel de {name} (solo lectura)"
+    },
+    "allyView": {
+      "viewing": "Viendo el panel de {name}",
+      "readOnly": "solo lectura",
+      "hint": "Ves lo mismo que el aliado, sin responder solicitudes, marcar el check-in ni editar nada.",
+      "back": "Volver a aliados",
+      "tabs": "Secciones del panel de {name}"
+    },
+    "money": {
+      "tabs": "Secciones de dinero",
+      "refundsTab": "Reembolsos y anomalías",
+      "payoutsTab": "Liquidaciones",
+      "exportsTab": "Exportaciones",
+      "title": "Dinero",
+      "description": "Reembolsos por ejecutar en Mercado Pago, pagos que requieren revisión y el historial de reembolsos.",
+      "refundsHint": "Se crean al cancelar una reserva pagada; ejecútalos en la pasarela.",
+      "anomaliesHint": "Pagos que no cuadran con su reserva: revisa y, si procede, devuelve el total.",
+      "refundAnomalyDescription": "Se creará un reembolso por {amount} del folio {folio}. Después lo ejecutas desde esta misma pantalla.",
+      "history": "Historial de reembolsos",
+      "historyHint": "Todos los reembolsos con su estado, quién los ejecutó y los cargos al aliado.",
+      "searchRefunds": "Folio, comensal o motivo",
+      "columns": {
+        "folio": "Folio",
+        "createdAt": "Creado",
+        "diner": "Comensal",
+        "reason": "Motivo",
+        "amount": "Monto",
+        "allyCharge": "Cargo al aliado",
+        "status": "Estado",
+        "executedAt": "Ejecutado"
+      },
+      "refundStatus": {
+        "pending": "Pendiente",
+        "executed": "Ejecutado",
+        "failed": "Falló"
+      }
+    },
+    "payouts": {
+      "title": "Liquidaciones",
+      "description": "Pagos a aliados que ya proceden: servicio terminado hace {hours} h o más y sin reclamación abierta. Registra cada transferencia con su referencia.",
+      "due": "Por liquidar",
+      "dueHint": "Marca las reservas incluidas en la transferencia; los cargos pendientes se descuentan del neto.",
+      "noneHint": "Cuando un servicio cumpla el plazo sin reclamaciones aparecerá aquí.",
+      "net": "Neto a transferir",
+      "bookings": "Reservas incluidas",
+      "ended": "terminó el {date}",
+      "search": "Aliado, referencia o folio",
+      "columns": {
+        "paidAt": "Pagada",
+        "ally": "Aliado",
+        "reference": "Referencia",
+        "folios": "Folios",
+        "registeredBy": "Registró",
+        "amount": "Monto"
+      }
+    },
+    "payoutRisk": {
+      "status": {
+        "clear": "Sin retención",
+        "held": "Retenido",
+        "blocked": "Bloqueado"
+      },
+      "badge": {
+        "clabe_change": "Retenido hasta {date}",
+        "velocity": "Bloqueado: demasiados cambios de CLABE",
+        "blocklist": "Bloqueado: CLABE en lista de bloqueo"
+      },
+      "cardHint": "Registrar esta transferencia se rechazará mientras dure la retención o el bloqueo.",
+      "section": "Retenidos y bloqueados",
+      "sectionHint": "Aliados con el pago retenido por un cambio reciente de CLABE o bloqueados hasta revisión. Antes de liberar, confirma con el aliado por teléfono (no por correo) que él hizo el cambio.",
+      "none": "Ningún aliado tiene pagos retenidos",
+      "noneHint": "Cuando un aliado cambie su CLABE, aquí verás la retención de su siguiente pago.",
+      "clabe": "CLABE ••••{last4}",
+      "noClabe": "Sin CLABE registrada",
+      "changes": "{count, plural, =0 {Sin cambios de CLABE en 30 días} one {# cambio de CLABE en 30 días} other {# cambios de CLABE en 30 días}}",
+      "lastChange": "Último cambio: {date}",
+      "release": "Liberar tras revisión",
+      "releaseTitle": "Liberar los pagos de {name}",
+      "releaseDescription": "Confirma con el aliado que él cambió la CLABE. La nota queda en la bitácora.",
+      "releaseNote": "¿Qué revisaste?",
+      "releaseSubmit": "Liberar pagos",
+      "blocklistHint": "Se libera quitando la CLABE de la lista de bloqueo o cuando el aliado registra otra cuenta.",
+      "blocklistLink": "Lista de bloqueo",
+      "ally": {
+        "heldTitle": "Tu siguiente pago está retenido",
+        "held": "Por seguridad, tu siguiente pago se retiene hasta el {date} porque cambiaste tu CLABE (termina en ••••{last4}). Si no fuiste tú, escríbenos de inmediato.",
+        "velocityTitle": "Tus pagos están en revisión",
+        "velocity": "Tu CLABE cambió varias veces en poco tiempo, así que tus pagos quedan en revisión. Nuestro equipo te contactará para confirmarlo.",
+        "blocklistTitle": "Tu cuenta no puede recibir pagos",
+        "blocklist": "La CLABE que tienes registrada no puede recibir pagos. Escríbenos para revisarlo o registra otra cuenta en tu perfil.",
+        "contact": "Escribir a {email}"
+      }
+    },
+    "blocklist": {
+      "title": "Lista de bloqueo de CLABEs",
+      "description": "Una CLABE bloqueada no se puede registrar y los aliados que ya la tienen quedan con los pagos bloqueados. Solo guardamos su huella, la clave del banco y los 4 últimos dígitos: nunca la CLABE completa.",
+      "add": "Bloquear una CLABE",
+      "addHint": "Úsala ante un fraude confirmado o una cuenta reportada por el banco. Queda en la bitácora.",
+      "clabe": "CLABE (18 dígitos)",
+      "reason": "Motivo",
+      "submit": "Bloquear CLABE",
+      "entries": "CLABEs bloqueadas",
+      "none": "No hay CLABEs bloqueadas",
+      "noneHint": "Cuando bloquees una CLABE aparecerá aquí con su motivo.",
+      "bank": "Banco {code}",
+      "masked": "••••{last4}",
+      "system": "Sistema",
+      "remove": "Quitar",
+      "removeHint": "Quitarla desbloquea los pagos de los aliados que la tienen registrada.",
+      "back": "Volver a liquidaciones",
+      "columns": {
+        "clabe": "CLABE",
+        "reason": "Motivo",
+        "createdAt": "Bloqueada",
+        "createdBy": "Registró",
+        "actions": "Acciones"
+      }
+    },
+    "exports": {
+      "title": "Exportaciones",
+      "description": "Descarga en CSV (compatible con Excel) cualquier tabla del panel para contabilidad o análisis.",
+      "payoutFiles": "Liquidaciones",
+      "payoutFilesHint": "Los archivos de siempre para preparar y conciliar las transferencias.",
+      "payouts": {
+        "due": "Pendientes con CLABE, bruto, cargos y neto estimado por aliado.",
+        "paid": "Transferencias registradas con su referencia y folios."
+      },
+      "download": "Descargar CSV",
+      "tables": "Tablas del panel",
+      "tablesHint": "Con periodo opcional donde aplica; sin periodo se exporta todo (hasta 10 000 filas).",
+      "names": {
+        "bookings": "Reservas",
+        "allies": "Aliados",
+        "users": "Usuarios",
+        "refunds": "Reembolsos",
+        "payouts": "Liquidaciones",
+        "claims": "Reclamaciones",
+        "reviews": "Reseñas",
+        "audit": "Bitácora"
+      },
+      "hints": {
+        "bookings": "Folio, fechas, partes, montos y estado.",
+        "allies": "Estado, publicación, zonas y desempeño.",
+        "users": "Cuentas con rol y verificación.",
+        "refunds": "Montos, motivo, estado y cargos.",
+        "payouts": "Pagos a aliados con folios.",
+        "claims": "Tipo, estado y resolución.",
+        "reviews": "Calificación, comentario y visibilidad.",
+        "audit": "Quién hizo qué y cuándo."
+      },
+      "from": "Desde",
+      "to": "Hasta"
+    },
+    "claims": {
+      "title": "Reclamaciones",
+      "description": "Mientras una reclamación está abierta, el pago al aliado queda en pausa. Revisa la evidencia de ambas partes y resuélvela con un resultado: reembolso parcial o total (se crea el reembolso por ejecutar en Dinero), crédito o sin cambio.",
+      "noneOpen": "No hay reclamaciones abiertas",
+      "noneOpenHint": "Las reclamaciones que abran los comensales aparecerán aquí con su plazo de atención.",
+      "age": "Abierta hace {time}",
+      "evidence": "{count, plural, one {# archivo de evidencia} other {# archivos de evidencia}}",
+      "history": "Historial de reclamaciones",
+      "search": "Folio, descripción o persona",
+      "columns": {
+        "folio": "Folio",
+        "type": "Tipo",
+        "parties": "Comensal / aliado",
+        "description": "Descripción",
+        "status": "Estado",
+        "createdAt": "Abierta",
+        "resolution": "Resolución",
+        "resolvedAt": "Resuelta"
+      },
+      "status": {
+        "open": "Abierta",
+        "resolved": "Resuelta"
+      },
+      "awaitingAlly": "Esperando la versión del aliado",
+      "allyAnswered": "El aliado respondió",
+      "outcome": "Resultado",
+      "amount": "Monto (MXN)",
+      "amountHint": "Para reembolso parcial o crédito. Reembolsable: {amount}.",
+      "allyCharge": "Descuento al aliado (MXN)",
+      "allyChargeHint": "Solo con un reembolso; máximo {amount} (su pago de la reserva). Sale de sus pagos futuros.",
+      "resolutionHint": "Se envía por correo al comensal y al aliado."
+    },
+    "claimParts": {
+      "evidenceTitle": "Evidencia",
+      "noEvidence": "Sin archivos de evidencia",
+      "party": {
+        "diner": "Comensal",
+        "ally": "Aliado"
+      },
+      "size": "{kb} KB",
+      "allyResponseTitle": "Versión del aliado",
+      "respondedAt": "Respondió el {date}",
+      "noResponse": "El aliado no respondió.",
+      "responseDeadline": "El aliado puede responder hasta el {date}.",
+      "responseClosed": "El plazo del aliado para responder venció el {date}.",
+      "outcomeTitle": "Resultado",
+      "outcome": {
+        "partial_refund": "Reembolso parcial",
+        "full_refund": "Reembolso total",
+        "credit": "Crédito",
+        "no_change": "Sin cambio"
+      },
+      "resolvedAt": "Resuelta el {date}",
+      "refund": "Reembolso al comensal: {amount}",
+      "credit": "Crédito para el comensal: {amount}",
+      "allyCharge": "Descuento al aliado (de sus pagos futuros): {amount}"
+    },
+    "allyClaims": {
+      "title": "Reclamaciones",
+      "description": "Cuando un comensal reporta un problema, el pago de esa reserva queda en pausa. Responde con tu versión y tu evidencia antes del plazo; el equipo resuelve con ambas versiones a la vista.",
+      "open": "Abiertas",
+      "noneOpen": "No tienes reclamaciones abiertas",
+      "noneOpenHint": "Si un comensal reporta un problema, lo verás aquí con su evidencia y tu plazo para responder.",
+      "resolved": "Resueltas",
+      "noneResolved": "Aún no hay reclamaciones resueltas.",
+      "booking": "Reserva {folio}",
+      "by": "Reportada por {name}",
+      "deadline": "Plazo para responder",
+      "paused": "Pago en pausa",
+      "response": "Tu versión de lo ocurrido",
+      "evidence": "Fotos o PDF (opcional)",
+      "evidenceHint": "Hasta 5 archivos de 8 MB cada uno: JPG, PNG, WebP o PDF.",
+      "submit": "Enviar mi versión",
+      "answered": "Ya enviaste tu versión. El equipo la está revisando.",
+      "closed": "El plazo para responder ya venció; el equipo resolverá con lo que tiene."
+    },
+    "disputes": {
+      "title": "Contracargos",
+      "description": "Avisos de contracargo de Mercado Pago. Mientras una disputa siga en curso, el pago al aliado de esa reserva queda retenido. Los plazos son en días corridos: descarga el paquete de evidencia y súbelo en Mercado Pago (acepta hasta 10 archivos de 10 MB) antes de que venza.",
+      "summaryLabel": "Resumen de contracargos",
+      "kpi": {
+        "active": "En curso",
+        "activeHint": "Pago al aliado retenido",
+        "overdue": "Plazo vencido",
+        "overdueHint": "En curso y sin tiempo para documentar",
+        "dueSoon": "Vencen pronto",
+        "dueSoonHint": "En las próximas 72 horas",
+        "amount": "Monto en disputa",
+        "amountHint": "Suma de los contracargos en curso"
+      },
+      "tableTitle": "Disputas",
+      "tableHint": "Lo más urgente primero: las que siguen en curso, por fecha límite.",
+      "none": "No hay contracargos",
+      "noneHint": "Cuando Mercado Pago avise de un contracargo aparecerá aquí con su cuenta regresiva.",
+      "search": "Folio, aliado, comensal o id de la pasarela",
+      "dueFilter": "Plazo",
+      "due": {
+        "overdue": "Vencidos",
+        "soon": "Vencen en 72 h"
+      },
+      "columns": {
+        "folio": "Folio",
+        "parties": "Aliado / comensal",
+        "amount": "Monto",
+        "status": "Estado",
+        "deadline": "Fecha límite",
+        "provider": "Pasarela",
+        "actions": "Acciones"
+      },
+      "status": {
+        "open": "Abierto",
+        "submitted": "Evidencia enviada",
+        "won": "Ganado",
+        "lost": "Perdido"
+      },
+      "deadlineLabel": "Tiempo para documentar",
+      "noBooking": "Sin reserva",
+      "allyPaid": "Aliado ya pagado",
+      "allyPaidHint": "El pago de esta reserva ya se liquidó: la retención no lo alcanza.",
+      "payment": "Pago {id}",
+      "openedOn": "Abierto el {date}",
+      "submittedOn": "Enviada el {date}",
+      "resolvedOn": "Resuelto el {date}",
+      "evidence": "Evidencia",
+      "markSubmitted": "Evidencia enviada",
+      "markWon": "Ganado",
+      "markLost": "Perdido",
+      "note": "Nota de la resolución",
+      "wonTitle": "Contracargo ganado · {reference}",
+      "wonDescription": "Registra lo que resolvió Mercado Pago. Con esto se libera la retención del pago al aliado.",
+      "lostTitle": "Contracargo perdido · {reference}",
+      "lostDescription": "El dinero vuelve al tarjetahabiente. La retención se libera; si corresponde descontarle al aliado, decídelo aparte.",
+      "dev": {
+        "title": "Simular un contracargo (desarrollo)",
+        "description": "Crea un contracargo simulado sobre el pago aprobado de una reserva y lo procesa como si lo mandara Mercado Pago.",
+        "folio": "Folio de la reserva",
+        "submit": "Simular contracargo"
+      }
+    },
+    "emails": {
+      "title": "Correos",
+      "description": "Bandeja de salida: cada correo que manda la plataforma, con su estado de entrega, intentos y último error. Los fallidos se reintentan solos con espera creciente; cuando se agotan los intentos puedes reenviarlos.",
+      "countsLabel": "Correos por estado",
+      "tableTitle": "Bandeja de salida",
+      "tableHint": "Los más recientes primero. Abre un correo para ver su texto y su versión HTML.",
+      "none": "Aún no hay correos",
+      "noneHint": "Los avisos de reservas, reclamaciones y cuentas aparecerán aquí en cuanto se manden.",
+      "search": "Destinatario o asunto",
+      "columns": {
+        "createdAt": "Creado",
+        "to": "Para",
+        "subject": "Asunto",
+        "kind": "Tipo",
+        "status": "Estado",
+        "attempts": "Intentos",
+        "lastError": "Último error",
+        "when": "Envío",
+        "actions": "Acciones"
+      },
+      "status": {
+        "pending": "Pendiente",
+        "sent": "Enviado",
+        "failed": "Fallido"
+      },
+      "sentOn": "Enviado el {date}",
+      "nextAttempt": "Reintento: {date}",
+      "view": "Ver",
+      "resend": "Reenviar",
+      "detail": {
+        "eyebrow": "Correo #{id}",
+        "to": "Para",
+        "kind": "Tipo de aviso",
+        "createdAt": "Creado",
+        "attempts": "Intentos",
+        "sentAt": "Enviado",
+        "nextAttemptAt": "Próximo intento",
+        "lastError": "Último error",
+        "text": "Versión de texto",
+        "html": "Versión HTML",
+        "htmlFrame": "Vista previa del correo en HTML",
+        "close": "Cerrar"
+      },
+      "dev": {
+        "title": "Servidor de correo (desarrollo)",
+        "description": "Simula el servidor de correo caído: los correos nuevos fallan, se reintentan y, al agotar los intentos, quedan fallidos para reenviarlos desde aquí cuando lo restablezcas.",
+        "down": "Caído (simulado)",
+        "up": "Funcionando",
+        "breakIt": "Simular caída",
+        "restore": "Restablecer",
+        "unavailable": "Las herramientas de desarrollo de la API no están activas."
+      }
+    },
+    "reviews": {
+      "description": "Las reseñas solo las escriben comensales con reserva realizada. Oculta las que incumplan las reglas; todo queda en la bitácora.",
+      "search": "Comentario, aliado o autor",
+      "noComment": "Sin comentario",
+      "visible": "Visible",
+      "stars": "{count, plural, one {# estrella} other {# estrellas}}",
+      "columns": {
+        "rating": "Calificación",
+        "comment": "Comentario",
+        "ally": "Aliado",
+        "reviewer": "Autor",
+        "folio": "Folio",
+        "createdAt": "Fecha",
+        "visible": "Visibilidad",
+        "actions": "Acciones"
+      }
+    },
+    "users": {
+      "title": "Usuarios y roles",
+      "description": "Todas las cuentas. El rol decide qué puede hacer cada persona; cada cambio queda en la bitácora y nadie puede cambiar el suyo.",
+      "search": "Nombre, correo o teléfono",
+      "you": "tú",
+      "verified": "Verificado",
+      "unverified": "Sin verificar",
+      "selfLocked": "Tu cuenta",
+      "columns": {
+        "name": "Nombre",
+        "email": "Correo",
+        "phone": "Teléfono",
+        "role": "Rol",
+        "verified": "Correo",
+        "bookings": "Reservas",
+        "createdAt": "Alta",
+        "actions": "Acciones"
+      },
+      "roleHints": {
+        "diner": "Reserva y paga experiencias, reseña y reclama.",
+        "ally": "Gestiona su perfil, menú, disponibilidad y solicitudes; ve sus ganancias.",
+        "admin": "Acceso total: dinero, aliados, reclamaciones, usuarios y contenido.",
+        "editor": "Solo contenido, medios y SEO del sitio; sin dinero, aliados ni reclamaciones."
+      },
+      "change": "Cambiar rol",
+      "changeTitle": "Cambiar el rol de {name}",
+      "changeDescription": "El cambio rige desde su siguiente acción y queda registrado en la bitácora.",
+      "newRole": "Rol nuevo",
+      "current": "actual",
+      "sameRole": "Elige un rol distinto al actual.",
+      "adminWarning": "El rol de administración da acceso total al dinero y a los datos personales. Confírmalo con cuidado.",
+      "confirm": "Guardar el rol"
+    },
+    "audit": {
+      "title": "Bitácora",
+      "description": "Registro de acciones sensibles (RF-17): quién hizo qué, sobre qué y cuándo. No se puede editar.",
+      "search": "Acción, folio o persona",
+      "system": "Sistema",
+      "columns": {
+        "createdAt": "Fecha",
+        "actor": "Quién",
+        "action": "Acción",
+        "entity": "Sobre",
+        "detail": "Detalle"
+      },
+      "families": {
+        "booking": "Reservas",
+        "refund": "Reembolsos",
+        "payment": "Pagos",
+        "payout": "Liquidaciones",
+        "claim": "Reclamaciones",
+        "review": "Reseñas",
+        "ally": "Aliados",
+        "user": "Usuarios",
+        "cms": "Contenido",
+        "seo": "SEO"
+      },
+      "entities": {
+        "booking": "Reserva",
+        "ally": "Aliado",
+        "claim": "Reclamación",
+        "review": "Reseña",
+        "user": "Usuario",
+        "page": "Página",
+        "media": "Archivo de medios",
+        "redirect": "Redirección"
+      }
+    },
+    "settings": {
+      "title": "Ajustes",
+      "description": "Reglas de negocio vigentes y datos del sitio, tal como los informa la API.",
+      "readOnly": "Estos valores se cambian en la configuración de la API (no desde el panel), para que ninguna regla de dinero se altere con un clic. Si necesitas ajustar alguno, pídelo al equipo técnico.",
+      "hours": "{count, plural, one {# hora} other {# horas}}",
+      "days": "{count, plural, one {# día} other {# días}}",
+      "months": "{count, plural, one {# mes} other {# meses}}",
+      "years": "{count, plural, one {# año} other {# años}}",
+      "moreThan": "más de {value}",
+      "range": "{min} a {max}",
+      "bearer": {
+        "platform": "ChefConnectMX",
+        "ally": "El aliado"
+      },
+      "groups": {
+        "money": "Dinero",
+        "bookings": "Reservas",
+        "cancellation": "Cancelaciones",
+        "claims": "Reclamaciones",
+        "allies": "Aliados",
+        "site": "Sitio y legales"
+      },
+      "rules": {
+        "commission": "Comisión por reserva",
+        "gatewayFee": "Comisión de la pasarela (reserva cumplida)",
+        "payoutDelay": "Liquidación tras el servicio",
+        "leadTime": "Anticipación mínima",
+        "responseWindow": "Plazo para aceptar y para pagar",
+        "urgentThreshold": "Evento urgente si faltan menos de",
+        "urgentWindow": "Plazo urgente",
+        "fullRefund": "Reembolso total si se cancela con",
+        "partialRefund": "Reembolso parcial si se cancela con",
+        "partialRefundShare": "Porcentaje del reembolso parcial",
+        "reschedule": "Reprogramar por fuerza mayor dentro de",
+        "claimNoncompliance": "Reclamar incumplimiento",
+        "claimHealth": "Reclamar salud",
+        "claimDamage": "Reclamar daños",
+        "packages": "Paquetes para publicar",
+        "experience": "Experiencia mínima",
+        "bioWords": "Biografía (palabras)",
+        "gallery": "Fotos mínimas en galería",
+        "warnings": "Avisos antes de la baja",
+        "supportEmail": "Correo de soporte",
+        "whatsapp": "WhatsApp",
+        "terms": "Versión de términos",
+        "privacy": "Versión de privacidad",
+        "media": "Fotos públicas"
+      },
+      "pending": {
+        "title": "Decisiones pendientes del cliente",
+        "d1": "D1 · Comisión 15 % (sitio actual) o 18 % (especificación): rige 18 %.",
+        "d7": "D7 · Retenciones ISR/IVA y CFDI de plataformas: no se calculan todavía.",
+        "d8": "D8 · Texto legal definitivo: se mantiene el aviso de texto pendiente."
+      }
+    },
+    "today": {
+      "greeting": {
+        "morning": "Buenos días, {name}",
+        "afternoon": "Buenas tardes, {name}",
+        "evening": "Buenas noches, {name}"
+      },
+      "pendingSummary": "{count, plural, one {Tienes # solicitud por responder.} other {Tienes # solicitudes por responder.}} Responder pronto mejora tu posición en el catálogo.",
+      "calmSummary": "Todo al día. Aquí verás tus solicitudes, próximos eventos y lo que falta en tu perfil.",
+      "published": "Perfil publicado",
+      "notPublished": "Publicar mi perfil",
+      "kpi": {
+        "pending": "Por responder",
+        "pendingHint": "Con plazo vigente",
+        "awaitingPayment": "Esperando pago",
+        "awaitingPaymentHint": "Fecha apartada",
+        "upcoming": "Próximos 30 días",
+        "upcomingHint": "Eventos confirmados"
+      },
+      "pending": "Por responder",
+      "pendingHint": "Si no respondes a tiempo, la solicitud vence y pasa a otro aliado.",
+      "noPending": "No tienes solicitudes por responder",
+      "noPendingPublished": "Mantén tu disponibilidad al día para recibir más solicitudes.",
+      "noPendingHint": "Completa tu perfil y publícalo para empezar a recibir solicitudes.",
+      "completeProfile": "Completar mi perfil",
+      "upcoming": "Próximos eventos",
+      "openCalendar": "Ver calendario",
+      "noUpcoming": "Sin eventos confirmados en los próximos 30 días.",
+      "awaitingPayment": "Esperando el pago del comensal",
+      "awaitingPaymentHint": "Ya apartaste la fecha; si el comensal no paga a tiempo se libera.",
+      "tasks": {
+        "title": "Pendientes de tu perfil",
+        "allDone": "Tu perfil está completo. ¡Buen trabajo!",
+        "publish": "Tu perfil está listo: publícalo para aparecer en el catálogo.",
+        "hidden": "El equipo ocultó tu perfil: escríbenos para resolverlo."
+      },
+      "tip": {
+        "eyebrow": "Consejo",
+        "title": "Las fotos venden la experiencia",
+        "body": "Los perfiles con al menos 6 fotos propias (platillos, montaje, tú cocinando) reciben más solicitudes.",
+        "link": "Ver la guía"
+      }
+    },
+    "checkin": {
+      "title": "Check-in del evento",
+      "steps": {
+        "attendance": "Confirmar asistencia",
+        "on_the_way": "Voy en camino",
+        "started": "Inicié",
+        "finished": "Terminé"
+      },
+      "done": {
+        "attendance": "Asistencia confirmada · {time}",
+        "on_the_way": "En camino · {time}",
+        "started": "Inició · {time}",
+        "finished": "Terminó · {time}"
+      },
+      "opensAt": "Disponible desde el {time}",
+      "locked": "Primero marca el paso anterior.",
+      "closed": "La ventana del check-in ya cerró.",
+      "attendanceHint": "Confírmala para que el comensal y el equipo sepan que vas.",
+      "onTheWayHint": "Al marcar «Voy en camino» le avisamos al comensal.",
+      "progress": "Check-in: {done} de 3",
+      "attendancePending": "Asistencia sin confirmar"
+    },
+    "templates": {
+      "title": "Plantillas de mensaje",
+      "description": "Mensajes para rechazar una solicitud. Escríbelos en español y en inglés: al rechazar se usa el idioma del comensal y puedes editarlos antes de enviar.",
+      "back": "Volver a solicitudes",
+      "new": "Nueva plantilla",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "deleteTitle": "Eliminar la plantilla",
+      "deleteDescription": "Se elimina «{name}». Las solicitudes que ya rechazaste no cambian.",
+      "name": "Nombre",
+      "nameHint": "Solo lo ves tú (por ejemplo, «Fecha ocupada»).",
+      "reason": "Motivo sugerido",
+      "noReason": "Sin motivo sugerido",
+      "bodyEs": "Mensaje en español",
+      "bodyEn": "Mensaje en inglés",
+      "bodyHint": "Hasta 500 caracteres; al menos uno de los dos idiomas.",
+      "save": "Guardar plantilla",
+      "empty": "Aún no tienes plantillas",
+      "emptyHint": "Crea una para responder más rápido cuando no puedas aceptar una solicitud.",
+      "count": "{count} de {max} plantillas",
+      "limitReached": "Llegaste al máximo de {max} plantillas: edita o elimina una.",
+      "missing": "Falta en {language}",
+      "updated": "Actualizada el {date}"
+    },
+    "allyRequests": {
+      "description": "Tu bandeja: responde dentro del plazo (aceptar aparta la fecha y envía el enlace de pago; rechazar pide un motivo).",
+      "views": "Filtrar solicitudes",
+      "tabs": {
+        "pending": "Por responder",
+        "payment": "Esperando pago",
+        "upcoming": "Confirmadas",
+        "history": "Historial"
+      },
+      "empty": {
+        "pending": "No tienes solicitudes por responder",
+        "payment": "Ninguna reserva espera pago",
+        "upcoming": "Sin eventos confirmados próximos",
+        "history": "Aún no hay historial"
+      },
+      "emptyPendingHint": "Mientras tanto, revisa que tu disponibilidad esté al día y que tu perfil esté completo.",
+      "checkAvailability": "Revisar disponibilidad",
+      "improveProfile": "Mejorar mi perfil",
+      "rejectedBecause": "Motivo: {reason}",
+      "ofTotal": "de {total} que paga el comensal",
+      "answerWithin": "Responde en",
+      "payWithin": "El comensal paga en",
+      "confirmedNote": "Pagada y confirmada",
+      "allergies": "Alergias",
+      "severe": "Alergia grave",
+      "mild": "Leve",
+      "allergyDetail": "Detalle del comensal",
+      "dishes": "Platillos elegidos",
+      "notes": "Notas del comensal",
+      "confirmAllergies": "Confirmo que puedo atender estas alergias de forma segura.",
+      "confirmAllergiesHint": "Es obligatorio para aceptar una solicitud con alergias.",
+      "allergiesConfirmed": "Confirmaste las alergias el {date}.",
+      "templates": "Plantillas de mensaje",
+      "messageSent": "Mensaje: {message}"
+    },
+    "calendar": {
+      "title": "Calendario",
+      "description": "Tus reservas por estado, tu horario semanal (horas laborables) y las fechas bloqueadas, en hora de México.",
+      "editAvailability": "Editar disponibilidad",
+      "legend": "Leyenda",
+      "blockedCount": "{count, plural, =0 {Sin fechas bloqueadas} one {# fecha bloqueada} other {# fechas bloqueadas}}",
+      "noWindows": "No has definido tu horario semanal: sin él no apareces disponible para reservar.",
+      "blocked": "Bloqueado",
+      "todayHint": "Hoy: ir a la fecha actual"
+    },
+    "earnings": {
+      "title": "Ganancias",
+      "description": "Tu estado de cuenta: por cada reserva pagada recibes el total menos la comisión de {rate}. Te pagamos {hours} h después del servicio si no hay reclamaciones.",
+      "export": "Descargar CSV",
+      "kpi": {
+        "pending": "Por cobrar",
+        "next": "Próximo pago estimado: {date}",
+        "noNext": "Sin pagos programados",
+        "paid": "Recibido",
+        "paidHint": "{count, plural, =0 {Sin transferencias} one {# transferencia} other {# transferencias}}",
+        "net": "Neto de tus reservas",
+        "netHint": "De {gross} cobrados a comensales",
+        "charges": "Cargos pendientes",
+        "chargesHint": "Se descuentan del siguiente pago"
+      },
+      "split": {
+        "title": "Cómo se calcula",
+        "body": "Tus comensales pagaron {total}; la comisión de ChefConnectMX es {commission} y a ti te corresponden {net}."
+      },
+      "from": "Desde",
+      "to": "Hasta",
+      "filter": "Filtrar",
+      "clear": "Quitar periodo",
+      "statement": "Estado de cuenta",
+      "statementHint": "Una fila por reserva pagada, con su estado de pago y la fecha estimada.",
+      "empty": "Aún no tienes reservas pagadas",
+      "emptyPublished": "Cuando un comensal pague una reserva aparecerá aquí con su fecha de pago.",
+      "emptyHint": "Publica tu perfil para empezar a recibir reservas.",
+      "columns": {
+        "folio": "Folio",
+        "date": "Servicio",
+        "package": "Paquete",
+        "total": "Total",
+        "commission": "Comisión",
+        "net": "Neto",
+        "status": "Estado del pago",
+        "payout": "Pago"
+      },
+      "payoutStatus": {
+        "scheduled": "Servicio por realizar",
+        "waiting": "En plazo de liquidación",
+        "in_review": "En pausa por reclamación",
+        "due": "Listo para pago",
+        "paid": "Pagado"
+      },
+      "estimated": "Estimado {date}",
+      "payouts": "Pagos recibidos",
+      "noPayouts": "Aún no hay transferencias.",
+      "reference": "Ref. {reference}",
+      "charges": "Cargos por cancelación",
+      "chargesHint": "Si cancelas una reserva pagada, la comisión de la pasarela se descuenta de tu siguiente pago.",
+      "noCharges": "Sin cargos.",
+      "chargeSettled": "Descontado",
+      "chargePending": "Pendiente"
+    },
+    "allyReviews": {
+      "title": "Reseñas y desempeño",
+      "description": "Cómo te califican y cómo respondes, comparado con aliados de tu mismo tipo.",
+      "period": "Periodo",
+      "performance": "Desempeño",
+      "vsPeers": "{change} vs. aliados similares",
+      "kpi": {
+        "rating": "Calificación",
+        "ratingHint": "{count, plural, =0 {Sin reseñas en el periodo} one {# reseña} other {# reseñas}}",
+        "acceptance": "Tasa de aceptación",
+        "acceptanceHint": "{accepted} de {requests} solicitudes",
+        "response": "Tiempo de respuesta",
+        "responseHint": "Promedio del periodo",
+        "earnings": "Ganado en el periodo",
+        "completed": "{count, plural, =0 {Sin servicios realizados} one {# servicio realizado} other {# servicios realizados}}"
+      },
+      "distribution": "Distribución",
+      "distributionHint": "Reseñas visibles en tu perfil",
+      "stars": "{count, plural, one {# estrella} other {# estrellas}}",
+      "funnel": "Tus solicitudes",
+      "funnelHint": "Creadas en el periodo",
+      "counts": {
+        "requests": "Recibidas",
+        "accepted": "Aceptadas",
+        "rejected": "Rechazadas",
+        "expired": "Vencidas",
+        "completed": "Realizadas",
+        "cancelledByAlly": "Canceladas por ti"
+      },
+      "rejections": "Motivos de rechazo",
+      "rejectionsHint": "Lo que más te impide aceptar",
+      "noRejections": "Sin rechazos en el periodo.",
+      "reviews": "Todas tus reseñas",
+      "reviewsHint": "{count, plural, =0 {Aún sin reseñas} one {# reseña} other {# reseñas}} · las ocultas por el equipo no se publican",
+      "empty": "Aún no tienes reseñas",
+      "emptyHint": "Después de cada servicio, el comensal puede calificarte. Un perfil completo ayuda a recibir más reservas.",
+      "improveProfile": "Mejorar mi perfil",
+      "noComment": "Sin comentario",
+      "hidden": "Oculta por el equipo",
+      "verified": "Reserva {folio}",
+      "pagination": "Páginas de reseñas",
+      "previous": "Anteriores",
+      "next": "Siguientes",
+      "pageOf": "Página {page} de {pages}"
+    },
+    "profile": {
+      "description": "Tu perfil público, lo que falta para publicarlo y la cuenta donde recibes tus pagos.",
+      "suggestions": {
+        "avatar": "Sube una foto de perfil",
+        "headline": "Escribe tu especialidad en ambos idiomas",
+        "bilingual": "Revisa tu biografía en español e inglés",
+        "moreGallery": "Llega a {count} fotos en tu galería"
+      },
+      "status": {
+        "published": "Publicado",
+        "hidden": "Oculto por el equipo",
+        "draft": "Sin publicar"
+      },
+      "meterTitle": "Lo que falta",
+      "score": "Perfil completo al {score} %",
+      "required": "Para publicar",
+      "suggested": "Sugerencia",
+      "publishBlocked": "Completa lo marcado «Para publicar» para poder publicar.",
+      "publicProfile": "Perfil público",
+      "bioRange": "entre {min} y {max}",
+      "payoutHint": "Te transferimos el total menos la comisión de {rate}, {hours} h después del servicio si no hay reclamaciones.",
+      "clabeReplace": "Cambiar CLABE",
+      "clabeHint": "18 dígitos. Por seguridad solo mostramos los últimos 4."
+    },
+    "allyTabs": {
+      "packages": "Paquetes",
+      "dishes": "Platillos",
+      "profile": "Perfil",
+      "photos": "Fotos",
+      "calendar": "Calendario",
+      "availability": "Disponibilidad",
+      "label": {
+        "menu": "Secciones del menú",
+        "profile": "Secciones del perfil",
+        "calendar": "Secciones del calendario"
+      }
+    },
+    "photos": {
+      "description": "Tu foto de perfil y la galería que ven los comensales.",
+      "chooseAvatar": "Elegir foto de perfil",
+      "chooseGallery": "Elegir foto para la galería",
+      "avatarHint": "Cuadrada, con buena luz y de frente.",
+      "count": "{count} de {min} mínimas",
+      "emptyHint": "Sube platillos, montajes y fotos tuyas cocinando: JPG, PNG o WebP de hasta 8 MB.",
+      "photoAlt": "Foto {number} de la galería"
+    },
+    "availability": {
+      "title": "Disponibilidad",
+      "weekly": "Horario semanal",
+      "weeklyHint": "Los días y horas en que aceptas eventos (hora de México).",
+      "blockedHint": "Días que no trabajas aunque estén en tu horario."
+    },
+    "menu": {
+      "title": "Menú",
+      "dishesDescription": "Tus platillos y bebidas; con ellos armas los tiempos de cada paquete.",
+      "dishCount": "{count, plural, =0 {Sin platillos} one {# platillo} other {# platillos}}",
+      "packagesRange": "Para publicar necesitas entre {min} y {max} paquetes.",
+      "noDishesFirst": "Primero crea tus platillos: los paquetes se arman con ellos.",
+      "firstPackage": "Crea tu primer paquete con precio por persona.",
+      "createDishes": "Crear platillos",
+      "hours": "{hours} h",
+      "from": "Desde",
+      "perPerson": "por persona",
+      "invalid": "Revisa este paquete",
+      "hasBookings": "Con reservas: se versiona al editar",
+      "chooseOf": "elige {n} de {of}",
+      "guests": "Invitados"
+    },
+    "help": {
+      "title": "Ayuda",
+      "description": "Guías rápidas, reglas que conviene conocer y cómo contactarnos.",
+      "guides": "Guías",
+      "guide": {
+        "profile": {
+          "title": "Un perfil que convence",
+          "body": "Escribe una biografía de {bioMin} a {bioMax} palabras: tu trayectoria, tu cocina y qué hace única tu experiencia. Publica entre {minPackages} y {maxPackages} paquetes con precio por persona."
+        },
+        "photos": {
+          "title": "Fotos que venden",
+          "body": "Necesitas al menos {minPhotos} fotos propias. Luz natural, platillos terminados, el montaje y tú en acción; evita fotos de internet."
+        },
+        "requests": {
+          "title": "Responde a tiempo",
+          "body": "Tienes {responseHours} h para aceptar o rechazar ({urgentHours} h si el evento es cercano). Si no respondes, la solicitud vence y pasa a otro aliado."
+        },
+        "payments": {
+          "title": "Cómo te pagamos",
+          "body": "Recibes el total menos la comisión de {commission}, por transferencia a tu CLABE, {payoutHours} h después del servicio si no hay reclamaciones."
+        }
+      },
+      "faqTitle": "Preguntas frecuentes",
+      "faq": {
+        "respond": {
+          "q": "¿Qué pasa si acepto una solicitud?",
+          "a": "Se aparta la fecha en tu calendario y el comensal recibe el enlace de pago. Si no paga dentro del plazo, la fecha se libera sola."
+        },
+        "reject": {
+          "q": "¿Por qué me piden un motivo al rechazar?",
+          "a": "Nos ayuda a sugerir mejores alternativas al comensal y a mostrarte en tus estadísticas qué te impide aceptar. El motivo no se publica."
+        },
+        "cancel": {
+          "q": "¿Puedo cancelar una reserva pagada?",
+          "a": "Sí, pero el comensal recibe el reembolso total y la comisión de la pasarela se descuenta de tu siguiente pago. Cancelar con frecuencia afecta tu posición."
+        },
+        "payout": {
+          "q": "¿Cuándo recibo mi pago?",
+          "a": "{payoutHours} h después de terminar el servicio, si no hay una reclamación abierta. En Ganancias ves la fecha estimada de cada reserva."
+        },
+        "claims": {
+          "q": "¿Qué pasa si un comensal reclama?",
+          "a": "El pago de esa reserva queda en pausa mientras el equipo revisa. Te contactaremos para conocer tu versión."
+        },
+        "outside": {
+          "q": "¿Puedo cobrar por fuera de la plataforma?",
+          "a": "No. Contratar por fuera genera un aviso; con {warnings} avisos se da de baja el perfil. Dentro de la plataforma tu pago y tu reputación están protegidos."
+        }
+      },
+      "contactTitle": "¿Necesitas ayuda?",
+      "contactBody": "Nuestro equipo te responde en horario de oficina (hora de México). Para algo urgente de un evento de hoy, escríbenos por WhatsApp.",
+      "whatsapp": "Escribir por WhatsApp"
+    }
+  }
+}

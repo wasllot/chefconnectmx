@@ -1,0 +1,1474 @@
+{
+  "bookingOps": {
+    "allergens": {
+      "gluten": "Gluten",
+      "crustaceans": "Crustáceos",
+      "egg": "Huevo",
+      "fish": "Pescado",
+      "peanut": "Cacahuate",
+      "soy": "Soya",
+      "dairy": "Lácteos",
+      "tree_nuts": "Frutos secos",
+      "celery": "Apio",
+      "mustard": "Mostaza",
+      "sesame": "Ajonjolí",
+      "sulphites": "Sulfitos",
+      "molluscs": "Moluscos",
+      "lupin": "Altramuz",
+      "other": "Otro"
+    },
+    "severity": {
+      "none": "Sin alergias",
+      "mild": "Leve",
+      "severe": "Alergia grave"
+    },
+    "form": {
+      "title": "Alergias y restricciones",
+      "allergensLegend": "¿Alguna persona tiene alergias?",
+      "allergensHint": "Marca los alérgenos que el aliado debe evitar. Con cualquier alérgeno te pediremos tu consentimiento para compartir este dato de salud.",
+      "severityLegend": "Gravedad",
+      "severityHint": "«Alergia grave» significa riesgo de una reacción seria incluso con trazas o contaminación cruzada.",
+      "otherHint": "Elegiste «Otro»: descríbelo en el campo de abajo.",
+      "description": "Describe las alergias y restricciones",
+      "descriptionHint": "Lo que el aliado debe saber: qué evitar, contaminación cruzada, dietas o preferencias."
+    },
+    "availability": {
+      "calendarLabel": "Disponibilidad de {ally}",
+      "previousMonth": "Mes anterior",
+      "nextMonth": "Mes siguiente",
+      "legendTitle": "Cómo leer el calendario",
+      "legend": {
+        "available": "Disponible",
+        "off": "No atiende ese día",
+        "blocked": "Fecha bloqueada",
+        "full": "Semana completa",
+        "busy": "Sin horarios libres",
+        "unavailable": "No disponible"
+      },
+      "dayLabel": "{date}: {status}",
+      "selected": "Fecha elegida: {date}.",
+      "chooseDate": "Elige una fecha disponible en el calendario.",
+      "timePlaceholder": "Elige una hora",
+      "chooseDateFirst": "Primero elige una fecha",
+      "noTimes": "Ese día ya no tiene horarios libres para este paquete.",
+      "timesHint": "Horas de inicio en las que cabe el servicio completo ({duration} h).",
+      "workingHours": "Horario de {ally}: {hours}",
+      "weekdays": {
+        "1": "lun",
+        "2": "mar",
+        "3": "mié",
+        "4": "jue",
+        "5": "vie",
+        "6": "sáb",
+        "7": "dom"
+      },
+      "notWorking": "{ally} no atiende ese día. Elige otra fecha del calendario.",
+      "validatedOnSubmit": "La disponibilidad se confirma al enviar la solicitud."
+    },
+    "detail": {
+      "title": "Operación del evento",
+      "allergies": "Alergias",
+      "noAllergies": "Sin alergias declaradas.",
+      "restrictions": "Detalle y restricciones",
+      "confirmedByAlly": "El aliado confirmó que puede atenderlas ({date}).",
+      "pendingConfirmation": "El aliado confirmará expresamente que puede atenderlas al aceptar.",
+      "timeline": "Seguimiento del evento",
+      "timelineDescription": "Lo que marca el aliado el día del evento.",
+      "steps": {
+        "paid": "Pago confirmado",
+        "attendance": "Asistencia confirmada",
+        "on_the_way": "Va en camino",
+        "started": "Inició el servicio",
+        "finished": "Terminó el servicio"
+      },
+      "pending": "Pendiente"
+    }
+  },
+  "meta": {
+    "siteName": "ChefConnectMX",
+    "defaultTitle": "Chefs, mixólogos y sommeliers privados en Bahía de Banderas",
+    "defaultDescription": "Reserva y paga por adelantado a chefs, mixólogos y sommeliers verificados en San Pancho, Sayulita, Punta de Mita, Bucerías, Nuevo Nayarit y Puerto Vallarta.",
+    "allies": "Chefs, mixólogos y sommeliers",
+    "alliesDescription": "Explora aliados verificados, compara paquetes y reserva tu experiencia gastronómica privada."
+  },
+  "nav": {
+    "allies": "Aliados",
+    "bookings": "Mis reservas",
+    "requests": "Solicitudes",
+    "login": "Iniciar sesión",
+    "register": "Crear cuenta",
+    "logout": "Cerrar sesión",
+    "skip": "Saltar al contenido",
+    "apply": "Ser aliado",
+    "admin": "Administración",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "chefs": "Chefs",
+    "mixologists": "Mixólogos",
+    "sommeliers": "Sommeliers",
+    "announce": "Experiencias culinarias únicas",
+    "announceCta": "Quiero ser aliado",
+    "main": "Principal",
+    "menu": "Menú"
+  },
+  "language": {
+    "label": "Idioma",
+    "es": "Español",
+    "en": "English"
+  },
+  "footer": {
+    "tagline": "Experiencias gastronómicas privadas en la Riviera Nayarit y Puerto Vallarta.",
+    "explore": "Explorar",
+    "legal": "Legal",
+    "terms": "Términos y Condiciones",
+    "privacy": "Aviso de Privacidad",
+    "contact": "Contacto",
+    "rights": "© {year} ChefConnectMX. Todos los derechos reservados.",
+    "becomeAlly": "Quiero ser aliado",
+    "zones": "Zonas",
+    "occasions": "Ocasiones"
+  },
+  "allyTypes": {
+    "chef": "Chef",
+    "mixologist": "Mixólogo",
+    "sommelier": "Sommelier",
+    "chefPlural": "Chefs",
+    "mixologistPlural": "Mixólogos",
+    "sommelierPlural": "Sommeliers"
+  },
+  "home": {
+    "eyebrow": "Bahía de Banderas · Puerto Vallarta",
+    "title": "Un chef, un mixólogo o un sommelier en tu casa o villa",
+    "subtitle": "Aliados verificados que llevan ingredientes, equipo y talento a tu mesa. Reservas por adelantado, con precio por persona y sin sorpresas.",
+    "ctaPrimary": "Ver aliados",
+    "ctaSecondary": "Cómo funciona",
+    "howTitle": "Cómo funciona",
+    "steps": {
+      "one": {
+        "title": "Elige a tu aliado",
+        "text": "Filtra por tipo, zona, fecha, invitados y presupuesto. Cada perfil muestra platillos, paquetes y reseñas reales."
+      },
+      "two": {
+        "title": "Envía tu solicitud",
+        "text": "Escoge paquete y platillos. No pagas nada todavía: el aliado tiene {hours} horas para aceptar."
+      },
+      "three": {
+        "title": "Paga y disfruta",
+        "text": "Cuando acepta, pagas de forma segura con Mercado Pago y tu fecha queda confirmada."
+      }
+    },
+    "featuredTitle": "Aliados destacados",
+    "viewAll": "Ver todos",
+    "zonesTitle": "Dónde trabajamos",
+    "trustTitle": "Reserva con tranquilidad",
+    "trust": {
+      "verified": "Aliados verificados con documentos revisados por nuestro equipo.",
+      "price": "Precio fijo por persona: lo que ves es lo que pagas.",
+      "secure": "Pago seguro con Mercado Pago, solo después de que el aliado acepta."
+    },
+    "facts": {
+      "verified": "Aliados verificados por nuestro equipo",
+      "price": "Precio fijo por persona, sin sorpresas",
+      "secure": "Pagas con Mercado Pago solo cuando el aliado acepta"
+    },
+    "zonesLabel": "Atendemos",
+    "statement": {
+      "label": "Nuestra propuesta",
+      "text": "En ChefConnectMX llevamos la excelencia culinaria, la mixología creativa y el buen vino directamente a tu evento, a través de chefs, mixólogos y sommeliers profesionales que diseñan menús personalizados y bebidas exclusivas a tu medida, para crear una atmósfera única para ti y tus invitados.",
+      "zones": "{count, plural, one {zona de cobertura} other {zonas de cobertura}} en la bahía",
+      "crafts": "oficios: cocina, coctelería y vino",
+      "experience": "años de experiencia mínima por aliado",
+      "lead": "de anticipación para reservar"
+    },
+    "types": {
+      "label": "Tres oficios",
+      "title": "Elige quién llega a tu mesa",
+      "chef": {
+        "title": "Chefs",
+        "text": "Menús de autor y de temporada cocinados en tu casa, con ingredientes y equipo incluidos.",
+        "cta": "Ver chefs"
+      },
+      "mixologist": {
+        "title": "Mixólogos",
+        "text": "Coctelería de autor para tu celebración, con bebidas diseñadas a tu gusto.",
+        "cta": "Ver mixólogos"
+      },
+      "sommelier": {
+        "title": "Sommeliers",
+        "text": "Catas y maridajes guiados para que cada vino encuentre su plato.",
+        "cta": "Ver sommeliers"
+      }
+    },
+    "featuredLabel": "Selección",
+    "featuredIntro": "Perfiles verificados, con paquetes de precio fijo por persona y reseñas reales.",
+    "how": {
+      "label": "El proceso",
+      "closing": "Cuando el aliado acepta y pagas, tu fecha queda confirmada. Relájate y disfruta una velada excepcional.",
+      "cta": "Conoce el detalle"
+    },
+    "occasions": {
+      "label": "Ocasiones",
+      "title": "Para cada celebración",
+      "intro": "Menús, barra y maridajes pensados para el momento que quieres festejar."
+    },
+    "zones": {
+      "label": "Cobertura",
+      "intro": "Bahía de Banderas y Puerto Vallarta: tu aliado llega a tu casa o villa dentro de sus zonas."
+    },
+    "pillars": {
+      "label": "Confianza",
+      "verified": {
+        "title": "Aliados verificados",
+        "text": "Revisamos identidad, documentos y experiencia antes de aprobar a cada aliado.",
+        "link": "Qué verificamos"
+      },
+      "price": {
+        "title": "Precio fijo por persona",
+        "text": "Lo que ves es lo que pagas: precio publicado por persona, sin cotizaciones sorpresa."
+      },
+      "secure": {
+        "title": "Pago seguro",
+        "text": "No pagas nada al solicitar. Pagas con Mercado Pago solo cuando el aliado acepta.",
+        "link": "Garantía ChefConnect"
+      },
+      "cancel": {
+        "title": "Cancelación clara",
+        "text": "Reembolso total si cancelas con más de {days} días de anticipación, y tramos claros después.",
+        "link": "Ver la política"
+      }
+    },
+    "faq": {
+      "label": "Preguntas",
+      "title": "Lo que nos preguntan antes de reservar",
+      "cta": "Ver todas las preguntas"
+    },
+    "reviews": {
+      "label": "Comensales",
+      "title": "Lo que dicen de sus veladas",
+      "context": "Con {ally}",
+      "emptyTitle": "Reseñas reales, solo después del servicio",
+      "emptyIntro": "Solo quien reservó y vivió la experiencia puede reseñar. Mientras tanto, esto es lo que te garantizamos."
+    },
+    "network": "Trabajamos con una red selecta de chefs, mixólogos y sommeliers apasionados por su oficio y comprometidos con una experiencia que deleite todos tus sentidos.",
+    "ally": {
+      "label": "Para chefs, mixólogos y sommeliers",
+      "title": "Comparte tu talento con quien lo valora",
+      "text": "Únete a esta gran comunidad de talento culinario y empieza a recibir solicitudes de tus futuros comensales.",
+      "text2": "Tú decides el estilo de tu experiencia y el alcance de tus servicios; nosotros te damos promoción, reservas y cobro seguro.",
+      "cta": "Quiero ser aliado",
+      "secondary": "Qué verificamos"
+    }
+  },
+  "catalog": {
+    "title": "Aliados",
+    "subtitle": "Chefs, mixólogos y sommeliers verificados en la Riviera Nayarit y Puerto Vallarta.",
+    "filters": {
+      "title": "Filtros",
+      "type": "Tipo",
+      "allTypes": "Todos",
+      "zone": "Zona",
+      "allZones": "Todas las zonas",
+      "cuisine": "Estilo",
+      "allCuisines": "Todos los estilos",
+      "guests": "Invitados",
+      "date": "Fecha",
+      "maxPrice": "Precio máximo por persona (MXN)",
+      "apply": "Aplicar filtros",
+      "clear": "Limpiar",
+      "more": "Más filtros",
+      "active": "{count, plural, one {# filtro activo} other {# filtros activos}}"
+    },
+    "count": "{count, plural, =0 {Sin resultados} one {# aliado} other {# aliados}}",
+    "empty": "No encontramos aliados con esos filtros. Prueba con otra fecha, zona o presupuesto.",
+    "from": "Desde {price}",
+    "range": "{from} a {to} por persona",
+    "noPrice": "Precio por definir",
+    "newAlly": "Nuevo",
+    "reviews": "{count, plural, one {# reseña} other {# reseñas}}",
+    "viewProfile": "Ver perfil",
+    "label": "Catálogo",
+    "verifiedNote": "Todos los perfiles del catálogo pasaron nuestra verificación.",
+    "verifiedLink": "Qué verificamos",
+    "results": "Resultados"
+  },
+  "inclusions": {
+    "includes": "Incluye",
+    "excludes": "No incluye",
+    "note": "Nota del aliado",
+    "travelIn": "Traslado dentro de sus zonas",
+    "travelOut": "Traslado fuera de sus zonas (se acuerda con el aliado)",
+    "included": {
+      "groceries": "Compras e ingredientes",
+      "onsite_service": "Preparación y servicio en tu casa",
+      "kitchen_cleanup": "Limpieza de la cocina al terminar",
+      "cooking_equipment": "Equipo de cocina o de barra",
+      "tableware": "Vajilla y cristalería",
+      "beverages": "Bebidas",
+      "serving_staff": "Meseros",
+      "gratuity": "Propina",
+      "vat": "IVA"
+    },
+    "excluded": {
+      "groceries": "Compras e ingredientes",
+      "onsite_service": "Servicio en tu casa",
+      "kitchen_cleanup": "Limpieza de la cocina",
+      "cooking_equipment": "Equipo de cocina o de barra",
+      "tableware": "Vajilla y cristalería",
+      "beverages": "Bebidas",
+      "serving_staff": "Meseros",
+      "gratuity": "Propina (opcional, a tu criterio)",
+      "vat": "IVA, si aplica (por ejemplo, con factura)"
+    }
+  },
+  "profile": {
+    "about": "Acerca de",
+    "galleryTitle": "Galería de fotos",
+    "galleryAlt": "{name}: foto {n}",
+    "experience": "{years, plural, one {# año de experiencia} other {# años de experiencia}}",
+    "languages": "Idiomas",
+    "zones": "Zonas que atiende",
+    "cuisines": "Estilos",
+    "packagesTitle": "Paquetes",
+    "packagesIntro": "Precio fijo por persona. Cada paquete dice con claridad qué incluye y qué no, y calcula tu total según el número de invitados.",
+    "duration": "{hours} h",
+    "guestsRange": "{min} a {max} comensales",
+    "allIncluded": "Todo incluido",
+    "chooseN": "Elige {count} de {total}",
+    "equipment": "Equipo",
+    "pairing": "Maridaje",
+    "priceTiers": "Precio por persona según invitados",
+    "tierRow": "{min} a {max} invitados",
+    "tierSingle": "{min} invitados",
+    "perPerson": "por persona",
+    "reserve": "Reservar este paquete",
+    "reviewsTitle": "Reseñas",
+    "noReviews": "Este aliado aún no tiene reseñas.",
+    "outOfZone": "Fuera de sus zonas, el aliado puede atenderte con un cargo extra por traslado que se acuerda directamente con él.",
+    "back": "Volver a aliados",
+    "verified": "Aliado verificado",
+    "verifiedHint": "Revisamos su identidad, documentos y experiencia.",
+    "factsLabel": "Ficha",
+    "aboutLabel": "Historia",
+    "craft": "Oficio",
+    "priceLabel": "Precio por persona",
+    "priceValue": "{from} a {to} MXN",
+    "guestsLabel": "Invitados",
+    "guestsValue": "{min} a {max} personas",
+    "durationLabel": "Duración",
+    "durationRange": "{min} a {max} h",
+    "experienceLabel": "Experiencia",
+    "yearsValue": "{years, plural, one {# año} other {# años}}",
+    "ratingLabel": "Valoración",
+    "ratingValue": "{average} de 5 · {count, plural, one {# reseña} other {# reseñas}}",
+    "packagesLabel": "Paquetes",
+    "galleryLabel": "Galería",
+    "galleryRail": "Galería de fotos de {name}",
+    "packagePhoto": "{name}: así se ve el paquete",
+    "verification": {
+      "label": "Verificación",
+      "title": "Verificado por ChefConnectMX",
+      "reviewed": "Solicitud revisada y aprobada el {date}.",
+      "checks": {
+        "identity": "Identidad (INE)",
+        "address": "Comprobante de domicilio",
+        "tax_ids": "CURP y RFC",
+        "experience": "Al menos {years, plural, one {# año} other {# años}} de experiencia",
+        "payout_account": "Cuenta bancaria (CLABE) para recibir sus pagos"
+      },
+      "more": "Qué verificamos"
+    },
+    "estimator": {
+      "title": "Calcula tu total",
+      "guests": "Invitados",
+      "decrease": "Quitar un invitado",
+      "increase": "Agregar un invitado",
+      "perPerson": "{price} MXN por persona",
+      "total": "Total estimado para {count, plural, one {# invitado} other {# invitados}}",
+      "note": "Con el precio publicado. No pagas nada hasta que el aliado acepta.",
+      "totalValue": "{price} MXN"
+    },
+    "policy": {
+      "label": "Antes de reservar",
+      "title": "Reglas claras para tu reserva",
+      "payment": {
+        "title": "Sin cargo al solicitar",
+        "text": "El aliado tiene {hours} horas para aceptar; después pagas con Mercado Pago en el mismo plazo."
+      },
+      "lead": {
+        "title": "{hours} horas de anticipación",
+        "text": "Es el mínimo para que el aliado compre y prepare tu menú."
+      },
+      "cancel": {
+        "title": "Cancelación por tramos",
+        "text": "Reembolso total con más de {full} días; {percent} % con más de {partial} y hasta {full} días; sin reembolso con {partial} días o menos."
+      },
+      "more": "Ver la Garantía ChefConnect"
+    },
+    "reviewsLabel": "Reseñas",
+    "reviewsEmptyTitle": "Aún sin reseñas: así te protegemos",
+    "cta": {
+      "title": "Elige tu paquete y envía tu solicitud",
+      "text": "No pagas nada hasta que {name} acepta.",
+      "primary": "Ver paquetes"
+    }
+  },
+  "booking": {
+    "title": "Solicitar reserva",
+    "subtitle": "Con {ally}. No se te cobra nada ahora: el aliado tiene {hours} horas para aceptar.",
+    "package": "Paquete",
+    "date": "Fecha",
+    "time": "Hora",
+    "zone": "Zona",
+    "address": "Dirección del evento",
+    "addressHint": "Calle, número y referencias para llegar.",
+    "guests": "Número de invitados",
+    "guestsHint": "De {min} a {max} personas.",
+    "menu": "Tu menú",
+    "menuHint": "Elige tus platillos en cada tiempo.",
+    "included": "Incluido",
+    "choose": "Elige {count}",
+    "restrictions": "Restricciones alimentarias",
+    "restrictionsHint": "Alergias, preferencias o dietas.",
+    "health": "Mis restricciones son por motivos de salud (alergia, intolerancia).",
+    "healthConsent": "Doy mi consentimiento expreso para compartir estos datos de salud con el aliado, únicamente para preparar mi servicio.",
+    "notes": "Notas para el aliado",
+    "invoice": "Necesito factura",
+    "invoiceRfc": "RFC",
+    "invoiceName": "Razón social",
+    "invoicePostalCode": "Código postal fiscal",
+    "invoiceRegime": "Régimen fiscal",
+    "invoiceCfdiUse": "Uso de CFDI",
+    "terms": "Acepto los <terms>Términos y Condiciones</terms> y el <privacy>Aviso de Privacidad</privacy>.",
+    "summaryTitle": "Resumen",
+    "pricePerPerson": "Precio por persona",
+    "total": "Total a pagar",
+    "totalNote": "El total final lo confirma el servidor al enviar la solicitud.",
+    "minLead": "Se requieren al menos 48 horas de anticipación.",
+    "submit": "Enviar solicitud",
+    "loginRequired": "Para enviar tu solicitud necesitas una cuenta rápida.",
+    "loginCta": "Iniciar sesión o crear cuenta"
+  },
+  "bookings": {
+    "title": "Mis reservas",
+    "empty": "Aún no tienes reservas.",
+    "browse": "Explorar aliados",
+    "folio": "Folio",
+    "ally": "Aliado",
+    "package": "Paquete",
+    "date": "Fecha y hora",
+    "location": "Lugar",
+    "guests": "Invitados",
+    "total": "Total",
+    "payBy": "Paga antes del {date}",
+    "answerBy": "El aliado responde antes del {date}",
+    "pay": "Pagar con Mercado Pago",
+    "nonRefundable": "Esta reserva no es reembolsable una vez pagada (evento a {days} días o menos).",
+    "cancel": "Cancelar reserva",
+    "cancelConfirm": "¿Seguro que quieres cancelar? El reembolso depende de la anticipación.",
+    "cancelledNote": "Reserva cancelada.",
+    "refundNote": "Reembolso calculado: {amount}.",
+    "noRefundNote": "Según la política de cancelación, esta reserva no tiene reembolso.",
+    "whatsapp": "Coordinar por WhatsApp",
+    "whatsappHint": "Nuestro equipo crea un grupo de WhatsApp contigo y con tu aliado para coordinar los detalles.",
+    "paymentResult": {
+      "success": "Recibimos tu pago. Estamos confirmando tu reserva; en unos momentos verás el cambio aquí.",
+      "failure": "El pago no se completó. Puedes intentarlo de nuevo con el enlace mientras no venza.",
+      "pending": "Tu pago está pendiente de confirmación."
+    },
+    "back": "Volver a mis reservas",
+    "created": "Solicitud enviada. Te avisaremos por correo cuando el aliado responda.",
+    "review": {
+      "title": "Califica tu experiencia",
+      "rating": "Calificación",
+      "comment": "Comentario (opcional)",
+      "submit": "Enviar reseña",
+      "thanks": "¡Gracias por tu reseña!",
+      "stars": "{count, plural, one {# estrella} other {# estrellas}}"
+    },
+    "claim": {
+      "title": "Reportar un problema",
+      "hint": "Un incumplimiento se reporta dentro de la hora siguiente al servicio; problemas de salud o daños, dentro de 24 horas. Mientras se resuelve, el pago al aliado queda en pausa.",
+      "type": "Tipo de problema",
+      "types": {
+        "noncompliance": "El servicio no se cumplió",
+        "health": "Afectación a la salud",
+        "damage": "Daños"
+      },
+      "description": "Cuéntanos qué pasó",
+      "submit": "Enviar reclamación",
+      "opened": "Recibimos tu reclamación. Nuestro equipo la revisará.",
+      "evidence": "Fotos o PDF (opcional)",
+      "evidenceHint": "Hasta 5 archivos de 8 MB cada uno: JPG, PNG, WebP o PDF. Solo los ven el aliado y nuestro equipo.",
+      "yours": "Tus reclamaciones",
+      "statusOpen": "En revisión",
+      "statusResolved": "Resuelta"
+    },
+    "reschedule": {
+      "title": "Reprogramar sin costo",
+      "text": "Por fuerza mayor puedes elegir una nueva fecha sin costo, hasta el {until}.",
+      "date": "Nueva fecha",
+      "time": "Hora",
+      "submit": "Reprogramar",
+      "done": "Reserva reprogramada."
+    },
+    "alternatives": {
+      "title": "Aliados disponibles en tu zona y fecha",
+      "text": "Reserva con otro aliado: conservamos tus datos (fecha, dirección e invitados) y solo eliges paquete y platillos.",
+      "choose": "Elegir",
+      "none": "No encontramos aliados disponibles para esa fecha. Prueba con otra."
+    },
+    "label": "Tu cuenta"
+  },
+  "status": {
+    "requested": "Solicitud enviada",
+    "accepted": "Aceptada · pendiente de pago",
+    "confirmed": "Confirmada",
+    "completed": "Concluida",
+    "settled": "Concluida",
+    "rejected": "Rechazada",
+    "expired": "Vencida",
+    "cancelled": "Cancelada",
+    "refunded": "Reembolsada",
+    "hint": {
+      "requested": "Esperando la respuesta del aliado. No se te ha cobrado nada.",
+      "accepted": "El aliado aceptó y apartó tu fecha. Paga a tiempo para confirmarla.",
+      "confirmed": "Tu pago fue recibido y la reserva está confirmada.",
+      "completed": "El servicio ya se realizó. ¡Esperamos que lo hayas disfrutado!",
+      "settled": "El servicio ya se realizó. ¡Esperamos que lo hayas disfrutado!",
+      "rejected": "El aliado no pudo atender esa fecha. No se te cobró nada.",
+      "expired": "La solicitud venció sin completarse. No se te cobró nada.",
+      "cancelled": "Esta reserva fue cancelada.",
+      "refunded": "El reembolso ya fue procesado."
+    }
+  },
+  "allyRequests": {
+    "title": "Solicitudes de reserva",
+    "pending": "Pendientes de respuesta",
+    "upcoming": "Próximos eventos",
+    "emptyPending": "No tienes solicitudes pendientes.",
+    "emptyUpcoming": "No tienes eventos próximos.",
+    "guest": "Comensal",
+    "receive": "Recibirás",
+    "restrictions": "Restricciones alimentarias",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "answerBy": "Responde antes del {date}",
+    "accepted": "Solicitud aceptada. El comensal recibió el enlace de pago.",
+    "rejected": "Solicitud rechazada.",
+    "awaitingPayment": "Esperando el pago del comensal hasta el {date}",
+    "notAlly": "Esta sección es para aliados.",
+    "awaitingPaymentTitle": "Esperando el pago del comensal",
+    "guestsCount": "{count, plural, one {# invitado} other {# invitados}}"
+  },
+  "auth": {
+    "login": {
+      "title": "Iniciar sesión",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "submit": "Entrar",
+      "noAccount": "¿No tienes cuenta?",
+      "createAccount": "Crear cuenta rápida"
+    },
+    "register": {
+      "title": "Crear cuenta",
+      "subtitle": "Solo necesitamos tus datos básicos para tu reserva.",
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Celular",
+      "password": "Contraseña",
+      "passwordHint": "Mínimo 8 caracteres.",
+      "terms": "Acepto los <terms>Términos y Condiciones</terms> y el <privacy>Aviso de Privacidad</privacy>.",
+      "submit": "Crear cuenta",
+      "haveAccount": "¿Ya tienes cuenta?",
+      "verifyEmail": "Te enviamos un correo para verificar tu cuenta. Ábrelo para continuar."
+    },
+    "demoTitle": "Cuentas de demostración",
+    "demoHint": "Solo en desarrollo local. La contraseña común está en backend/database/seeders/DemoDataSeeder.php (DEMO_PASSWORD).",
+    "forgot": {
+      "title": "Recuperar contraseña",
+      "text": "Escribe tu correo y te enviaremos un enlace para elegir una nueva contraseña.",
+      "email": "Correo electrónico",
+      "submit": "Enviar enlace",
+      "sent": "Si ese correo tiene una cuenta, te enviamos un enlace. Revisa tu bandeja (y el spam).",
+      "back": "Volver a iniciar sesión"
+    },
+    "reset": {
+      "title": "Elige una nueva contraseña",
+      "password": "Nueva contraseña",
+      "submit": "Guardar contraseña",
+      "done": "Listo: tu contraseña fue actualizada.",
+      "continue": "Continuar",
+      "expired": "El enlace no es válido o ya venció. Solicita uno nuevo."
+    },
+    "label": "Tu cuenta",
+    "shellTitle": "Tu mesa privada, con reglas claras y pago seguro"
+  },
+  "legal": {
+    "termsTitle": "Términos y Condiciones",
+    "privacyTitle": "Aviso de Privacidad",
+    "version": "Versión vigente: {version}",
+    "pending": "El texto definitivo está en revisión legal. Esta página reserva su lugar y la versión que se registra cuando aceptas.",
+    "reviewNote": "Texto sujeto a revisión legal: puede ajustarse antes del lanzamiento.",
+    "label": "Legal"
+  },
+  "dev": {
+    "checkoutTitle": "Pasarela de pagos simulada",
+    "checkoutText": "Aquí se vería Mercado Pago. Simula el resultado del pago:",
+    "approve": "Simular pago aprobado",
+    "reject": "Simular pago rechazado",
+    "outboxTitle": "Bandeja de correos simulados",
+    "outboxEmpty": "Aún no se ha enviado ningún correo."
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "La página que buscas no existe o cambió de lugar.",
+    "home": "Ir al inicio",
+    "label": "Error 404",
+    "allies": "Ver aliados"
+  },
+  "error": {
+    "title": "Algo salió mal",
+    "text": "Ocurrió un error inesperado. Inténtalo de nuevo.",
+    "retry": "Reintentar",
+    "label": "Error"
+  },
+  "errors": {
+    "invariant_violation": "Ocurrió un error inesperado. Inténtalo de nuevo.",
+    "not_found": "No encontramos lo que buscas.",
+    "forbidden": "No tienes permiso para hacer esto.",
+    "concurrency_conflict": "Alguien más modificó esto al mismo tiempo. Actualiza e inténtalo de nuevo.",
+    "lead_time_too_short": "Necesitamos al menos 48 horas de anticipación.",
+    "ally_not_bookable": "Este aliado no está disponible por ahora.",
+    "package_not_bookable": "Este paquete no está disponible.",
+    "guests_out_of_range": "El número de invitados está fuera del rango del paquete.",
+    "address_outside_ally_zones": "El aliado no atiende esa zona.",
+    "ally_unavailable": "El aliado no tiene disponibilidad en esa fecha y hora.",
+    "selection_invalid": "Elige los platillos que pide el paquete en cada tiempo.",
+    "health_consent_required": "Para compartir tus restricciones de salud necesitamos tu consentimiento expreso.",
+    "terms_not_accepted": "Debes aceptar los Términos y Condiciones.",
+    "invalid_transition": "Esta acción ya no es posible en el estado actual de la reserva.",
+    "response_deadline_passed": "El plazo para responder ya venció.",
+    "payment_deadline_passed": "El plazo para pagar ya venció.",
+    "slot_taken": "Esa fecha y hora ya están apartadas.",
+    "booking_not_cancellable": "Esta reserva ya no se puede cancelar.",
+    "refund_not_applicable": "No hay un reembolso que aplicar.",
+    "payment_mismatch": "El monto del pago no coincide con la reserva.",
+    "invalid_webhook_signature": "Notificación de pago no válida.",
+    "payment_gateway_failure": "No pudimos comunicarnos con la pasarela de pagos. Inténtalo de nuevo.",
+    "price_tiers_invalid": "Los escalones de precio no son válidos.",
+    "price_tier_not_found": "No hay un precio para ese número de invitados.",
+    "package_invalid": "El paquete no está bien armado.",
+    "package_count_out_of_range": "Un perfil publicado necesita de 3 a 4 paquetes.",
+    "ally_application_invalid": "Faltan documentos o datos en la solicitud.",
+    "experience_below_minimum": "Se requieren al menos 2 años de experiencia.",
+    "invalid_clabe": "La CLABE no es válida.",
+    "invalid_curp": "La CURP no es válida.",
+    "invalid_rfc": "El RFC no es válido.",
+    "invalid_credentials": "Correo o contraseña incorrectos.",
+    "email_already_registered": "Ese correo ya tiene una cuenta. Inicia sesión.",
+    "weak_password": "La contraseña es muy débil. Usa al menos 8 caracteres.",
+    "email_not_verified": "Verifica tu correo antes de iniciar sesión.",
+    "validation_failed": "Revisa los datos del formulario.",
+    "claim_window_closed": "La ventana para reclamar ya cerró.",
+    "review_not_allowed": "No puedes reseñar esta reserva.",
+    "invalid_rating": "La calificación debe ser de 1 a 5.",
+    "allergy_details_invalid": "Revisa las alergias: indica la gravedad y, si elegiste «otro», descríbelo en el texto.",
+    "allergies_not_confirmed": "Esta solicitud tiene alergias: confirma que puedes atenderlas antes de aceptar.",
+    "check_in_out_of_order": "Ese paso no corresponde todavía: marca «Voy en camino», «Inicié» y «Terminé» en orden.",
+    "check_in_window_closed": "Ese paso solo se puede marcar cerca de la hora del evento.",
+    "payout_not_due": "Esta reserva todavía no se puede liquidar (faltan 48 horas, hay una reclamación abierta o ya se liquidó).",
+    "payout_on_hold": "El pago a este aliado está retenido (cambio reciente de CLABE o un contracargo abierto). Espera a que termine la retención.",
+    "payout_blocked": "Los pagos a este aliado están bloqueados hasta revisión (demasiados cambios de CLABE o CLABE en la lista de bloqueo).",
+    "clabe_blocked": "Esta CLABE no se puede registrar. Escríbenos para revisarlo.",
+    "claim_response_closed": "El plazo para responder esta reclamación ya cerró o ya se respondió.",
+    "claim_resolution_invalid": "La resolución no es válida: revisa el tipo de resultado y los montos (no pueden exceder lo pagado ni el pago del aliado).",
+    "upload_invalid": "El archivo no es válido: usa PDF, JPG, PNG o WebP de máximo 8 MB.",
+    "upload_failed": "No pudimos guardar el archivo. Inténtalo de nuevo.",
+    "publish_blocked": "Tu perfil aún no se puede publicar: completa los pendientes de la lista.",
+    "availability_invalid": "El horario no es válido: revisa días, horas y que no se empalmen."
+  },
+  "consent": {
+    "text": "Usamos cookies de analítica y publicidad para mejorar el sitio. Tú decides: por omisión no se activan.",
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "privacy": "Aviso de Privacidad"
+  },
+  "apply": {
+    "title": "Quiero ser aliado",
+    "intro": "Chefs, mixólogos y sommeliers con al menos {years} años de experiencia. Revisamos tus datos y documentos antes de aprobarte; después completas tu perfil y publicas tus paquetes.",
+    "loginRequired": "Para enviar tu solicitud necesitas una cuenta.",
+    "type": "¿Qué ofreces?",
+    "name": "Nombre profesional",
+    "nameHint": "Así aparecerá en tu perfil.",
+    "experience": "Años de experiencia",
+    "languages": "Idiomas (separados por comas)",
+    "transport": "Transporte",
+    "certifications": "Certificaciones",
+    "curp": "CURP",
+    "rfc": "RFC",
+    "documentsTitle": "Documentos",
+    "documentsHint": "PDF, JPG, PNG o WebP de máximo 8 MB. Solo el equipo de ChefConnectMX los ve.",
+    "documents": {
+      "ine": "INE (identificación oficial)",
+      "proof_of_address": "Comprobante de domicilio",
+      "cv": "CV",
+      "professional_photo": "Fotografía profesional (imagen)",
+      "tax_certificate": "Constancia de situación fiscal (RFC)"
+    },
+    "submit": "Enviar solicitud",
+    "resubmit": "Corregir y volver a enviar",
+    "submitted": "Solicitud enviada. Te avisaremos por correo cuando la revisemos.",
+    "pending": "Tu solicitud está en revisión. Te avisaremos por correo.",
+    "approved": "¡Ya eres aliado! Completa tu perfil para empezar a recibir solicitudes.",
+    "rejectedTitle": "Tu solicitud no fue aprobada",
+    "reason": "Motivo: {note}",
+    "goToPanel": "Ir a mi panel",
+    "label": "Solicitud de alta",
+    "learnMore": "Conoce beneficios y requisitos"
+  },
+  "studio": {
+    "common": {
+      "save": "Guardar",
+      "saved": "Cambios guardados.",
+      "es": "Español",
+      "en": "English",
+      "retranslate": "Volver a traducir al otro idioma",
+      "translateHint": "Escribe en tu idioma: si dejas vacío el otro, se traduce automáticamente y puedes corregirlo.",
+      "unpublished": "Hiciste un cambio que deja tu perfil incompleto, así que se despublicó. Revisa la lista de verificación.",
+      "back": "Volver",
+      "delete": "Eliminar"
+    },
+    "profile": {
+      "title": "Mi perfil",
+      "checklistTitle": "Para publicar tu perfil",
+      "ready": "Todo listo: puedes publicar tu perfil.",
+      "published": "Tu perfil está publicado y visible en el catálogo.",
+      "notPublished": "Tu perfil todavía no es visible en el catálogo.",
+      "hiddenByTeam": "El equipo ocultó tu perfil. Escríbenos a ayuda@chefconnectmx.com.",
+      "publish": "Publicar perfil",
+      "unpublish": "Despublicar",
+      "publishedOk": "Perfil publicado.",
+      "unpublishedOk": "Perfil despublicado.",
+      "viewPublic": "Ver mi perfil público",
+      "headline": "Especialidad (una línea)",
+      "bio": "Biografía (80 a 120 palabras)",
+      "bioWords": "{count} palabras",
+      "languages": "Idiomas (separados por comas)",
+      "transport": "Transporte",
+      "certifications": "Certificaciones",
+      "specialConditions": "Condiciones especiales",
+      "maxEvents": "Máximo de eventos por semana",
+      "zones": "Zonas que atiendes",
+      "cuisines": "Estilos",
+      "payoutTitle": "Cuenta para tus pagos",
+      "payoutHint": "CLABE de 18 dígitos. Te transferimos el total menos la comisión del 18 %, dentro de las 48 horas posteriores al servicio.",
+      "clabe": "CLABE",
+      "clabeCurrent": "Cuenta registrada: ••••{last}",
+      "payoutSaved": "Cuenta guardada."
+    },
+    "issues": {
+      "bio_too_short": "Escribe una biografía de al menos 80 palabras.",
+      "bio_too_long": "La biografía no debe pasar de 120 palabras.",
+      "missing_gallery_photos": "Sube al menos 3 fotos a tu galería.",
+      "package_count_out_of_range": "Publica entre 3 y 4 paquetes.",
+      "no_zones": "Elige al menos una zona.",
+      "no_payout_account": "Registra tu CLABE.",
+      "no_availability": "Define tu horario semanal.",
+      "invalidPackages": "Hay paquetes mal armados (revisa tiempos, platillos y precios)."
+    },
+    "dishes": {
+      "title": "Mis platillos y bebidas",
+      "empty": "Aún no tienes platillos. Crea los que usarás en tus paquetes.",
+      "new": "Nuevo platillo",
+      "edit": "Editar",
+      "name": "Nombre",
+      "description": "Descripción",
+      "category": "Categoría",
+      "categories": {
+        "starter": "Entrada",
+        "main": "Plato fuerte",
+        "dessert": "Postre",
+        "drink": "Bebida",
+        "wine": "Vino"
+      },
+      "archive": "Archivar",
+      "archived": "Platillo archivado."
+    },
+    "packages": {
+      "title": "Mis paquetes",
+      "intro": "Publica de 3 a 4 paquetes con precio fijo por persona. Puedes tener escalones según el número de invitados.",
+      "count": "{count} de 4 paquetes",
+      "empty": "Aún no tienes paquetes.",
+      "new": "Nuevo paquete",
+      "edit": "Editar",
+      "archive": "Archivar",
+      "archived": "Paquete archivado.",
+      "name": "Nombre del paquete",
+      "description": "Descripción",
+      "pairing": "Maridaje (opcional)",
+      "equipment": "Equipo incluido",
+      "inclusionsTitle": "Qué incluye y qué no",
+      "inclusionsHint": "Marca lo que va incluido en el precio por persona. Lo que no marques aparece como «No incluye» en tu perfil y en el resumen de la reserva.",
+      "inclusionsNote": "Nota sobre lo que incluye (opcional)",
+      "inclusionsNoteHint": "Por ejemplo: «Vajilla para 8; para más invitados, la de la casa».",
+      "duration": "Duración (minutos)",
+      "minGuests": "Mínimo de comensales",
+      "maxGuests": "Máximo de comensales",
+      "coursesTitle": "Tiempos del menú",
+      "addCourse": "Agregar tiempo",
+      "courseName": "Nombre del tiempo (p. ej. Entrada)",
+      "mode": "Modo",
+      "allIncluded": "Todo incluido",
+      "chooseN": "El comensal elige N",
+      "chooseCount": "N",
+      "dishesOf": "Platillos de este tiempo",
+      "noDishes": "Primero crea platillos en la sección Platillos.",
+      "tiersTitle": "Precio por persona",
+      "tiersHint": "Los escalones deben cubrir todo el rango de comensales, sin huecos ni traslapes.",
+      "addTier": "Agregar escalón",
+      "from": "Desde (invitados)",
+      "to": "Hasta (invitados)",
+      "price": "Pesos por persona",
+      "remove": "Quitar",
+      "suggested": "Referencia de ChefConnectMX: {min} a {max} por persona (solo orientativo).",
+      "bookedNote": "Este paquete ya tiene reservas: al guardar se crea una versión nueva y las reservas anteriores conservan lo contratado.",
+      "save": "Guardar paquete",
+      "saved": "Paquete guardado."
+    },
+    "availability": {
+      "title": "Disponibilidad",
+      "intro": "Marca los días y horarios en que trabajas (hora de México). Una fecha apartada o una reserva confirmada bloquea ese horario.",
+      "weekdays": {
+        "1": "Lunes",
+        "2": "Martes",
+        "3": "Miércoles",
+        "4": "Jueves",
+        "5": "Viernes",
+        "6": "Sábado",
+        "7": "Domingo"
+      },
+      "start": "Desde",
+      "end": "Hasta",
+      "addWindow": "Agregar horario",
+      "remove": "Quitar",
+      "blocked": "Fechas bloqueadas",
+      "blockedHint": "Una por línea, formato AAAA-MM-DD (p. ej. 2027-12-25).",
+      "save": "Guardar disponibilidad",
+      "saved": "Disponibilidad guardada."
+    },
+    "photos": {
+      "title": "Fotos",
+      "avatar": "Foto de perfil",
+      "gallery": "Galería",
+      "galleryHint": "Mínimo 3 fotos para publicar, máximo 12. JPG, PNG o WebP de hasta 8 MB.",
+      "upload": "Subir",
+      "remove": "Quitar",
+      "empty": "Aún no hay fotos.",
+      "uploaded": "Foto guardada.",
+      "removed": "Foto eliminada."
+    }
+  },
+  "admin": {
+    "title": "Administración",
+    "done": "Acción realizada.",
+    "overview": {
+      "pendingApplications": "Solicitudes de aliados por revisar",
+      "pendingRefunds": "Reembolsos por ejecutar",
+      "openClaims": "Reclamaciones abiertas",
+      "anomalies": "Pagos con anomalías",
+      "duePayouts": "Reservas por liquidar",
+      "open": "Abrir"
+    },
+    "allies": {
+      "applications": "Solicitudes por revisar",
+      "noApplications": "No hay solicitudes pendientes.",
+      "applicant": "Solicitante",
+      "experience": "{years, plural, one {# año} other {# años}} de experiencia",
+      "documents": "Documentos",
+      "approve": "Aprobar",
+      "reject": "Rechazar",
+      "rejectNote": "Motivo del rechazo (se le comunica al aliado)",
+      "directory": "Aliados",
+      "hide": "Ocultar",
+      "show": "Mostrar",
+      "warn": "Aviso por contratación fuera de la plataforma",
+      "warnReason": "Qué ocurrió",
+      "warnSubmit": "Registrar aviso",
+      "warnings": "{count, plural, =0 {Sin avisos} one {# aviso} other {# avisos}}",
+      "published": "Publicado",
+      "unpublished": "Sin publicar",
+      "status": {
+        "pending": "Pendiente",
+        "approved": "Aprobado",
+        "rejected": "Rechazado",
+        "hidden": "Oculto",
+        "removed": "Dado de baja"
+      },
+      "docs": {
+        "ine": "INE",
+        "proof_of_address": "Comprobante de domicilio",
+        "cv": "CV",
+        "professional_photo": "Foto profesional",
+        "tax_certificate": "Constancia fiscal"
+      }
+    },
+    "bookings": {
+      "title": "Reservas recientes",
+      "filter": "Estado",
+      "all": "Todos",
+      "empty": "No hay reservas.",
+      "cancelAs": "Cancelar en nombre de",
+      "diner": "el comensal",
+      "ally": "el aliado",
+      "cancel": "Cancelar",
+      "forceMajeure": "Conceder fuerza mayor"
+    },
+    "money": {
+      "refunds": "Reembolsos pendientes",
+      "noRefunds": "No hay reembolsos pendientes.",
+      "execute": "Ejecutar en Mercado Pago",
+      "charge": "Cargo al aliado: {amount}",
+      "anomalies": "Pagos con anomalías",
+      "noAnomalies": "No hay pagos con anomalías.",
+      "anomaly": {
+        "reference_mismatch": "La referencia no coincide",
+        "amount_mismatch": "Monto distinto al total",
+        "booking_not_payable": "Reserva vencida o cancelada",
+        "duplicate_payment": "Pago duplicado"
+      },
+      "paid": "Pagado: {amount}",
+      "expected": "Total de la reserva: {amount}",
+      "refundAll": "Crear reembolso total",
+      "reason": "Motivo"
+    },
+    "claims": {
+      "open": "Reclamaciones abiertas",
+      "resolved": "Resueltas",
+      "none": "No hay reclamaciones.",
+      "by": "Abierta por {name} · aliado: {ally}",
+      "resolution": "Resolución",
+      "resolve": "Resolver",
+      "types": {
+        "noncompliance": "Incumplimiento",
+        "health": "Salud",
+        "damage": "Daños"
+      },
+      "refundHint": "Si corresponde devolver dinero, créalo desde Reembolsos y pagos con el folio."
+    },
+    "payouts": {
+      "due": "Por liquidar (48 horas cumplidas, sin reclamaciones)",
+      "none": "No hay liquidaciones pendientes.",
+      "gross": "Bruto: {amount}",
+      "charges": "Cargos pendientes: {amount}",
+      "clabe": "CLABE: {clabe}",
+      "missingClabe": "El aliado aún no registra su CLABE",
+      "register": "Registrar transferencia",
+      "reference": "Referencia de la transferencia",
+      "csvDue": "Descargar pendientes (CSV)",
+      "csvPaid": "Descargar pagos registrados (CSV)",
+      "history": "Pagos registrados",
+      "registered": "Liquidación registrada: {amount}."
+    },
+    "reviews": {
+      "title": "Reseñas",
+      "hide": "Ocultar",
+      "show": "Mostrar",
+      "hidden": "Oculta",
+      "empty": "No hay reseñas."
+    }
+  },
+  "landing": {
+    "zoneTitle": "Chef privado, mixólogo y sommelier en {zone}",
+    "zoneIntro": "Reserva experiencias gastronómicas privadas en {zone}: aliados verificados que llevan ingredientes, equipo y talento a tu casa o villa, con precio fijo por persona.",
+    "zoneAllies": "Aliados que atienden {zone}",
+    "otherZones": "Otras zonas",
+    "occasionsTitle": "Ocasiones",
+    "occasionAllies": "Aliados para esta ocasión",
+    "cta": "Ver todos los aliados",
+    "occasions": {
+      "christmas": {
+        "title": "Cena de Navidad con chef privado",
+        "intro": "Celebra la Nochebuena frente al mar: un menú de temporada, servido en tu villa, sin que nadie tenga que cocinar ni lavar."
+      },
+      "new-year": {
+        "title": "Cena de Año Nuevo con chef privado",
+        "intro": "Despide el año con una cena de varios tiempos, coctelería de autor y maridaje de vinos, preparada en tu casa o villa."
+      },
+      "birthday": {
+        "title": "Cumpleaños con chef, mixólogo o sommelier",
+        "intro": "Una celebración a la medida: menú degustación, barra de cocteles o una cata de vinos para festejar con tus invitados."
+      },
+      "romantic-dinner": {
+        "title": "Cena romántica privada",
+        "intro": "Una mesa para dos con un chef que cocina para ustedes, con la vista y la privacidad que solo da tu villa."
+      },
+      "bachelorette": {
+        "title": "Despedida de soltera o soltero con experiencia gastronómica",
+        "intro": "Tacos de autor, barra de cocteles y talleres de mixología para una despedida que no se olvida."
+      },
+      "small-wedding": {
+        "title": "Bodas pequeñas y celebraciones íntimas",
+        "intro": "Menús para grupos de hasta 20 invitados, con maridaje y barra de cocteles, para una celebración íntima frente al mar."
+      }
+    },
+    "zoneLabel": "Zona",
+    "occasionLabel": "Ocasión",
+    "zoneEmpty": "Aún no hay aliados publicados en {zone}. Mira el catálogo completo o escríbenos.",
+    "ctaTitle": "Encuentra a tu aliado",
+    "ctaText": "Compara paquetes con precio fijo por persona y envía tu solicitud sin pagar nada.",
+    "faqTitle": "Antes de reservar",
+    "otherOccasions": "Otras ocasiones"
+  },
+  "site": {
+    "header": {
+      "home": "ChefConnectMX, ir al inicio"
+    },
+    "menu": {
+      "title": "Menú principal",
+      "close": "Cerrar",
+      "contact": "Contacto",
+      "account": "Tu cuenta"
+    },
+    "links": {
+      "chefs": "Chefs",
+      "mixologists": "Mixólogos",
+      "sommeliers": "Sommeliers",
+      "allAllies": "Todos los aliados",
+      "zones": "Zonas",
+      "occasions": "Ocasiones",
+      "howItWorks": "Cómo funciona",
+      "guarantee": "Garantía ChefConnect",
+      "verification": "Qué verificamos",
+      "becomeAlly": "Quiero ser aliado",
+      "faq": "Preguntas frecuentes"
+    },
+    "footer": {
+      "kicker": "Tu mesa te espera",
+      "title": "Alta cocina, coctelería de autor y buen vino, en tu casa o villa",
+      "cta": "Ver aliados",
+      "ctaAlly": "Quiero ser aliado",
+      "company": "ChefConnectMX",
+      "plan": {
+        "title": "Planea tu experiencia",
+        "zone": "Zona",
+        "anyZone": "Cualquier zona",
+        "guests": "Invitados",
+        "submit": "Buscar aliados"
+      },
+      "drift": "Chef · Mixólogo · Sommelier ·"
+    }
+  },
+  "photos": {
+    "handsPlating": "Manos de un chef que emplatan con pinzas sobre una tabla de madera",
+    "plating": "Un chef termina un plato de higos y pan tostado",
+    "pastry": "Una repostera decora con manga pastelera en una cocina profesional",
+    "chefAndMixologist": "Un chef emplata y un mixólogo sirve un coctel, con el logotipo de ChefConnectMX al centro",
+    "vallartaMalecon": "Palmeras y los arcos del malecón de Puerto Vallarta a contraluz al atardecer",
+    "sayulitaPalms": "Palmeras a contraluz con el sol bajo en Sayulita",
+    "nuevoVallartaMarina": "Yates en la marina de Nuevo Vallarta al atardecer, con la sierra al fondo",
+    "puntaMitaBeach": "Sol dorado sobre la playa de Punta Mita",
+    "sayulitaDusk": "Playa de la Riviera Nayarit al crepúsculo, con palmeras y la punta al fondo",
+    "banderasBayPalms": "Palmeras en un malecón frente a la Bahía de Banderas, con la sierra al fondo",
+    "christmasTable": "Mesa navideña con una vela roja, copas talladas y follaje",
+    "newYearChampagne": "Champán que se sirve en copas, con luz ámbar",
+    "birthdayCake": "Pastel de chocolate con velas encendidas sobre un fondo oscuro",
+    "romanticSeaside": "Mesa para dos frente al mar al atardecer, con un farol y dos copas",
+    "toastCocktails": "Manos que brindan con cocteles",
+    "beachWeddingTable": "Mesa de boda montada en la arena frente al mar, con un farol",
+    "craftChef": "Un cocinero flamea una sartén en la estufa",
+    "craftMixologist": "Manos que mezclan un coctel rojo con cuchara de bar",
+    "craftSommelier": "Una mano gira una copa de vino tinto durante una cata",
+    "seafoodPlating": "Manos de un chef que emplatan mariscos",
+    "longTable": "Mesa larga puesta con flores y velas en penumbra",
+    "archSunset": "Un arco de piedra enmarca el mar al atardecer, con flores sobre la mesa",
+    "candlelitGlasses": "Copas y cubiertos a la luz de las velas",
+    "herbsChopping": "Manos que pican hierbas frescas junto a cítricos e ingredientes",
+    "homeDinnerTable": "Mesa de cena en casa con flores y velas encendidas",
+    "setTable": "Mesa puesta con velas altas, flores y cítricos",
+    "knifeHerbs": "Un cuchillo pica hierbas sobre una tabla de madera",
+    "kitchenFire": "Cocina en penumbra con fuego en la estufa",
+    "cocktailSpotlight": "Un coctel con hierbas bajo un haz de luz sobre la barra",
+    "terraceCandle": "Mesa con una vela encendida en una terraza al anochecer",
+    "allyPortrait": "Retrato de {name}"
+  },
+  "sections": {
+    "card": {
+      "from": "Desde <strong>{price} MXN</strong> por persona",
+      "estimate": "Total para {guests, plural, one {# invitado} other {# invitados}}: <strong>{price} MXN</strong>",
+      "estimateFrom": "Total para {guests, plural, one {# invitado} other {# invitados}}: desde <strong>{price} MXN</strong>",
+      "noPrice": "Precio por definir",
+      "rating": "{average} · {count, plural, one {# reseña} other {# reseñas}}",
+      "new": "Aliado nuevo",
+      "verified": "Verificado",
+      "zonesMore": "{zone} y {count} más"
+    },
+    "gallery": {
+      "prev": "Foto anterior",
+      "next": "Foto siguiente",
+      "counter": "Foto {current} de {total}"
+    },
+    "reviews": {
+      "stars": "{count} de 5 estrellas"
+    }
+  },
+  "pages": {
+    "howItWorks": {
+      "metaTitle": "Cómo funciona",
+      "metaDescription": "Elige a tu aliado, envía tu solicitud sin pagar y paga con Mercado Pago solo cuando acepta. Así reservas un chef, mixólogo o sommelier en Bahía de Banderas.",
+      "label": "Cómo funciona",
+      "title": "Del primer clic a la sobremesa, en cinco pasos",
+      "intro": "Reservar a un chef, mixólogo o sommelier es claro: precio fijo por persona, plazos visibles y pago seguro.",
+      "stepsLabel": "Paso a paso",
+      "stepsTitle": "Así reservas tu experiencia",
+      "steps": {
+        "choose": {
+          "title": "Elige a tu aliado",
+          "text": "Filtra por oficio, zona, fecha, invitados y presupuesto. Cada perfil muestra su ficha, sus paquetes con precio por persona, su galería y reseñas reales."
+        },
+        "request": {
+          "title": "Envía tu solicitud",
+          "text": "Escoge el paquete, los platillos de cada tiempo, la fecha, la dirección y tus restricciones. No pagas nada todavía: el aliado tiene {hours} horas para aceptar ({urgentHours} si tu evento es en menos de {threshold} horas)."
+        },
+        "pay": {
+          "title": "Paga y confirma",
+          "text": "Cuando el aliado acepta, recibes el enlace de pago de Mercado Pago. Pagas dentro del mismo plazo y tu fecha queda confirmada."
+        },
+        "coordinate": {
+          "title": "Coordina los detalles",
+          "text": "Con la reserva confirmada, nuestro equipo crea un grupo de WhatsApp contigo y con tu aliado para afinar horarios, accesos y detalles."
+        },
+        "enjoy": {
+          "title": "Disfruta y califica",
+          "text": "Tu aliado llega con ingredientes y equipo, cocina y sirve. Después puedes dejar tu reseña y, si algo no salió como debía, reportarlo desde tu reserva."
+        }
+      },
+      "closing": "Cuando la propuesta te encante, confirma y déjalo en nuestras manos. Relájate y disfruta una velada excepcional.",
+      "before": {
+        "label": "Antes de reservar",
+        "title": "Lo que conviene saber",
+        "lead": {
+          "title": "{hours} horas de anticipación",
+          "text": "Es el mínimo para que el aliado compre y prepare tu menú."
+        },
+        "zones": {
+          "title": "Dentro de sus zonas",
+          "text": "Cada aliado atiende ciertas zonas de Bahía de Banderas y Puerto Vallarta; fuera de ellas, el traslado se acuerda con él."
+        },
+        "price": {
+          "title": "Precio fijo por persona",
+          "text": "El total es el precio por persona del paquete por el número de invitados; con escalones, el precio cambia según cuántos sean."
+        },
+        "diet": {
+          "title": "Alergias y dietas",
+          "text": "Las anotas en tu solicitud. Los datos de salud solo se comparten con el aliado si das tu consentimiento expreso."
+        }
+      },
+      "ctaTitle": "Encuentra a tu aliado",
+      "ctaSecondary": "Garantía ChefConnect"
+    },
+    "guarantee": {
+      "metaTitle": "Garantía ChefConnect",
+      "metaDescription": "No pagas hasta que el aliado acepta, plazos claros, pago retenido hasta después del servicio, cancelación por tramos y reembolso o sustituto si el aliado cancela.",
+      "label": "Garantía ChefConnect",
+      "title": "Tu reserva, protegida de principio a fin",
+      "intro": "Reglas claras antes, durante y después de tu experiencia. Esto es lo que garantizamos en cada reserva hecha en ChefConnectMX.",
+      "pillarsLabel": "Lo que garantizamos",
+      "pillarsTitle": "Cuatro compromisos en cada reserva",
+      "pillars": {
+        "noCharge": {
+          "title": "Sin cargo hasta que el aliado acepta",
+          "text": "Enviar una solicitud no cuesta nada. Si el aliado la rechaza o no responde a tiempo, no se te cobra y te mostramos otros aliados disponibles para tu zona y fecha."
+        },
+        "deadlines": {
+          "title": "Plazos claros",
+          "text": "El aliado tiene {hours} horas para aceptar y tú el mismo plazo para pagar. Si tu evento es en menos de {threshold} horas, ambos plazos son de {urgentHours} horas."
+        },
+        "held": {
+          "title": "Pago protegido",
+          "text": "Pagas con Mercado Pago. El pago al aliado se libera {payoutHours} horas después de terminar el servicio y solo si no hay una reclamación abierta."
+        },
+        "replacement": {
+          "title": "Si el aliado cancela",
+          "text": "Te devolvemos el 100 % de lo que pagaste o, si lo prefieres, te ayudamos a reservar con otro aliado disponible."
+        }
+      },
+      "cancellation": {
+        "label": "Cancelación",
+        "title": "Si necesitas cancelar",
+        "intro": "El reembolso depende de cuánto falte para tu evento en el momento en que cancelas.",
+        "when": "Cuándo cancelas",
+        "refund": "Reembolso",
+        "full": {
+          "when": "Más de {days} días antes",
+          "what": "Total"
+        },
+        "partial": {
+          "when": "Más de {from} y hasta {to} días antes",
+          "what": "{percent} %"
+        },
+        "none": {
+          "when": "{days} días antes o menos",
+          "what": "Sin reembolso"
+        },
+        "gatewayNote": "Del reembolso se descuenta la comisión que cobra la pasarela de pago. Una reserva aceptada a {days} días o menos del evento no es reembolsable.",
+        "refundTiming": "Los reembolsos se hacen por Mercado Pago al mismo medio con el que pagaste y tardan de {min} a {max} días hábiles en verse en tu tarjeta o cuenta, según tu banco.",
+        "forceMajeureTitle": "Fuerza mayor",
+        "forceMajeure": "Si nuestro equipo determina que hubo una causa de fuerza mayor, puedes reprogramar sin costo dentro de los {months} meses siguientes."
+      },
+      "claims": {
+        "label": "Reclamaciones",
+        "title": "Si algo sale mal",
+        "noncompliance": {
+          "title": "Incumplimiento del servicio",
+          "text": "Repórtalo desde tu reserva a más tardar {hours, plural, one {# hora} other {# horas}} después de terminar el servicio."
+        },
+        "health": {
+          "title": "Salud o daños",
+          "text": "Una afectación a la salud se reporta dentro de las {health} horas posteriores al servicio; los daños, dentro de las {damage} horas."
+        },
+        "paused": {
+          "title": "Pago en pausa",
+          "text": "Mientras nuestro equipo revisa tu reclamación, el pago al aliado queda retenido."
+        }
+      },
+      "ctaTitle": "Reserva con tranquilidad",
+      "ctaSecondary": "Preguntas frecuentes",
+      "summary": {
+        "label": "Garantía ChefConnect",
+        "title": "Tu pago queda protegido",
+        "held": {
+          "title": "Pago retenido hasta el servicio",
+          "text": "Mercado Pago guarda tu pago; el aliado lo recibe {hours} horas después de terminar el servicio y solo si no hay una reclamación abierta."
+        },
+        "allyCancels": {
+          "title": "Si el aliado cancela",
+          "text": "Te devolvemos el 100 % de lo que pagaste o te ayudamos a reservar con otro aliado disponible."
+        },
+        "claims": {
+          "title": "Si algo sale mal",
+          "text": "Repórtalo desde tu reserva: un incumplimiento, hasta {noncompliance, plural, one {# hora} other {# horas}} después del servicio; un tema de salud, hasta {health} horas; un daño, hasta {damage} horas."
+        },
+        "refund": {
+          "title": "Plazo de un reembolso",
+          "text": "De {min} a {max} días hábiles en verse en tu tarjeta o cuenta, según tu banco."
+        },
+        "more": "Ver la Garantía ChefConnect"
+      }
+    },
+    "verification": {
+      "metaTitle": "Qué verificamos",
+      "metaDescription": "Antes de publicarse, cada aliado entrega identificación, comprobante de domicilio, CURP, RFC, constancia fiscal y CV, y acredita al menos {years} años de experiencia.",
+      "label": "Aliado verificado",
+      "title": "Qué revisamos antes de que un aliado llegue a tu mesa",
+      "intro": "La insignia «Aliado verificado» significa que nuestro equipo revisó estos datos y documentos y aprobó la solicitud. Te contamos exactamente qué incluye y qué no.",
+      "checksLabel": "La revisión",
+      "checksTitle": "Seis puntos antes de publicar un perfil",
+      "checksIntro": "Cada perfil muestra los puntos que revisamos con documentos en mano y la fecha en que aprobamos la solicitud. Nunca publicamos los datos en sí.",
+      "checks": {
+        "identity": {
+          "title": "Identidad",
+          "text": "Identificación oficial (INE) y una fotografía profesional."
+        },
+        "address": {
+          "title": "Domicilio",
+          "text": "Comprobante de domicilio."
+        },
+        "tax": {
+          "title": "CURP y RFC",
+          "text": "Validamos que la CURP y el RFC tengan un formato correcto y pedimos la constancia de situación fiscal."
+        },
+        "experience": {
+          "title": "Experiencia",
+          "text": "Al menos {years} años de experiencia, respaldados por su CV."
+        },
+        "payout": {
+          "title": "Cuenta para pagos",
+          "text": "Una CLABE de 18 dígitos con dígito verificador válido, a la que se le transfiere después de cada servicio."
+        },
+        "profile": {
+          "title": "Perfil completo",
+          "text": "Para publicarse necesita una biografía de {min} a {max} palabras, al menos {photos} fotos, de {pmin} a {pmax} paquetes con precio por persona, sus zonas y su horario."
+        }
+      },
+      "conductTitle": "Reglas que todos aceptan",
+      "conduct": "Contratar por fuera de la plataforma no está permitido: la primera falta es un aviso y al acumular {count} faltas el aliado es dado de baja.",
+      "notCoveredTitle": "Lo que esta verificación no es",
+      "notCovered": "No es un seguro ni una certificación sanitaria, y no incluye revisión de antecedentes. Si tu evento requiere algo de esto, pregúntalo al aliado antes de reservar.",
+      "ctaTitle": "Explora aliados verificados",
+      "ctaSecondary": "Quiero ser aliado",
+      "rulesLabel": "Reglas",
+      "rulesTitle": "Reglas claras, límites honestos"
+    },
+    "becomeAlly": {
+      "metaTitle": "Quiero ser aliado",
+      "metaDescription": "Chefs, mixólogos y sommeliers con al menos {years} años de experiencia: publica tus paquetes, fija tus precios y recibe solicitudes en Bahía de Banderas y Puerto Vallarta.",
+      "label": "Para chefs, mixólogos y sommeliers",
+      "title": "Comparte tu talento con quien lo valora",
+      "intro": "Muestra tu pasión y sé parte de una comunidad de chefs, mixólogos y sommeliers. Crea experiencias culinarias y de coctelería únicas, fija tus precios y conecta con clientes que valoran tu oficio.",
+      "primary": "Enviar mi solicitud",
+      "secondary": "Ver requisitos",
+      "benefitsLabel": "Beneficios",
+      "benefitsTitle": "Tú diriges tu negocio. Nosotros te conectamos.",
+      "benefits": {
+        "free": {
+          "title": "Registrarte es gratis",
+          "text": "No pagas por publicar tu perfil: solo una comisión del {percent} % cuando una reserva se paga."
+        },
+        "style": {
+          "title": "Tu estilo, tus reglas",
+          "text": "Tú decides el estilo de tu experiencia y el alcance de tus servicios."
+        },
+        "prices": {
+          "title": "Fija tus precios",
+          "text": "Publica de {min} a {max} paquetes con precio por persona y escalones según el número de invitados."
+        },
+        "promo": {
+          "title": "Promoción gratuita",
+          "text": "Disfruta de promoción gratuita en el sitio, en español y en inglés."
+        },
+        "reviews": {
+          "title": "Recibe reseñas",
+          "text": "Los comensales califican tu servicio y esas reseñas reales construyen tu reputación."
+        },
+        "photos": {
+          "title": "Publica tus fotos",
+          "text": "Una galería con tus platillos, tu barra o tus catas, para que te elijan por lo que haces."
+        }
+      },
+      "requirementsLabel": "Requisitos",
+      "requirementsTitle": "Lo que necesitas para postularte",
+      "requirementsText": "Solo el equipo de ChefConnectMX ve tus documentos. Los revisamos antes de aprobar tu solicitud.",
+      "requirements": {
+        "experience": "Al menos {years} años de experiencia (académica y profesional), detallada en tu CV",
+        "ine": "INE (identificación oficial)",
+        "address": "Comprobante de domicilio",
+        "ids": "CURP y RFC, con tu constancia de situación fiscal",
+        "photo": "Una fotografía profesional",
+        "clabe": "Una cuenta CLABE para recibir tus pagos"
+      },
+      "processLabel": "Proceso",
+      "processTitle": "De tu solicitud a tu primera reserva",
+      "process": {
+        "apply": {
+          "title": "Envía tu solicitud",
+          "text": "Crea tu cuenta y sube tus datos y documentos."
+        },
+        "review": {
+          "title": "Revisamos tu perfil",
+          "text": "Verificamos tu identidad, documentos y experiencia, y te avisamos por correo."
+        },
+        "profile": {
+          "title": "Completa tu perfil",
+          "text": "Biografía, fotos, paquetes con precio por persona, zonas que atiendes y tu horario."
+        },
+        "requests": {
+          "title": "Recibe solicitudes",
+          "text": "Te llegan con fecha, invitados, menú elegido y restricciones. Tienes {hours} horas para aceptar o rechazar."
+        },
+        "payout": {
+          "title": "Cobra tu servicio",
+          "text": "Te transferimos el total menos la comisión del {percent} % a tu CLABE, {payoutHours} horas después del servicio si no hay reclamaciones."
+        }
+      },
+      "faqTitle": "Preguntas de aliados",
+      "ctaTitle": "¿Listo para recibir tus primeras solicitudes?",
+      "ctaNote": "Registrarte es gratis. Revisamos cada solicitud antes de aprobarla."
+    },
+    "faq": {
+      "metaTitle": "Preguntas frecuentes",
+      "metaDescription": "Cómo se paga, qué incluye el precio, cancelaciones, alergias, zonas y cómo ser aliado en ChefConnectMX.",
+      "label": "Ayuda",
+      "title": "Preguntas frecuentes",
+      "intro": "Respuestas claras para comensales y para aliados. Si no encuentras la tuya, escríbenos.",
+      "dinerLabel": "Comensales",
+      "diner": "Para comensales",
+      "allyLabel": "Aliados",
+      "ally": "Para aliados",
+      "jump": "Ir a",
+      "contactTitle": "¿Aún tienes dudas?",
+      "contactText": "Escríbenos a {email} y te respondemos.",
+      "contactCta": "Escríbenos"
+    }
+  },
+  "faq": {
+    "diner": {
+      "payment": {
+        "q": "¿Cuándo pago mi reserva?",
+        "a": "Solo cuando el aliado acepta tu solicitud. Entonces recibes el enlace de Mercado Pago y tienes {hours} horas para pagar ({urgentHours} si el evento es en menos de {threshold} horas). Al pagar, tu fecha queda confirmada."
+      },
+      "included": {
+        "q": "¿Qué incluye el precio?",
+        "a": "El precio es fijo por persona e incluye los tiempos y platillos del paquete, los ingredientes, el equipo y el traslado dentro de las zonas del aliado. Lo que no aparece en el paquete no está incluido."
+      },
+      "lead": {
+        "q": "¿Con cuánta anticipación debo reservar?",
+        "a": "Con al menos {hours} horas. Así el aliado tiene tiempo de comprar y preparar tu menú."
+      },
+      "cancel": {
+        "q": "¿Puedo cancelar?",
+        "a": "Sí, desde tu reserva. Con más de {full} días de anticipación el reembolso es total; con más de {partial} y hasta {full} días, del {percent} %; con {partial} días o menos no hay reembolso. Del reembolso se descuenta la comisión de la pasarela de pago."
+      },
+      "allyCancels": {
+        "q": "¿Qué pasa si el aliado no acepta o cancela?",
+        "a": "Si no acepta o no responde a tiempo, no se te cobra nada y te mostramos otros aliados disponibles para tu zona y fecha. Si cancela una reserva pagada, te devolvemos el 100 % o te ayudamos a reservar con otro aliado."
+      },
+      "allergies": {
+        "q": "¿Cómo manejan alergias y dietas?",
+        "a": "Anótalas en tu solicitud. Si son por motivos de salud, solo se comparten con el aliado si das tu consentimiento expreso, y únicamente para preparar tu servicio."
+      },
+      "outOfZone": {
+        "q": "¿Me pueden atender fuera de las zonas del aliado?",
+        "a": "Fuera de sus zonas, el aliado puede atenderte con un cargo extra por traslado que se acuerda directamente con él."
+      },
+      "problem": {
+        "q": "¿Y si algo sale mal el día del evento?",
+        "a": "Repórtalo desde tu reserva: un incumplimiento, a más tardar {noncompliance, plural, one {# hora} other {# horas}} después del servicio; una afectación a la salud, dentro de {health} horas, y los daños, dentro de {damage} horas. Mientras lo revisamos, el pago al aliado queda en pausa."
+      },
+      "invoice": {
+        "q": "¿Puedo pedir factura?",
+        "a": "Sí. Al enviar tu solicitud marca «Necesito factura» y captura tus datos fiscales: RFC, razón social, código postal, régimen y uso de CFDI."
+      },
+      "contact": {
+        "q": "¿Cómo me comunico con el aliado?",
+        "a": "Cuando tu reserva está confirmada, nuestro equipo crea un grupo de WhatsApp contigo y con tu aliado para coordinar los detalles."
+      },
+      "tip": {
+        "q": "¿La propina está incluida?",
+        "a": "No. El total es el precio por persona del paquete por el número de invitados; la propina es opcional."
+      }
+    },
+    "ally": {
+      "requirements": {
+        "q": "¿Qué necesito para ser aliado?",
+        "a": "Al menos {years} años de experiencia y tus documentos: INE, comprobante de domicilio, CV, una fotografía profesional y tu constancia de situación fiscal, además de tu CURP y RFC."
+      },
+      "cost": {
+        "q": "¿Cuánto cuesta?",
+        "a": "Registrarte y publicar tu perfil es gratis. ChefConnectMX cobra una comisión del {percent} % de cada reserva pagada, que se descuenta de tu pago."
+      },
+      "payout": {
+        "q": "¿Cuándo y cómo cobro?",
+        "a": "Por transferencia a tu CLABE, {payoutHours} horas después de terminar el servicio, siempre que no haya una reclamación abierta."
+      },
+      "publish": {
+        "q": "¿Cuándo se publica mi perfil?",
+        "a": "Cuando el equipo aprueba tu solicitud y completas tu perfil: biografía de {min} a {max} palabras, al menos {photos} fotos, de {pmin} a {pmax} paquetes, zonas, CLABE y horario. Si un cambio posterior lo deja incompleto, se despublica hasta que lo completes."
+      },
+      "respond": {
+        "q": "¿Cuánto tiempo tengo para responder una solicitud?",
+        "a": "{hours} horas ({urgentHours} si el evento es en menos de {threshold} horas). Si no respondes, la solicitud vence y el comensal puede elegir a otro aliado."
+      },
+      "prices": {
+        "q": "¿Yo fijo mis precios?",
+        "a": "Sí. Publicas de {pmin} a {pmax} paquetes con precio por persona y puedes poner escalones según el número de invitados."
+      },
+      "cancel": {
+        "q": "¿Qué pasa si cancelo una reserva?",
+        "a": "El comensal recibe el 100 % de su pago y la comisión de la pasarela de pago se descuenta de tus siguientes pagos."
+      },
+      "outside": {
+        "q": "¿Puedo cerrar tratos por fuera de la plataforma?",
+        "a": "No. La primera falta es un aviso y al acumular {count} faltas eres dado de baja de la comunidad."
+      }
+    }
+  }
+}

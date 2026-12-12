@@ -1,0 +1,1292 @@
+{
+  "panel": {
+    "nav": {
+      "overview": "Overview",
+      "queue": "Work queue",
+      "bookings": "Bookings",
+      "allies": "Allies",
+      "money": "Money",
+      "claims": "Claims",
+      "disputes": "Chargebacks",
+      "emails": "Emails",
+      "reviews": "Reviews",
+      "content": "Content",
+      "media": "Media",
+      "seo": "SEO",
+      "users": "Users & roles",
+      "audit": "Audit log",
+      "settings": "Settings",
+      "today": "Today",
+      "requests": "Requests",
+      "calendar": "Calendar",
+      "menu": "Menu",
+      "earnings": "Earnings",
+      "profile": "Profile",
+      "help": "Help"
+    },
+    "navGroups": {
+      "operate": "Operations",
+      "finance": "Money & quality",
+      "site": "Website",
+      "system": "System",
+      "work": "My day",
+      "business": "My business",
+      "account": "My account"
+    },
+    "roles": {
+      "diner": "Diner",
+      "ally": "Ally",
+      "admin": "Administrator",
+      "editor": "Content editor"
+    },
+    "shell": {
+      "skip": "Skip to panel content",
+      "sidebar": "Panel navigation",
+      "mainNav": "Sections",
+      "mobileNav": "Main sections",
+      "collapse": "Collapse menu",
+      "expand": "Expand menu",
+      "openMenu": "Open menu",
+      "more": "More",
+      "search": "Search or jump to…",
+      "viewSite": "View website",
+      "publicProfile": "My public profile",
+      "logout": "Sign out",
+      "account": "My account",
+      "breadcrumb": "Breadcrumb",
+      "pending": "pending",
+      "area": {
+        "admin": "Administration",
+        "ally": "Ally panel"
+      },
+      "areaShort": {
+        "admin": "Admin",
+        "ally": "Ally"
+      },
+      "loading": "Loading…"
+    },
+    "crumbs": {
+      "dishes": "Dishes",
+      "newPackage": "New package",
+      "editPackage": "Edit package",
+      "availability": "Availability",
+      "photos": "Photos",
+      "payouts": "Payouts",
+      "exports": "Exports",
+      "applications": "Ally applications",
+      "blocklist": "Blocklist",
+      "templates": "Templates",
+      "allyPanel": "Ally panel"
+    },
+    "command": {
+      "title": "Command palette",
+      "placeholder": {
+        "admin": "Search a booking ID, ally or user, or type a section…",
+        "ally": "Type a section or an action…"
+      },
+      "empty": "No results.",
+      "searchGroup": "Search",
+      "searchIn": "Search “{query}” in {target}",
+      "targets": {
+        "bookings": "bookings",
+        "allies": "allies",
+        "users": "users",
+        "audit": "the audit log"
+      },
+      "actions": "Quick actions",
+      "hint": "↑ ↓ to move · Enter to open · Esc to close",
+      "quick": {
+        "applications": "Review ally applications",
+        "payouts": "Register payouts",
+        "refunds": "Execute refunds",
+        "exports": "Export data (CSV)",
+        "newPackage": "Create a package",
+        "newDish": "Add a dish",
+        "blockDates": "Block dates",
+        "photos": "Upload photos",
+        "exportEarnings": "Download my statement"
+      }
+    },
+    "flash": {
+      "done": "Done.",
+      "saved": "Changes saved.",
+      "archived": "Archived.",
+      "unpublished": "That change left your profile incomplete, so it was unpublished. Check the checklist in Profile.",
+      "payout": "Payout account saved.",
+      "published": "Profile published: you now appear in the catalog.",
+      "unpublishedOk": "Profile unpublished.",
+      "uploaded": "Photo saved.",
+      "removed": "Photo removed.",
+      "accepted": "Request accepted. The diner received the payment link.",
+      "rejected": "Request declined. We suggested other allies to the diner.",
+      "role": "Role updated and recorded in the audit log.",
+      "registered": "Payout registered: {amount}."
+    },
+    "countdown": {
+      "expired": "Deadline passed",
+      "days": "{days} d {hours} h",
+      "hours": "{hours} h {minutes} min",
+      "minutes": "{minutes} min"
+    },
+    "table": {
+      "columns": "Columns",
+      "visibleColumns": "Visible columns",
+      "range": "{from}–{to} of {total}",
+      "sortBy": "Sort by {column}",
+      "perPage": "Rows",
+      "pagination": "Pagination",
+      "first": "First page",
+      "previous": "Previous page",
+      "next": "Next page",
+      "last": "Last page",
+      "pageOf": "{page} / {pages}",
+      "empty": "No results with these filters.",
+      "clearSearch": "Clear search",
+      "filterAll": "{filter}: all",
+      "from": "From",
+      "to": "To",
+      "reset": "Clear",
+      "export": "Export CSV",
+      "actions": "Actions",
+      "open": "Open"
+    },
+    "range": {
+      "preset": {
+        "7": "7 days",
+        "30": "30 days",
+        "90": "90 days",
+        "365": "12 months"
+      },
+      "custom": "Custom",
+      "from": "From",
+      "to": "To",
+      "apply": "Apply"
+    },
+    "bookingStatus": {
+      "requested": "Requested",
+      "accepted": "Accepted · awaiting payment",
+      "confirmed": "Confirmed",
+      "completed": "Completed",
+      "settled": "Paid out",
+      "rejected": "Declined",
+      "expired": "Expired",
+      "cancelled": "Cancelled",
+      "refunded": "Refunded"
+    },
+    "allyStatus": {
+      "pending": "Under review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "hidden": "Hidden",
+      "removed": "Removed"
+    },
+    "overview": {
+      "eyebrow": "Today · {date}",
+      "title": "Overview",
+      "description": "How operations are going: items waiting for the team, period indicators and their change versus the previous period.",
+      "period": "Period",
+      "attention": "Team to-dos",
+      "counts": {
+        "pendingApplications": "Ally applications to review",
+        "openClaims": "Open claims",
+        "anomalies": "Payments with anomalies",
+        "pendingRefunds": "Refunds to execute",
+        "duePayouts": "Bookings to pay out"
+      },
+      "kpis": "Period indicators",
+      "vsPrevious": "{change} vs. previous period",
+      "kpi": {
+        "gmv": "Sales (GMV)",
+        "gmvHint": "Total collected in the period",
+        "commission": "Commission",
+        "commissionHint": "{rate} of every paid booking",
+        "requests": "Requests",
+        "paidOf": "{paid} paid",
+        "acceptance": "Acceptance rate",
+        "expired": "{count, plural, =0 {None expired} one {# expired} other {# expired}}",
+        "response": "Average ally response",
+        "responseHint": "From request to answer",
+        "cancellations": "Cancellations",
+        "refunds": "{count, plural, =0 {No refunds} one {# refund} other {# refunds}} · {amount}",
+        "claims": "Claims per 100",
+        "claimsHint": "{count, plural, =0 {None in the period} one {# in the period} other {# in the period}}",
+        "rating": "Average rating",
+        "reviews": "{count, plural, =0 {No reviews} one {# review} other {# reviews}}"
+      },
+      "metricLabel": "Metric",
+      "granularityLabel": "Group by",
+      "metrics": {
+        "requests": "Requests",
+        "paid": "Paid bookings",
+        "gmv": "Sales (GMV)",
+        "commission": "Commission",
+        "completed": "Completed services",
+        "cancelled": "Cancellations",
+        "claims": "Claims"
+      },
+      "granularity": {
+        "day": "Day",
+        "week": "Week",
+        "month": "Month"
+      },
+      "trendDescription": "From {from} to {to}, Mexico time",
+      "funnel": {
+        "title": "Booking funnel",
+        "description": "Requests created in the period and how far they got",
+        "requests": "Requested",
+        "accepted": "Accepted",
+        "paid": "Paid",
+        "completed": "Completed",
+        "conversion": "{rate} of the previous stage"
+      },
+      "byZone": "By zone",
+      "byType": "By ally type",
+      "byDescription": "Requests in the period",
+      "paidGmv": "{paid, plural, =0 {None paid} one {# paid} other {# paid}} · {gmv}",
+      "noData": "No data in the period.",
+      "supply": {
+        "title": "Supply",
+        "description": "Allies right now",
+        "approved": "Approved",
+        "published": "Published",
+        "pending": "Under review",
+        "publishedShare": "Approved allies who published",
+        "link": "View allies"
+      }
+    },
+    "dialog": {
+      "close": "Close",
+      "cancel": "Cancel"
+    },
+    "queue": {
+      "title": "Work queue",
+      "description": "Everything waiting for the team, most urgent first. Each item has a response time; once it lapses it turns red.",
+      "total": "Pending",
+      "overdue": "Overdue",
+      "sla": "Response times",
+      "slaDetail": "Claims and anomalies: 24 h · Refunds: 48 h · Ally applications: 72 h · Payouts: 24 h after they are due · Unconfirmed attendance: before the event starts.",
+      "filter": "Filter by type",
+      "all": "All",
+      "kinds": {
+        "ally_application": "Ally application",
+        "claim": "Claim",
+        "payment_anomaly": "Payment anomaly",
+        "refund": "Refund",
+        "payout": "Payout",
+        "attendance_unconfirmed": "Unconfirmed attendance"
+      },
+      "attendanceTitle": "{name} hasn't confirmed attendance · event: {date}",
+      "viewBooking": "View booking",
+      "emptyTitle": "Nothing pending",
+      "emptyDescription": "The team is up to date. New items will show up here with their deadline.",
+      "backToOverview": "Back to overview",
+      "late": "Overdue by {time}",
+      "left": "{time} left",
+      "waiting": "Waiting for {time}",
+      "resolve": "Handle"
+    },
+    "refundReason": {
+      "format": "Cancelled by {party} · {tier}",
+      "party": {
+        "diner": "the diner",
+        "ally": "the ally"
+      },
+      "tier": {
+        "full": "full refund",
+        "partial": "partial refund",
+        "none": "no refund",
+        "ally_fault": "ally's responsibility"
+      }
+    },
+    "rejection": {
+      "reasons": {
+        "unavailable": "I'm not available that day",
+        "location": "The location is outside my area",
+        "guests": "I can't serve that number of guests",
+        "menu": "I can't adapt the menu or the restrictions",
+        "lead_time": "Not enough notice to prepare",
+        "other": "Other reason"
+      },
+      "trigger": "Decline",
+      "title": "Decline the request",
+      "description": "{summary}. The diner pays nothing and we suggest other available allies.",
+      "reason": "Reason",
+      "chooseReason": "Choose a reason.",
+      "tooLong": "500 characters maximum.",
+      "noteRequired": "Tell us the reason (at least 3 characters).",
+      "noteRequiredLabel": "Explain the reason (required)",
+      "noteLabel": "Message (optional)",
+      "noteHint": "It's included in the notice to the diner and helps us improve recommendations; it is never published.",
+      "submit": "Decline request",
+      "template": "Use a template",
+      "noTemplate": "No template",
+      "templateHint": "Filled in the diner's language ({language}); you can edit it before sending.",
+      "saveAsTemplate": "Save this message as a template",
+      "templateName": "Template name",
+      "templateNameRequired": "Give the template a name.",
+      "manageTemplates": "Manage templates",
+      "languages": {
+        "es": "Spanish",
+        "en": "English"
+      }
+    },
+    "bookings": {
+      "title": "Bookings",
+      "description": "Every booking with search, filters and sorting. Open a booking ID to see its full history and take action.",
+      "search": "Booking ID, diner or ally",
+      "openClaim": "Open claim",
+      "reviewed": "Reviewed",
+      "columns": {
+        "folio": "Booking ID",
+        "startsAt": "Service",
+        "diner": "Diner",
+        "ally": "Ally",
+        "package": "Package",
+        "zone": "Zone",
+        "guests": "Guests",
+        "total": "Total",
+        "status": "Status",
+        "createdAt": "Requested"
+      },
+      "filters": {
+        "status": "Status",
+        "allyType": "Ally type",
+        "zone": "Zone"
+      }
+    },
+    "bookingDetail": {
+      "eyebrow": "Booking",
+      "openBooking": "View as diner",
+      "timeline": "History",
+      "timelineDescription": "Everything that happened to this booking, in order: dates, payments, refunds, claim, review, payout and audit log.",
+      "noEvents": "No recorded events.",
+      "summary": "Summary",
+      "money": {
+        "total": "Total",
+        "commission": "Commission",
+        "allyPayout": "To the ally"
+      },
+      "facts": {
+        "startsAt": "Starts",
+        "endsAt": "Ends",
+        "guests": "Guests",
+        "zone": "Zone",
+        "address": "Address",
+        "createdAt": "Requested",
+        "acceptBy": "Accept by",
+        "payBy": "Pay by"
+      },
+      "restrictions": "Dietary restrictions",
+      "notes": "Notes",
+      "people": "People",
+      "diner": "Diner",
+      "ally": "Ally",
+      "actions": "Team actions",
+      "actionsDescription": "Cancelling on behalf of a party applies that party's cancellation policy; force majeure allows free rescheduling.",
+      "by": "{name} · {role}",
+      "party": {
+        "diner": "the diner",
+        "ally": "the ally"
+      },
+      "details": {
+        "requested": "{guests} guests · {total}",
+        "cancelledBy": "Cancelled by {party}",
+        "anomaly": "anomaly: {anomaly}",
+        "hidden": "hidden"
+      },
+      "events": {
+        "requested": "Request sent",
+        "accepted": "Accepted by the ally",
+        "rejected": "Declined by the ally",
+        "expired": "Deadline passed",
+        "paid": "Payment received",
+        "completed": "Service completed",
+        "settled": "Paid out to the ally",
+        "cancelled": "Cancelled",
+        "payment": "Payment gateway event",
+        "refundCreated": "Refund created",
+        "refundExecuted": "Refund executed",
+        "claimOpened": "Claim opened",
+        "claimResolved": "Claim resolved",
+        "review": "Diner review",
+        "payout": "Included in a payout",
+        "audit": "Action recorded in the audit log"
+      }
+    },
+    "allies": {
+      "title": "Allies",
+      "description": "Directory with performance and warnings; hide or show a profile and record warnings for off-platform hiring.",
+      "applicationsDescription": "Applications to review, oldest first. Approve, or decline with a reason that is sent to the applicant.",
+      "tabs": "Ally sections",
+      "directory": "Directory",
+      "applications": "Applications",
+      "search": "Name, email or slug",
+      "columns": {
+        "name": "Ally",
+        "type": "Type",
+        "status": "Status",
+        "zones": "Zones",
+        "rating": "Rating",
+        "completed": "Completed",
+        "acceptance": "Acceptance",
+        "warnings": "Warnings",
+        "actions": "Actions"
+      },
+      "filters": {
+        "status": "Status",
+        "type": "Type",
+        "published": "Publication",
+        "zone": "Zone"
+      },
+      "viewProfile": "View {name}'s public profile",
+      "warn": "Warning",
+      "warnDescription": "{name} will receive a warning for hiring outside the platform. At {limit} warnings the profile is removed.",
+      "noApplicationsHint": "When someone applies to become an ally they will appear here with their documents.",
+      "waiting": "Waiting {time}",
+      "received": "Received",
+      "opensNewTab": "(opens in a new tab)",
+      "rejectTitle": "Decline {name}",
+      "rejectDescription": "The reason is emailed to the applicant, who can apply again.",
+      "viewPanel": "View panel",
+      "viewPanelLabel": "View panel of {name} (read-only)"
+    },
+    "allyView": {
+      "viewing": "Viewing {name}'s panel",
+      "readOnly": "read-only",
+      "hint": "You see what the ally sees, without answering requests, checking in or editing anything.",
+      "back": "Back to allies",
+      "tabs": "Sections of {name}'s panel"
+    },
+    "money": {
+      "tabs": "Money sections",
+      "refundsTab": "Refunds & anomalies",
+      "payoutsTab": "Payouts",
+      "exportsTab": "Exports",
+      "title": "Money",
+      "description": "Refunds to execute in Mercado Pago, payments that need review and the refund history.",
+      "refundsHint": "Created when a paid booking is cancelled; execute them in the gateway.",
+      "anomaliesHint": "Payments that don't match their booking: review and, if appropriate, refund the total.",
+      "refundAnomalyDescription": "A refund of {amount} will be created for booking {folio}. You then execute it from this same screen.",
+      "history": "Refund history",
+      "historyHint": "Every refund with its status, who executed it and charges to the ally.",
+      "searchRefunds": "Booking ID, diner or reason",
+      "columns": {
+        "folio": "Booking ID",
+        "createdAt": "Created",
+        "diner": "Diner",
+        "reason": "Reason",
+        "amount": "Amount",
+        "allyCharge": "Ally charge",
+        "status": "Status",
+        "executedAt": "Executed"
+      },
+      "refundStatus": {
+        "pending": "Pending",
+        "executed": "Executed",
+        "failed": "Failed"
+      }
+    },
+    "payouts": {
+      "title": "Payouts",
+      "description": "Ally payouts that are due: service ended {hours} h ago or more with no open claim. Register each transfer with its reference.",
+      "due": "Due",
+      "dueHint": "Tick the bookings included in the transfer; pending charges are deducted from the net.",
+      "noneHint": "When a service passes the waiting period with no claims it will appear here.",
+      "net": "Net to transfer",
+      "bookings": "Included bookings",
+      "ended": "ended {date}",
+      "search": "Ally, reference or booking ID",
+      "columns": {
+        "paidAt": "Paid",
+        "ally": "Ally",
+        "reference": "Reference",
+        "folios": "Bookings",
+        "registeredBy": "Registered by",
+        "amount": "Amount"
+      }
+    },
+    "payoutRisk": {
+      "status": {
+        "clear": "No hold",
+        "held": "On hold",
+        "blocked": "Blocked"
+      },
+      "badge": {
+        "clabe_change": "On hold until {date}",
+        "velocity": "Blocked: too many bank account changes",
+        "blocklist": "Blocked: bank account on the blocklist"
+      },
+      "cardHint": "Registering this transfer will be rejected while the hold or block lasts.",
+      "section": "On hold and blocked",
+      "sectionHint": "Allies whose payout is on hold after a recent bank account (CLABE) change or blocked pending review. Before releasing, confirm with the ally by phone (not email) that they made the change.",
+      "none": "No ally has payouts on hold",
+      "noneHint": "When an ally changes their bank account, you'll see the hold on their next payout here.",
+      "clabe": "CLABE ••••{last4}",
+      "noClabe": "No bank account registered",
+      "changes": "{count, plural, =0 {No bank account changes in 30 days} one {# bank account change in 30 days} other {# bank account changes in 30 days}}",
+      "lastChange": "Last change: {date}",
+      "release": "Release after review",
+      "releaseTitle": "Release payouts for {name}",
+      "releaseDescription": "Confirm with the ally that they changed the bank account. The note is kept in the audit log.",
+      "releaseNote": "What did you check?",
+      "releaseSubmit": "Release payouts",
+      "blocklistHint": "Released by removing the account from the blocklist or when the ally registers another account.",
+      "blocklistLink": "Blocklist",
+      "ally": {
+        "heldTitle": "Your next payout is on hold",
+        "held": "For your security, your next payout is on hold until {date} because you changed your bank account (ending in ••••{last4}). If it wasn't you, contact us right away.",
+        "velocityTitle": "Your payouts are under review",
+        "velocity": "Your bank account changed several times in a short period, so your payouts are under review. Our team will contact you to confirm.",
+        "blocklistTitle": "Your account can't receive payouts",
+        "blocklist": "The bank account you registered can't receive payouts. Contact us to review it or register another account in your profile.",
+        "contact": "Write to {email}"
+      }
+    },
+    "blocklist": {
+      "title": "Bank account (CLABE) blocklist",
+      "description": "A blocked CLABE can't be registered and allies who already have it get their payouts blocked. We only store its fingerprint, the bank code and the last 4 digits: never the full CLABE.",
+      "add": "Block a CLABE",
+      "addHint": "Use it for confirmed fraud or an account reported by the bank. It's kept in the audit log.",
+      "clabe": "CLABE (18 digits)",
+      "reason": "Reason",
+      "submit": "Block CLABE",
+      "entries": "Blocked CLABEs",
+      "none": "No blocked CLABEs",
+      "noneHint": "When you block a CLABE it will appear here with its reason.",
+      "bank": "Bank {code}",
+      "masked": "••••{last4}",
+      "system": "System",
+      "remove": "Remove",
+      "removeHint": "Removing it unblocks payouts for allies who have it registered.",
+      "back": "Back to payouts",
+      "columns": {
+        "clabe": "CLABE",
+        "reason": "Reason",
+        "createdAt": "Blocked",
+        "createdBy": "Added by",
+        "actions": "Actions"
+      }
+    },
+    "exports": {
+      "title": "Exports",
+      "description": "Download any panel table as CSV (Excel-compatible) for accounting or analysis.",
+      "payoutFiles": "Payouts",
+      "payoutFilesHint": "The usual files to prepare and reconcile transfers.",
+      "payouts": {
+        "due": "Due payouts with CLABE, gross, charges and estimated net per ally.",
+        "paid": "Registered transfers with their reference and bookings."
+      },
+      "download": "Download CSV",
+      "tables": "Panel tables",
+      "tablesHint": "Optional period where it applies; without one everything is exported (up to 10,000 rows).",
+      "names": {
+        "bookings": "Bookings",
+        "allies": "Allies",
+        "users": "Users",
+        "refunds": "Refunds",
+        "payouts": "Payouts",
+        "claims": "Claims",
+        "reviews": "Reviews",
+        "audit": "Audit log"
+      },
+      "hints": {
+        "bookings": "Booking ID, dates, parties, amounts and status.",
+        "allies": "Status, publication, zones and performance.",
+        "users": "Accounts with role and verification.",
+        "refunds": "Amounts, reason, status and charges.",
+        "payouts": "Ally payouts with bookings.",
+        "claims": "Type, status and resolution.",
+        "reviews": "Rating, comment and visibility.",
+        "audit": "Who did what and when."
+      },
+      "from": "From",
+      "to": "To"
+    },
+    "claims": {
+      "title": "Claims",
+      "description": "While a claim is open, the ally's payout is on hold. Review both parties' evidence and resolve it with an outcome: partial or full refund (a refund to execute in Money is created), credit or no change.",
+      "noneOpen": "No open claims",
+      "noneOpenHint": "Claims opened by diners will appear here with their response time.",
+      "age": "Open for {time}",
+      "evidence": "{count, plural, one {# evidence file} other {# evidence files}}",
+      "history": "Claim history",
+      "search": "Booking ID, description or person",
+      "columns": {
+        "folio": "Booking ID",
+        "type": "Type",
+        "parties": "Diner / ally",
+        "description": "Description",
+        "status": "Status",
+        "createdAt": "Opened",
+        "resolution": "Resolution",
+        "resolvedAt": "Resolved"
+      },
+      "status": {
+        "open": "Open",
+        "resolved": "Resolved"
+      },
+      "awaitingAlly": "Waiting for the ally's side",
+      "allyAnswered": "The ally responded",
+      "outcome": "Outcome",
+      "amount": "Amount (MXN)",
+      "amountHint": "For a partial refund or credit. Refundable: {amount}.",
+      "allyCharge": "Ally deduction (MXN)",
+      "allyChargeHint": "Only with a refund; up to {amount} (their payout for the booking). Taken from their future payouts.",
+      "resolutionHint": "Emailed to the diner and the ally."
+    },
+    "claimParts": {
+      "evidenceTitle": "Evidence",
+      "noEvidence": "No evidence files",
+      "party": {
+        "diner": "Diner",
+        "ally": "Ally"
+      },
+      "size": "{kb} KB",
+      "allyResponseTitle": "Ally's side",
+      "respondedAt": "Responded on {date}",
+      "noResponse": "The ally didn't respond.",
+      "responseDeadline": "The ally can respond until {date}.",
+      "responseClosed": "The ally's deadline to respond passed on {date}.",
+      "outcomeTitle": "Outcome",
+      "outcome": {
+        "partial_refund": "Partial refund",
+        "full_refund": "Full refund",
+        "credit": "Credit",
+        "no_change": "No change"
+      },
+      "resolvedAt": "Resolved on {date}",
+      "refund": "Refund to the diner: {amount}",
+      "credit": "Credit for the diner: {amount}",
+      "allyCharge": "Ally deduction (from future payouts): {amount}"
+    },
+    "allyClaims": {
+      "title": "Claims",
+      "description": "When a diner reports a problem, the payout for that booking is on hold. Respond with your side and your evidence before the deadline; the team resolves with both sides in view.",
+      "open": "Open",
+      "noneOpen": "You have no open claims",
+      "noneOpenHint": "If a diner reports a problem, you'll see it here with their evidence and your deadline to respond.",
+      "resolved": "Resolved",
+      "noneResolved": "No resolved claims yet.",
+      "booking": "Booking {folio}",
+      "by": "Reported by {name}",
+      "deadline": "Deadline to respond",
+      "paused": "Payout on hold",
+      "response": "Your side of what happened",
+      "evidence": "Photos or PDF (optional)",
+      "evidenceHint": "Up to 5 files of 8 MB each: JPG, PNG, WebP or PDF.",
+      "submit": "Send my side",
+      "answered": "You already sent your side. The team is reviewing it.",
+      "closed": "The deadline to respond has passed; the team will resolve with what it has."
+    },
+    "disputes": {
+      "title": "Chargebacks",
+      "description": "Chargeback notices from Mercado Pago. While a dispute is in progress, the ally's payout for that booking is on hold. Deadlines are in calendar days: download the evidence package and upload it in Mercado Pago (up to 10 files of 10 MB) before it expires.",
+      "summaryLabel": "Chargeback summary",
+      "kpi": {
+        "active": "In progress",
+        "activeHint": "Ally payout on hold",
+        "overdue": "Past deadline",
+        "overdueHint": "In progress with no time left to respond",
+        "dueSoon": "Due soon",
+        "dueSoonHint": "Within the next 72 hours",
+        "amount": "Amount in dispute",
+        "amountHint": "Total of chargebacks in progress"
+      },
+      "tableTitle": "Disputes",
+      "tableHint": "Most urgent first: those still in progress, by deadline.",
+      "none": "No chargebacks",
+      "noneHint": "When Mercado Pago reports a chargeback it will show up here with its countdown.",
+      "search": "Booking ID, ally, diner or gateway ID",
+      "dueFilter": "Deadline",
+      "due": {
+        "overdue": "Past deadline",
+        "soon": "Due within 72 h"
+      },
+      "columns": {
+        "folio": "Booking ID",
+        "parties": "Ally / diner",
+        "amount": "Amount",
+        "status": "Status",
+        "deadline": "Deadline",
+        "provider": "Gateway",
+        "actions": "Actions"
+      },
+      "status": {
+        "open": "Open",
+        "submitted": "Evidence sent",
+        "won": "Won",
+        "lost": "Lost"
+      },
+      "deadlineLabel": "Time left to respond",
+      "noBooking": "No booking",
+      "allyPaid": "Ally already paid",
+      "allyPaidHint": "This booking was already paid out: the hold can't reach it.",
+      "payment": "Payment {id}",
+      "openedOn": "Opened {date}",
+      "submittedOn": "Sent {date}",
+      "resolvedOn": "Resolved {date}",
+      "evidence": "Evidence",
+      "markSubmitted": "Evidence sent",
+      "markWon": "Won",
+      "markLost": "Lost",
+      "note": "Resolution note",
+      "wonTitle": "Chargeback won · {reference}",
+      "wonDescription": "Record what Mercado Pago decided. This releases the hold on the ally's payout.",
+      "lostTitle": "Chargeback lost · {reference}",
+      "lostDescription": "The money goes back to the cardholder. The hold is released; decide separately whether to charge the ally.",
+      "dev": {
+        "title": "Simulate a chargeback (development)",
+        "description": "Creates a simulated chargeback on a booking's approved payment and processes it as if Mercado Pago had sent it.",
+        "folio": "Booking ID",
+        "submit": "Simulate chargeback"
+      }
+    },
+    "emails": {
+      "title": "Emails",
+      "description": "Outbox: every email the platform sends, with its delivery status, attempts and last error. Failed sends are retried automatically with growing waits; once attempts run out you can resend them.",
+      "countsLabel": "Emails by status",
+      "tableTitle": "Outbox",
+      "tableHint": "Newest first. Open an email to see its text and HTML versions.",
+      "none": "No emails yet",
+      "noneHint": "Booking, claim and account notices will show up here as soon as they're sent.",
+      "search": "Recipient or subject",
+      "columns": {
+        "createdAt": "Created",
+        "to": "To",
+        "subject": "Subject",
+        "kind": "Type",
+        "status": "Status",
+        "attempts": "Attempts",
+        "lastError": "Last error",
+        "when": "Delivery",
+        "actions": "Actions"
+      },
+      "status": {
+        "pending": "Pending",
+        "sent": "Sent",
+        "failed": "Failed"
+      },
+      "sentOn": "Sent {date}",
+      "nextAttempt": "Retry: {date}",
+      "view": "View",
+      "resend": "Resend",
+      "detail": {
+        "eyebrow": "Email #{id}",
+        "to": "To",
+        "kind": "Notice type",
+        "createdAt": "Created",
+        "attempts": "Attempts",
+        "sentAt": "Sent",
+        "nextAttemptAt": "Next attempt",
+        "lastError": "Last error",
+        "text": "Text version",
+        "html": "HTML version",
+        "htmlFrame": "HTML email preview",
+        "close": "Close"
+      },
+      "dev": {
+        "title": "Mail server (development)",
+        "description": "Simulates the mail server being down: new emails fail, get retried and, once attempts run out, stay failed so you can resend them here after restoring it.",
+        "down": "Down (simulated)",
+        "up": "Working",
+        "breakIt": "Simulate outage",
+        "restore": "Restore",
+        "unavailable": "The API's development tools aren't enabled."
+      }
+    },
+    "reviews": {
+      "description": "Only diners with a completed booking can review. Hide reviews that break the rules; everything is logged.",
+      "search": "Comment, ally or author",
+      "noComment": "No comment",
+      "visible": "Visible",
+      "stars": "{count, plural, one {# star} other {# stars}}",
+      "columns": {
+        "rating": "Rating",
+        "comment": "Comment",
+        "ally": "Ally",
+        "reviewer": "Author",
+        "folio": "Booking ID",
+        "createdAt": "Date",
+        "visible": "Visibility",
+        "actions": "Actions"
+      }
+    },
+    "users": {
+      "title": "Users & roles",
+      "description": "Every account. The role decides what each person can do; every change is logged and nobody can change their own.",
+      "search": "Name, email or phone",
+      "you": "you",
+      "verified": "Verified",
+      "unverified": "Unverified",
+      "selfLocked": "Your account",
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "role": "Role",
+        "verified": "Email",
+        "bookings": "Bookings",
+        "createdAt": "Joined",
+        "actions": "Actions"
+      },
+      "roleHints": {
+        "diner": "Books and pays for experiences, reviews and files claims.",
+        "ally": "Manages their profile, menu, availability and requests; sees their earnings.",
+        "admin": "Full access: money, allies, claims, users and content.",
+        "editor": "Website content, media and SEO only; no money, allies or claims."
+      },
+      "change": "Change role",
+      "changeTitle": "Change {name}'s role",
+      "changeDescription": "The change applies from their next action and is recorded in the audit log.",
+      "newRole": "New role",
+      "current": "current",
+      "sameRole": "Choose a role other than the current one.",
+      "adminWarning": "The administrator role gives full access to money and personal data. Confirm carefully.",
+      "confirm": "Save role"
+    },
+    "audit": {
+      "title": "Audit log",
+      "description": "Record of sensitive actions (RF-17): who did what, to what and when. It cannot be edited.",
+      "search": "Action, booking ID or person",
+      "system": "System",
+      "columns": {
+        "createdAt": "Date",
+        "actor": "Who",
+        "action": "Action",
+        "entity": "On",
+        "detail": "Detail"
+      },
+      "families": {
+        "booking": "Bookings",
+        "refund": "Refunds",
+        "payment": "Payments",
+        "payout": "Payouts",
+        "claim": "Claims",
+        "review": "Reviews",
+        "ally": "Allies",
+        "user": "Users",
+        "cms": "Content",
+        "seo": "SEO"
+      },
+      "entities": {
+        "booking": "Booking",
+        "ally": "Ally",
+        "claim": "Claim",
+        "review": "Review",
+        "user": "User",
+        "page": "Page",
+        "media": "Media file",
+        "redirect": "Redirect"
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Current business rules and website details, as reported by the API.",
+      "readOnly": "These values are changed in the API configuration (not from the panel), so no money rule can be altered with a click. If you need to adjust one, ask the technical team.",
+      "hours": "{count, plural, one {# hour} other {# hours}}",
+      "days": "{count, plural, one {# day} other {# days}}",
+      "months": "{count, plural, one {# month} other {# months}}",
+      "years": "{count, plural, one {# year} other {# years}}",
+      "moreThan": "more than {value}",
+      "range": "{min} to {max}",
+      "bearer": {
+        "platform": "ChefConnectMX",
+        "ally": "The ally"
+      },
+      "groups": {
+        "money": "Money",
+        "bookings": "Bookings",
+        "cancellation": "Cancellations",
+        "claims": "Claims",
+        "allies": "Allies",
+        "site": "Website & legal"
+      },
+      "rules": {
+        "commission": "Commission per booking",
+        "gatewayFee": "Gateway fee (fulfilled booking)",
+        "payoutDelay": "Payout after the service",
+        "leadTime": "Minimum notice",
+        "responseWindow": "Time to accept and to pay",
+        "urgentThreshold": "Urgent event if less than",
+        "urgentWindow": "Urgent deadline",
+        "fullRefund": "Full refund if cancelled with",
+        "partialRefund": "Partial refund if cancelled with",
+        "partialRefundShare": "Partial refund share",
+        "reschedule": "Force-majeure reschedule within",
+        "claimNoncompliance": "Non-compliance claim",
+        "claimHealth": "Health claim",
+        "claimDamage": "Damage claim",
+        "packages": "Packages to publish",
+        "experience": "Minimum experience",
+        "bioWords": "Bio (words)",
+        "gallery": "Minimum gallery photos",
+        "warnings": "Warnings before removal",
+        "supportEmail": "Support email",
+        "whatsapp": "WhatsApp",
+        "terms": "Terms version",
+        "privacy": "Privacy version",
+        "media": "Public photos"
+      },
+      "pending": {
+        "title": "Client decisions pending",
+        "d1": "D1 · Commission 15% (current site) or 18% (specification): 18% applies.",
+        "d7": "D7 · ISR/VAT withholding and platform CFDI: not calculated yet.",
+        "d8": "D8 · Final legal text: the pending-text notice remains."
+      }
+    },
+    "today": {
+      "greeting": {
+        "morning": "Good morning, {name}",
+        "afternoon": "Good afternoon, {name}",
+        "evening": "Good evening, {name}"
+      },
+      "pendingSummary": "{count, plural, one {You have # request to answer.} other {You have # requests to answer.}} Answering quickly improves your position in the catalog.",
+      "calmSummary": "All caught up. Here you'll see your requests, upcoming events and what's missing in your profile.",
+      "published": "Profile published",
+      "notPublished": "Publish my profile",
+      "kpi": {
+        "pending": "To answer",
+        "pendingHint": "Within the deadline",
+        "awaitingPayment": "Awaiting payment",
+        "awaitingPaymentHint": "Date on hold",
+        "upcoming": "Next 30 days",
+        "upcomingHint": "Confirmed events"
+      },
+      "pending": "To answer",
+      "pendingHint": "If you don't answer in time, the request expires and goes to another ally.",
+      "noPending": "No requests to answer",
+      "noPendingPublished": "Keep your availability up to date to receive more requests.",
+      "noPendingHint": "Complete and publish your profile to start receiving requests.",
+      "completeProfile": "Complete my profile",
+      "upcoming": "Upcoming events",
+      "openCalendar": "View calendar",
+      "noUpcoming": "No confirmed events in the next 30 days.",
+      "awaitingPayment": "Waiting for the diner's payment",
+      "awaitingPaymentHint": "You already held the date; if the diner doesn't pay in time it is released.",
+      "tasks": {
+        "title": "Profile to-dos",
+        "allDone": "Your profile is complete. Great work!",
+        "publish": "Your profile is ready: publish it to appear in the catalog.",
+        "hidden": "The team hid your profile: write to us to sort it out."
+      },
+      "tip": {
+        "eyebrow": "Tip",
+        "title": "Photos sell the experience",
+        "body": "Profiles with at least 6 original photos (dishes, table setting, you cooking) receive more requests.",
+        "link": "Read the guide"
+      }
+    },
+    "checkin": {
+      "title": "Event check-in",
+      "steps": {
+        "attendance": "Confirm attendance",
+        "on_the_way": "On my way",
+        "started": "Started",
+        "finished": "Finished"
+      },
+      "done": {
+        "attendance": "Attendance confirmed · {time}",
+        "on_the_way": "On the way · {time}",
+        "started": "Started · {time}",
+        "finished": "Finished · {time}"
+      },
+      "opensAt": "Available from {time}",
+      "locked": "Mark the previous step first.",
+      "closed": "The check-in window has closed.",
+      "attendanceHint": "Confirm it so the diner and our team know you're coming.",
+      "onTheWayHint": "When you mark “On my way” we let the diner know.",
+      "progress": "Check-in: {done} of 3",
+      "attendancePending": "Attendance not confirmed"
+    },
+    "templates": {
+      "title": "Message templates",
+      "description": "Messages for declining a request. Write them in Spanish and English: when declining, the diner's language is used and you can edit it before sending.",
+      "back": "Back to requests",
+      "new": "New template",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteTitle": "Delete the template",
+      "deleteDescription": "“{name}” will be deleted. Requests you already declined don't change.",
+      "name": "Name",
+      "nameHint": "Only you see it (for example, “Date taken”).",
+      "reason": "Suggested reason",
+      "noReason": "No suggested reason",
+      "bodyEs": "Message in Spanish",
+      "bodyEn": "Message in English",
+      "bodyHint": "Up to 500 characters; at least one of the two languages.",
+      "save": "Save template",
+      "empty": "You don't have templates yet",
+      "emptyHint": "Create one to answer faster when you can't accept a request.",
+      "count": "{count} of {max} templates",
+      "limitReached": "You reached the maximum of {max} templates: edit or delete one.",
+      "missing": "Missing in {language}",
+      "updated": "Updated {date}"
+    },
+    "allyRequests": {
+      "description": "Your inbox: answer within the deadline (accepting holds the date and sends the payment link; declining asks for a reason).",
+      "views": "Filter requests",
+      "tabs": {
+        "pending": "To answer",
+        "payment": "Awaiting payment",
+        "upcoming": "Confirmed",
+        "history": "History"
+      },
+      "empty": {
+        "pending": "No requests to answer",
+        "payment": "No booking is awaiting payment",
+        "upcoming": "No upcoming confirmed events",
+        "history": "No history yet"
+      },
+      "emptyPendingHint": "Meanwhile, check that your availability is up to date and your profile is complete.",
+      "checkAvailability": "Check availability",
+      "improveProfile": "Improve my profile",
+      "rejectedBecause": "Reason: {reason}",
+      "ofTotal": "of {total} paid by the diner",
+      "answerWithin": "Answer within",
+      "payWithin": "Diner pays within",
+      "confirmedNote": "Paid and confirmed",
+      "allergies": "Allergies",
+      "severe": "Severe allergy",
+      "mild": "Mild",
+      "allergyDetail": "Diner's details",
+      "dishes": "Chosen dishes",
+      "notes": "Diner's notes",
+      "confirmAllergies": "I confirm I can safely accommodate these allergies.",
+      "confirmAllergiesHint": "Required to accept a request with allergies.",
+      "allergiesConfirmed": "You confirmed the allergies on {date}.",
+      "templates": "Message templates",
+      "messageSent": "Message: {message}"
+    },
+    "calendar": {
+      "title": "Calendar",
+      "description": "Your bookings by status, your weekly schedule (business hours) and blocked dates, in Mexico time.",
+      "editAvailability": "Edit availability",
+      "legend": "Legend",
+      "blockedCount": "{count, plural, =0 {No blocked dates} one {# blocked date} other {# blocked dates}}",
+      "noWindows": "You haven't set your weekly schedule: without it you don't show as available.",
+      "blocked": "Blocked",
+      "todayHint": "Today: go to the current date"
+    },
+    "earnings": {
+      "title": "Earnings",
+      "description": "Your statement: for each paid booking you receive the total minus the {rate} commission. We pay you {hours} h after the service if there are no claims.",
+      "export": "Download CSV",
+      "kpi": {
+        "pending": "To be paid",
+        "next": "Next estimated payout: {date}",
+        "noNext": "No scheduled payouts",
+        "paid": "Received",
+        "paidHint": "{count, plural, =0 {No transfers} one {# transfer} other {# transfers}}",
+        "net": "Net from your bookings",
+        "netHint": "From {gross} paid by diners",
+        "charges": "Pending charges",
+        "chargesHint": "Deducted from your next payout"
+      },
+      "split": {
+        "title": "How it's calculated",
+        "body": "Your diners paid {total}; the ChefConnectMX commission is {commission} and {net} goes to you."
+      },
+      "from": "From",
+      "to": "To",
+      "filter": "Filter",
+      "clear": "Clear period",
+      "statement": "Statement",
+      "statementHint": "One row per paid booking, with its payout status and estimated date.",
+      "empty": "No paid bookings yet",
+      "emptyPublished": "When a diner pays a booking it will appear here with its payout date.",
+      "emptyHint": "Publish your profile to start receiving bookings.",
+      "columns": {
+        "folio": "Booking ID",
+        "date": "Service",
+        "package": "Package",
+        "total": "Total",
+        "commission": "Commission",
+        "net": "Net",
+        "status": "Payout status",
+        "payout": "Payout"
+      },
+      "payoutStatus": {
+        "scheduled": "Service upcoming",
+        "waiting": "In payout waiting period",
+        "in_review": "On hold due to a claim",
+        "due": "Ready to pay",
+        "paid": "Paid"
+      },
+      "estimated": "Estimated {date}",
+      "payouts": "Payouts received",
+      "noPayouts": "No transfers yet.",
+      "reference": "Ref. {reference}",
+      "charges": "Cancellation charges",
+      "chargesHint": "If you cancel a paid booking, the gateway fee is deducted from your next payout.",
+      "noCharges": "No charges.",
+      "chargeSettled": "Deducted",
+      "chargePending": "Pending"
+    },
+    "allyReviews": {
+      "title": "Reviews & performance",
+      "description": "How diners rate you and how you respond, compared with allies of your type.",
+      "period": "Period",
+      "performance": "Performance",
+      "vsPeers": "{change} vs. similar allies",
+      "kpi": {
+        "rating": "Rating",
+        "ratingHint": "{count, plural, =0 {No reviews in the period} one {# review} other {# reviews}}",
+        "acceptance": "Acceptance rate",
+        "acceptanceHint": "{accepted} of {requests} requests",
+        "response": "Response time",
+        "responseHint": "Period average",
+        "earnings": "Earned in the period",
+        "completed": "{count, plural, =0 {No completed services} one {# completed service} other {# completed services}}"
+      },
+      "distribution": "Distribution",
+      "distributionHint": "Reviews visible on your profile",
+      "stars": "{count, plural, one {# star} other {# stars}}",
+      "funnel": "Your requests",
+      "funnelHint": "Created in the period",
+      "counts": {
+        "requests": "Received",
+        "accepted": "Accepted",
+        "rejected": "Declined",
+        "expired": "Expired",
+        "completed": "Completed",
+        "cancelledByAlly": "Cancelled by you"
+      },
+      "rejections": "Decline reasons",
+      "rejectionsHint": "What most often keeps you from accepting",
+      "noRejections": "No declines in the period.",
+      "reviews": "All your reviews",
+      "reviewsHint": "{count, plural, =0 {No reviews yet} one {# review} other {# reviews}} · reviews hidden by the team are not published",
+      "empty": "No reviews yet",
+      "emptyHint": "After each service the diner can rate you. A complete profile helps you get more bookings.",
+      "improveProfile": "Improve my profile",
+      "noComment": "No comment",
+      "hidden": "Hidden by the team",
+      "verified": "Booking {folio}",
+      "pagination": "Review pages",
+      "previous": "Previous",
+      "next": "Next",
+      "pageOf": "Page {page} of {pages}"
+    },
+    "profile": {
+      "description": "Your public profile, what's missing to publish it and the account where you receive payouts.",
+      "suggestions": {
+        "avatar": "Upload a profile photo",
+        "headline": "Write your specialty in both languages",
+        "bilingual": "Review your bio in Spanish and English",
+        "moreGallery": "Reach {count} photos in your gallery"
+      },
+      "status": {
+        "published": "Published",
+        "hidden": "Hidden by the team",
+        "draft": "Not published"
+      },
+      "meterTitle": "What's missing",
+      "score": "Profile {score}% complete",
+      "required": "To publish",
+      "suggested": "Suggestion",
+      "publishBlocked": "Complete the items marked “To publish” to be able to publish.",
+      "publicProfile": "Public profile",
+      "bioRange": "between {min} and {max}",
+      "payoutHint": "We transfer the total minus the {rate} commission, {hours} h after the service if there are no claims.",
+      "clabeReplace": "Change CLABE",
+      "clabeHint": "18 digits. For security we only show the last 4."
+    },
+    "allyTabs": {
+      "packages": "Packages",
+      "dishes": "Dishes",
+      "profile": "Profile",
+      "photos": "Photos",
+      "calendar": "Calendar",
+      "availability": "Availability",
+      "label": {
+        "menu": "Menu sections",
+        "profile": "Profile sections",
+        "calendar": "Calendar sections"
+      }
+    },
+    "photos": {
+      "description": "Your profile photo and the gallery diners see.",
+      "chooseAvatar": "Choose profile photo",
+      "chooseGallery": "Choose gallery photo",
+      "avatarHint": "Square, well lit and facing the camera.",
+      "count": "{count} of {min} minimum",
+      "emptyHint": "Upload dishes, table settings and photos of you cooking: JPG, PNG or WebP up to 8 MB.",
+      "photoAlt": "Gallery photo {number}"
+    },
+    "availability": {
+      "title": "Availability",
+      "weekly": "Weekly schedule",
+      "weeklyHint": "The days and hours you accept events (Mexico time).",
+      "blockedHint": "Days you don't work even if they're in your schedule."
+    },
+    "menu": {
+      "title": "Menu",
+      "dishesDescription": "Your dishes and drinks; you build each package's courses with them.",
+      "dishCount": "{count, plural, =0 {No dishes} one {# dish} other {# dishes}}",
+      "packagesRange": "To publish you need between {min} and {max} packages.",
+      "noDishesFirst": "Create your dishes first: packages are built from them.",
+      "firstPackage": "Create your first package with a per-person price.",
+      "createDishes": "Create dishes",
+      "hours": "{hours} h",
+      "from": "From",
+      "perPerson": "per person",
+      "invalid": "Check this package",
+      "hasBookings": "Has bookings: editing creates a new version",
+      "chooseOf": "choose {n} of {of}",
+      "guests": "Guests"
+    },
+    "help": {
+      "title": "Help",
+      "description": "Quick guides, rules worth knowing and how to reach us.",
+      "guides": "Guides",
+      "guide": {
+        "profile": {
+          "title": "A convincing profile",
+          "body": "Write a {bioMin}–{bioMax} word bio: your background, your cooking and what makes your experience unique. Publish between {minPackages} and {maxPackages} packages with a per-person price."
+        },
+        "photos": {
+          "title": "Photos that sell",
+          "body": "You need at least {minPhotos} original photos. Natural light, finished dishes, the table setting and you in action; avoid stock photos."
+        },
+        "requests": {
+          "title": "Answer on time",
+          "body": "You have {responseHours} h to accept or decline ({urgentHours} h if the event is soon). If you don't answer, the request expires and goes to another ally."
+        },
+        "payments": {
+          "title": "How we pay you",
+          "body": "You receive the total minus the {commission} commission, by transfer to your CLABE, {payoutHours} h after the service if there are no claims."
+        }
+      },
+      "faqTitle": "Frequently asked questions",
+      "faq": {
+        "respond": {
+          "q": "What happens when I accept a request?",
+          "a": "The date is held in your calendar and the diner receives the payment link. If they don't pay within the deadline, the date is released automatically."
+        },
+        "reject": {
+          "q": "Why do I need to give a reason to decline?",
+          "a": "It helps us suggest better alternatives to the diner and shows you in your stats what keeps you from accepting. The reason is never published."
+        },
+        "cancel": {
+          "q": "Can I cancel a paid booking?",
+          "a": "Yes, but the diner gets a full refund and the gateway fee is deducted from your next payout. Frequent cancellations affect your position."
+        },
+        "payout": {
+          "q": "When do I get paid?",
+          "a": "{payoutHours} h after the service ends, if there is no open claim. Earnings shows the estimated date of each booking."
+        },
+        "claims": {
+          "q": "What happens if a diner files a claim?",
+          "a": "The payout for that booking is on hold while the team reviews it. We will contact you to hear your side."
+        },
+        "outside": {
+          "q": "Can I charge outside the platform?",
+          "a": "No. Hiring outside the platform triggers a warning; at {warnings} warnings the profile is removed. Inside the platform your payment and reputation are protected."
+        }
+      },
+      "contactTitle": "Need help?",
+      "contactBody": "Our team answers during office hours (Mexico time). For something urgent about an event today, message us on WhatsApp.",
+      "whatsapp": "Message us on WhatsApp"
+    }
+  }
+}

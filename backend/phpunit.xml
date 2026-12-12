@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+         failOnWarning="true"
+         failOnRisky="true"
+>
+    <testsuites>
+        <!-- Dominio y arquitectura: PHP puro, sin base de datos (rápidas). -->
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <!-- Casos de uso y adaptadores contra MySQL/MariaDB real (solo se simula lo externo: pasarela, correo, Claude). -->
+        <testsuite name="Integration">
+            <directory>tests/Integration</directory>
+        </testsuite>
+        <!-- API HTTP de punta a punta. -->
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file"/>
+        <env name="BCRYPT_ROUNDS" value="4"/>
+        <env name="BROADCAST_CONNECTION" value="null"/>
+        <env name="CACHE_STORE" value="array"/>
+        <!-- Las pruebas usan MySQL/MariaDB real (los candados de fila y las restricciones importan). Se puede sobrescribir
+             desde la terminal: `DB_DATABASE=chefconnect_test_x php artisan test` (varias personas/agentes en paralelo). -->
+        <env name="DB_CONNECTION" value="mysql"/>
+        <env name="DB_HOST" value="127.0.0.1"/>
+        <env name="DB_PORT" value="3306"/>
+        <env name="DB_DATABASE" value="chefconnect_test"/>
+        <env name="DB_USERNAME" value="chefconnect"/>
+        <!-- La contraseña de la base sale de backend/.env (o del entorno, en CI): no se versiona. -->
+        <env name="DB_URL" value=""/>
+        <env name="MAIL_MAILER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="PAYMENTS_DRIVER" value="simulated"/>
+        <env name="AUTH_REQUIRE_EMAIL_VERIFICATION" value="false"/>
+        <env name="DEV_TOOLS" value="false"/>
+        <env name="FRONTEND_URL" value="http://localhost:3000"/>
+        <env name="APP_URL" value="http://localhost"/>
+        <env name="COMMISSION_BPS" value=""/>
+        <env name="GATEWAY_FEE_ON_FULFILLED" value=""/>
+        <env name="ANTHROPIC_API_KEY" value=""/>
+        <env name="PULSE_ENABLED" value="false"/>
+        <env name="TELESCOPE_ENABLED" value="false"/>
+        <env name="NIGHTWATCH_ENABLED" value="false"/>
+    </php>
+</phpunit>

@@ -1,0 +1,53 @@
+/*
+ * Estilos propios del editor del CMS (solo se cargan en /admin/cms/[id], junto con la hoja de Puck sin recursos externos:
+ * `@puckeditor/core/no-external.css` no pide la fuente Inter a cdn.puck.run).
+ */
+
+/* La interfaz de Puck con la tipografía de la marca (autoalojada por Next). */
+.cms-editor {
+  --puck-font-family: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  /* El texto tenue de Puck (#767676, grey-05) da 4.35:1 sobre sus paneles #fafafa (axe: color-contrast en los títulos de
+     las categorías de bloques); grey-04 (#5a5a5a) da 6.6:1 y sigue siendo más claro que el texto normal. */
+  --puck-color-text-muted: var(--puck-color-grey-04);
+}
+
+/* Texto enriquecido (Tiptap) dentro del panel de campos: Tailwind quita los estilos de listas y títulos. */
+.cms-rich-text {
+  min-height: 8rem;
+}
+.cms-rich-text > * + * {
+  margin-top: 0.5rem;
+}
+.cms-rich-text h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.cms-rich-text h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.cms-rich-text ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.cms-rich-text ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+.cms-rich-text blockquote {
+  border-left: 2px solid var(--color-brand-700);
+  padding-left: 0.75rem;
+  color: var(--color-stone);
+}
+.cms-rich-text a {
+  color: var(--color-brand-700);
+  text-decoration: underline;
+}
+.cms-rich-text p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+  color: var(--color-stone);
+  opacity: 0.7;
+}
